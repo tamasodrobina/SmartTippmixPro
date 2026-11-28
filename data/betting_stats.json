@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-28T16:26:50.226Z",
+  "updatedAt": "2026-11-28T16:57:11.529Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 297,
+      "totalChecked": 298,
       "won": 182,
-      "lost": 115,
+      "lost": 116,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 131,
+          "totalChecked": 132,
           "won": 85,
-          "lost": 46,
-          "winRate": 65
+          "lost": 47,
+          "winRate": 64
         },
         "medium": {
           "totalChecked": 153,
@@ -81,31 +81,31 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
       "id": "1_manchesterutdbrentford_2026-11-28_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5600136",
       "eventName": "Manchester Utd. - Brentford",
-      "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-11-28T16:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
       "marketName": "Mindkét csapat szerez gólt",
       "outcomeName": "Igen",
       "odds": 1.45,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-28T10:28:51.258Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "0-4",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-11-28T16:57:11.529Z",
+      "status": "lost",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_hamburgbayernmnchen_2026-11-28_mindktcsapatszerezgltglszm2525_igenstbbmint25",
       "sportId": 1,
