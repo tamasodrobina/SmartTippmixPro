@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T15:07:10.630Z",
+  "updatedAt": "2026-11-28T16:26:50.226Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 296,
+      "totalChecked": 297,
       "won": 182,
-      "lost": 114,
+      "lost": 115,
       "winRate": 61,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 152,
+          "totalChecked": 153,
           "won": 90,
-          "lost": 62,
+          "lost": 63,
           "winRate": 59
         },
         "high": {
@@ -83,28 +83,6 @@
   },
   "pendingTips": [
     {
-      "id": "1_hamburgbayernmnchen_2026-11-28_mindktcsapatszerezgltglszm2525_igenstbbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5600174",
-      "eventName": "Hamburg - Bayern München",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-11-28T15:30:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
-      "outcomeName": "Igen és több, mint 2,5",
-      "odds": 1.7,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-28T10:28:51.258Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
-    {
       "id": "1_manchesterutdbrentford_2026-11-28_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -128,6 +106,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_hamburgbayernmnchen_2026-11-28_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Hamburg - Bayern München",
+      "eventDate": "2026-11-28T15:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
+      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
+      "outcomeName": "Igen és több, mint 2,5",
+      "odds": 1.7,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "0-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-11-28T16:26:50.225Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
     {
       "id": "1_betisrayovallecano_2026-11-28_glszm2525_tbbmint25",
       "sportId": 1,
