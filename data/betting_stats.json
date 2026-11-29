@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-11-29T17:19:23.420Z",
+  "updatedAt": "2026-11-29T17:29:34.723Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 312,
-      "won": 189,
+      "totalChecked": 313,
+      "won": 190,
       "lost": 123,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 140,
-          "won": 90,
+          "totalChecked": 141,
+          "won": 91,
           "lost": 50,
-          "winRate": 64
+          "winRate": 65
         },
         "medium": {
           "totalChecked": 159,
@@ -741,31 +741,32 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_deportivoacorunabarcelona_2026-11-29_szglethendikep2525_barcelona25",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602216",
       "eventName": "Deportivo A Coruna - Barcelona",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
       "eventDate": "2026-11-29T16:15:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
       "marketName": "Szöglet hendikep 2,5 (2.5)",
       "outcomeName": "Barcelona -2,5",
       "odds": 1.64,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-11-29T08:28:41.657Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "1-5",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-11-29T17:29:34.723Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_deportivoacorunabarcelona_2026-11-29_mindktcsapatszerezglt_igen",
       "sportId": 1,
