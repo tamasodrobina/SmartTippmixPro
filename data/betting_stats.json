@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:28:40.091Z",
+  "updatedAt": "2026-11-29T09:31:07.587Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -868,6 +868,72 @@
       "riskLevel": "Közepes",
       "source": "homepage_custom",
       "addedAt": "2026-11-29T09:28:40.091Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_arizonawashington_2026-11-29_amrkzsgyztese_washington",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602396",
+      "eventName": "Arizona - Washington",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-11-29T22:25:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Washington",
+      "odds": 1.3,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T09:31:07.587Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_arizonawashington_2026-11-29_pontszm405405_tbbmint405",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602396",
+      "eventName": "Arizona - Washington",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-11-29T22:25:00+01:00",
+      "marketName": "Pontszám 40,5 (40.5)",
+      "outcomeName": "Több, mint 40,5",
+      "odds": 1.69,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T09:31:07.587Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_arizonawashington_2026-11-29_hendikep5555_washington55",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602396",
+      "eventName": "Arizona - Washington",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-11-29T22:25:00+01:00",
+      "marketName": "Hendikep 5,5 (5.5)",
+      "outcomeName": "Washington -5,5",
+      "odds": 1.72,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T09:31:07.587Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -10716,7 +10782,10 @@
     "16_jacksonvilletennessee_2026-11-29_vendgcsapatpontszm165165_tbbmint165",
     "16_minnesotaatlanta_2026-11-29_1x2_minnesota",
     "16_minnesotaatlanta_2026-11-29_hazaicsapatpontszm235235_tbbmint235",
-    "16_minnesotaatlanta_2026-11-29_pontszm405405_tbbmint405"
+    "16_minnesotaatlanta_2026-11-29_pontszm405405_tbbmint405",
+    "16_arizonawashington_2026-11-29_amrkzsgyztese_washington",
+    "16_arizonawashington_2026-11-29_pontszm405405_tbbmint405",
+    "16_arizonawashington_2026-11-29_hendikep5555_washington55"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -10878,6 +10947,7 @@
     "16_cincinnatineworleans_2026-11-29_touchdownokszma4545_tbbmint45",
     "16_houstonbaltimore_2026-11-29_hendikep4545_houston45",
     "16_jacksonvilletennessee_2026-11-29_touchdownokszma4545_tbbmint45",
-    "16_minnesotaatlanta_2026-11-29_vendgcsapatpontszm165165_tbbmint165"
+    "16_minnesotaatlanta_2026-11-29_vendgcsapatpontszm165165_tbbmint165",
+    "16_arizonawashington_2026-11-29_vendgcsapatpontszm235235_tbbmint235"
   ]
 }
