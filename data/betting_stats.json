@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:32:25.084Z",
+  "updatedAt": "2026-11-29T10:27:17.559Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -1005,6 +1005,72 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "1_pendiksporigdirfk_2026-11-29_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5601818",
+      "eventName": "Pendikspor - Igdir FK",
+      "competitionName": "Törökország - Török 2.",
+      "eventDate": "2026-11-29T11:30:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.79,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T10:27:17.559Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_2_",
+      "categorySubName": "Török 2."
+    },
+    {
+      "id": "1_pendiksporigdirfk_2026-11-29_dntetlennlattvisszajr_igdirfk",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5601818",
+      "eventName": "Pendikspor - Igdir FK",
+      "competitionName": "Törökország - Török 2.",
+      "eventDate": "2026-11-29T11:30:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Igdir FK",
+      "odds": 1.71,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T10:27:17.559Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_2_",
+      "categorySubName": "Török 2."
+    },
+    {
+      "id": "1_pendiksporigdirfk_2026-11-29_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5601818",
+      "eventName": "Pendikspor - Igdir FK",
+      "competitionName": "Törökország - Török 2.",
+      "eventDate": "2026-11-29T11:30:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.93,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T10:27:17.559Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_2_",
+      "categorySubName": "Török 2."
     }
   ],
   "history": [
@@ -10854,7 +10920,10 @@
     "16_arizonawashington_2026-11-29_hendikep5555_washington55",
     "16_sanfranciscoseattle_2026-11-29_pontszm425425_kevesebbmint425",
     "16_sanfranciscoseattle_2026-11-29_amrkzsgyztese_seattle",
-    "16_sanfranciscoseattle_2026-11-29_hazaicsapatpontszm195195_kevesebbmint195"
+    "16_sanfranciscoseattle_2026-11-29_hazaicsapatpontszm195195_kevesebbmint195",
+    "1_pendiksporigdirfk_2026-11-29_glszm2525_kevesebbmint25",
+    "1_pendiksporigdirfk_2026-11-29_dntetlennlattvisszajr_igdirfk",
+    "1_pendiksporigdirfk_2026-11-29_mindktcsapatszerezglt_nem"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
