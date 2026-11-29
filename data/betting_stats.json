@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:23:23.930Z",
+  "updatedAt": "2026-11-29T08:28:41.657Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -279,6 +279,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_deportivoacorunabarcelona_2026-11-29_1x2glszm2525_vendgstbb",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602216",
+      "eventName": "Deportivo A Coruna - Barcelona",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-11-29T16:15:00+01:00",
+      "marketName": "1X2 + Gólszám 2,5 (2.5)",
+      "outcomeName": "Vendég és több",
+      "odds": 1.35,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T08:28:41.657Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_deportivoacorunabarcelona_2026-11-29_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602216",
+      "eventName": "Deportivo A Coruna - Barcelona",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-11-29T16:15:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.68,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T08:28:41.657Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_deportivoacorunabarcelona_2026-11-29_szglethendikep2525_barcelona25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602216",
+      "eventName": "Deportivo A Coruna - Barcelona",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-11-29T16:15:00+01:00",
+      "marketName": "Szöglet hendikep 2,5 (2.5)",
+      "outcomeName": "Barcelona -2,5",
+      "odds": 1.64,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-29T08:28:41.657Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     }
   ],
   "history": [
@@ -10095,7 +10161,10 @@
     "1_brightonnewcastle_2026-11-29_szgletszm9595_tbbmint95",
     "1_arsenalmanchestercity_2026-11-29_dntetlennlattvisszajr_arsenal",
     "1_arsenalmanchestercity_2026-11-29_vendgcsapatszgletszm4545_kevesebbmint45",
-    "1_arsenalmanchestercity_2026-11-29_bntetlapszm5555_kevesebbmint55"
+    "1_arsenalmanchestercity_2026-11-29_bntetlapszm5555_kevesebbmint55",
+    "1_deportivoacorunabarcelona_2026-11-29_1x2glszm2525_vendgstbb",
+    "1_deportivoacorunabarcelona_2026-11-29_mindktcsapatszerezglt_igen",
+    "1_deportivoacorunabarcelona_2026-11-29_szglethendikep2525_barcelona25"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -10250,6 +10319,7 @@
     "1_evertonliverpool_2026-11-29_bntetlapszm4545_tbbmint45",
     "1_brightonnewcastle_2026-11-29_melyikcsapatvgzieltbbszgletet_brighton",
     "1_arsenalmanchestercity_2026-11-29_mindktcsapatszerezglt_igen",
-    "1_arsenalmanchestercity_2026-11-29_glszm2525_tbbmint25"
+    "1_arsenalmanchestercity_2026-11-29_glszm2525_tbbmint25",
+    "1_deportivoacorunabarcelona_2026-11-29_bntetlapszm3535_tbbmint35"
   ]
 }
