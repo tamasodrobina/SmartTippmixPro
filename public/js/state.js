@@ -38,7 +38,11 @@ export const state = {
     categoryGroup: 'all',
     categorySub: 'all',
     categoryLabel: ''
-  }
+  },
+
+  // Szelvény elemzés állapota
+  ticketImages: [], // [{ mimeType, dataUrl, name }]
+  lastTicketAnalysis: null // { ticketSummary, analyzedItems }
 };
 
 export const dom = {
@@ -47,6 +51,7 @@ export const dom = {
   navBtn1: document.getElementById('navBtn1'),
   navBtn5: document.getElementById('navBtn5'),
   navBtn16: document.getElementById('navBtn16'),
+  navBtnTicket: document.getElementById('navBtnTicket'),
   sportCount1: document.getElementById('sportCount1'),
   sportCount5: document.getElementById('sportCount5'),
   sportCount16: document.getElementById('sportCount16'),
@@ -76,8 +81,33 @@ export const dom = {
   pendingTipsBadge: document.getElementById('pendingTipsBadge'),
 
   // Nézet szekciók
+  globalFilterSection: document.getElementById('globalFilterSection'),
   mainHomeView: document.getElementById('mainHomeView'),
   sportLeagueView: document.getElementById('sportLeagueView'),
+  ticketAnalysisView: document.getElementById('ticketAnalysisView'),
+
+  // Szelvény elemzés DOM elemek
+  ticketDropZone: document.getElementById('ticketDropZone'),
+  ticketFileInput: document.getElementById('ticketFileInput'),
+  ticketPreviewWrapper: document.getElementById('ticketPreviewWrapper'),
+  ticketImageCountBadge: document.getElementById('ticketImageCountBadge'),
+  clearTicketImagesBtn: document.getElementById('clearTicketImagesBtn'),
+  ticketImagesPreviewGrid: document.getElementById('ticketImagesPreviewGrid'),
+  analyzeTicketBtn: document.getElementById('analyzeTicketBtn'),
+  ticketLoadingSection: document.getElementById('ticketLoadingSection'),
+  ticketLoadingTitle: document.getElementById('ticketLoadingTitle'),
+  ticketLoadingStep: document.getElementById('ticketLoadingStep'),
+  ticketErrorSection: document.getElementById('ticketErrorSection'),
+  ticketErrorText: document.getElementById('ticketErrorText'),
+  ticketResultsSection: document.getElementById('ticketResultsSection'),
+  ticketItemsCountBadge: document.getElementById('ticketItemsCountBadge'),
+  ticketItemsContainer: document.getElementById('ticketItemsContainer'),
+  ticketSummaryContainer: document.getElementById('ticketSummaryContainer'),
+  ticketReplacementPanel: document.getElementById('ticketReplacementPanel'),
+  ticketReplaceCountInput: document.getElementById('ticketReplaceCountInput'),
+  runTicketReplaceBtn: document.getElementById('runTicketReplaceBtn'),
+  ticketReplaceLoading: document.getElementById('ticketReplaceLoading'),
+  ticketReplacementResults: document.getElementById('ticketReplacementResults'),
 
   // Globális szűrők
   headerOddsBadge: document.getElementById('headerOddsBadge'),

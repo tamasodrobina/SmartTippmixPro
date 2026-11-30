@@ -14,20 +14,39 @@ export function switchNav(navKey) {
     { key: 'all', btn: dom.navBtnAll },
     { key: '1', btn: dom.navBtn1 },
     { key: '5', btn: dom.navBtn5 },
-    { key: '16', btn: dom.navBtn16 }
+    { key: '16', btn: dom.navBtn16 },
+    { key: 'ticket', btn: dom.navBtnTicket }
   ];
 
   tabs.forEach(({ key, btn }) => {
+    if (!btn) return;
     if (key === state.activeNav) {
       if (key === 'all') {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-rose-600 text-white shadow-sm';
+      } else if (key === 'ticket') {
+        btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20';
       } else {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20';
       }
     } else {
-      btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-slate-300 hover:text-white hover:bg-slate-800';
+      if (key === 'ticket') {
+        btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-amber-300 hover:text-white hover:bg-slate-800 border border-amber-500/30';
+      } else {
+        btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-slate-300 hover:text-white hover:bg-slate-800';
+      }
     }
   });
+
+  if (state.activeNav === 'ticket') {
+    if (dom.globalFilterSection) dom.globalFilterSection.classList.add('hidden');
+    dom.mainHomeView.classList.add('hidden');
+    dom.sportLeagueView.classList.add('hidden');
+    if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.remove('hidden');
+    return;
+  }
+
+  if (dom.globalFilterSection) dom.globalFilterSection.classList.remove('hidden');
+  if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.add('hidden');
 
   if (state.activeNav === 'all') {
     dom.mainHomeView.classList.remove('hidden');
@@ -540,6 +559,9 @@ export function initLeagueAndModalControls() {
   dom.navBtn1.addEventListener('click', () => switchNav('1'));
   dom.navBtn5.addEventListener('click', () => switchNav('5'));
   dom.navBtn16.addEventListener('click', () => switchNav('16'));
+  if (dom.navBtnTicket) {
+    dom.navBtnTicket.addEventListener('click', () => switchNav('ticket'));
+  }
 
   dom.countryGroupSelect.addEventListener('change', () => {
     updateCompetitionSubDropdown();
