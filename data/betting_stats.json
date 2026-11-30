@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:42:49.518Z",
+  "updatedAt": "2026-11-30T14:50:01.269Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -213,6 +213,72 @@
       "categoryGroupName": "Magyar NB II (2. osztály)",
       "categorySubKey": "hun_2",
       "categorySubName": "🇭🇺 Magyar NB II"
+    },
+    {
+      "id": "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602587",
+      "eventName": "Tampa Bay - Carolina",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-01T02:15:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Tampa Bay",
+      "odds": 1.46,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:50:01.269Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_tampabaycarolina_2026-12-01_pontszm425425_tbbmint425",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602587",
+      "eventName": "Tampa Bay - Carolina",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-01T02:15:00+01:00",
+      "marketName": "Pontszám 42,5 (42.5)",
+      "outcomeName": "Több, mint 42,5",
+      "odds": 1.7,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:50:01.269Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5602587",
+      "eventName": "Tampa Bay - Carolina",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-01T02:15:00+01:00",
+      "marketName": "Vendégcsapat - Pontszám 19,5 (19.5)",
+      "outcomeName": "Több, mint 19,5",
+      "odds": 1.76,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:50:01.269Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -11187,7 +11253,10 @@
     "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
     "1_kecskemtsoroksr_2026-11-30_1x2_kecskemt",
     "1_kecskemtsoroksr_2026-11-30_mindktcsapatszerezglt_igen",
-    "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25"
+    "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25",
+    "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
+    "16_tampabaycarolina_2026-12-01_pontszm425425_tbbmint425",
+    "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
