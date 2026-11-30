@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:50:01.269Z",
+  "updatedAt": "2026-11-30T14:51:16.511Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -279,6 +279,72 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "1_gztepeizmrtrabzonspor_2026-11-30_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602459",
+      "eventName": "Göztepe Izmír - Trabzonspor",
+      "competitionName": "Törökország - Török bajnokság",
+      "eventDate": "2026-11-30T17:00:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.46,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:51:16.511Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_bajnokság",
+      "categorySubName": "Török bajnokság"
+    },
+    {
+      "id": "1_gztepeizmrtrabzonspor_2026-11-30_dntetlennlattvisszajr_trabzonspor",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602459",
+      "eventName": "Göztepe Izmír - Trabzonspor",
+      "competitionName": "Törökország - Török bajnokság",
+      "eventDate": "2026-11-30T17:00:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Trabzonspor",
+      "odds": 1.47,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:51:16.511Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_bajnokság",
+      "categorySubName": "Török bajnokság"
+    },
+    {
+      "id": "1_gztepeizmrtrabzonspor_2026-11-30_kezdknthnygltszerez_salahmohamed1",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602459",
+      "eventName": "Göztepe Izmír - Trabzonspor",
+      "competitionName": "Törökország - Török bajnokság",
+      "eventDate": "2026-11-30T17:00:00+01:00",
+      "marketName": "Kezdőként hány gólt szerez?",
+      "outcomeName": "Salah, Mohamed 1+",
+      "odds": 1.9,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:51:16.511Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_bajnokság",
+      "categorySubName": "Török bajnokság"
     }
   ],
   "history": [
@@ -11256,7 +11322,10 @@
     "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25",
     "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
     "16_tampabaycarolina_2026-12-01_pontszm425425_tbbmint425",
-    "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195"
+    "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195",
+    "1_gztepeizmrtrabzonspor_2026-11-30_mindktcsapatszerezglt_igen",
+    "1_gztepeizmrtrabzonspor_2026-11-30_dntetlennlattvisszajr_trabzonspor",
+    "1_gztepeizmrtrabzonspor_2026-11-30_kezdknthnygltszerez_salahmohamed1"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
