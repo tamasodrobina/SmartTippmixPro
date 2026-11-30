@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:33:00.180Z",
+  "updatedAt": "2026-11-30T14:38:15.582Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -147,6 +147,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_kecskemtsoroksr_2026-11-30_1x2_kecskemt",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5600168",
+      "eventName": "Kecskemét - Soroksár",
+      "competitionName": "Magyarország - NB II",
+      "eventDate": "2026-11-30T20:15:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Kecskemét",
+      "odds": 1.55,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:38:15.582Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_2",
+      "categoryGroupName": "Magyar NB II (2. osztály)",
+      "categorySubKey": "hun_2",
+      "categorySubName": "🇭🇺 Magyar NB II"
+    },
+    {
+      "id": "1_kecskemtsoroksr_2026-11-30_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5600168",
+      "eventName": "Kecskemét - Soroksár",
+      "competitionName": "Magyarország - NB II",
+      "eventDate": "2026-11-30T20:15:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.68,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:38:15.582Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_2",
+      "categoryGroupName": "Magyar NB II (2. osztály)",
+      "categorySubKey": "hun_2",
+      "categorySubName": "🇭🇺 Magyar NB II"
+    },
+    {
+      "id": "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5600168",
+      "eventName": "Kecskemét - Soroksár",
+      "competitionName": "Magyarország - NB II",
+      "eventDate": "2026-11-30T20:15:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.61,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:38:15.582Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_2",
+      "categoryGroupName": "Magyar NB II (2. osztály)",
+      "categorySubKey": "hun_2",
+      "categorySubName": "🇭🇺 Magyar NB II"
     }
   ],
   "history": [
@@ -11118,7 +11184,10 @@
     "1_comojuventus_2026-11-29_glszm3535_kevesebbmint35",
     "1_lecceatalanta_2026-11-30_1x2_atalanta",
     "1_cagliarimilan_2026-11-30_1x2_milan",
-    "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem"
+    "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
+    "1_kecskemtsoroksr_2026-11-30_1x2_kecskemt",
+    "1_kecskemtsoroksr_2026-11-30_mindktcsapatszerezglt_igen",
+    "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
