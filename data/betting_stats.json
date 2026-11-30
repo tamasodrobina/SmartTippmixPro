@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-30T21:50:14.483Z",
+  "updatedAt": "2026-11-30T22:00:13.481Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 335,
-      "won": 204,
+      "totalChecked": 336,
+      "won": 205,
       "lost": 131,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 151,
-          "won": 97,
+          "totalChecked": 152,
+          "won": 98,
           "lost": 54,
           "winRate": 64
         },
@@ -83,28 +83,6 @@
   },
   "pendingTips": [
     {
-      "id": "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602228",
-      "eventName": "Espanyol - Getafe",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-11-30T21:00:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Nem",
-      "odds": 1.69,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-30T14:33:00.180Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
-    {
       "id": "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -172,6 +150,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Espanyol - Getafe",
+      "eventDate": "2026-11-30T21:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.69,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "0-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-11-30T22:00:13.481Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
     {
       "id": "1_cagliarimilan_2026-11-30_1x2_milan",
       "sportId": 1,
