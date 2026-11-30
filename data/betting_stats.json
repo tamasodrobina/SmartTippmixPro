@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:57:52.254Z",
+  "updatedAt": "2026-11-30T14:33:00.180Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "1_lecceatalanta_2026-11-30_1x2_atalanta",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602448",
+      "eventName": "Lecce - Atalanta",
+      "competitionName": "Olaszország - Olasz A",
+      "eventDate": "2026-11-30T18:30:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Atalanta",
+      "odds": 1.7,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_interval",
+      "addedAt": "2026-11-30T14:33:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
+    {
+      "id": "1_cagliarimilan_2026-11-30_1x2_milan",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602445",
+      "eventName": "Cagliari - Milan",
+      "competitionName": "Olaszország - Olasz A",
+      "eventDate": "2026-11-30T20:45:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Milan",
+      "odds": 1.66,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-11-30T14:33:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
+    {
+      "id": "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602228",
+      "eventName": "Espanyol - Getafe",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-11-30T21:00:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.69,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-11-30T14:33:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    }
+  ],
   "history": [
     {
       "id": "16_sanfranciscoseattle_2026-11-29_vendgcsapatpontszm205205_tbbmint205",
@@ -11048,7 +11115,10 @@
     "1_comojuventus_2026-11-29_1flidszgletszm5555_kevesebbmint55",
     "1_comojuventus_2026-11-29_hazaicsapatszerezgltmindktflidben_nem",
     "1_comojuventus_2026-11-29_szgletszm105105_kevesebbmint105",
-    "1_comojuventus_2026-11-29_glszm3535_kevesebbmint35"
+    "1_comojuventus_2026-11-29_glszm3535_kevesebbmint35",
+    "1_lecceatalanta_2026-11-30_1x2_atalanta",
+    "1_cagliarimilan_2026-11-30_1x2_milan",
+    "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -11223,5 +11293,6 @@
     "1_comojuventus_2026-11-29_1flidglszm1515_kevesebbmint15",
     "1_comojuventus_2026-11-29_bntetlapszm4545_kevesebbmint45",
     "1_comojuventus_2026-11-29_lesz11es_nem"
-  ]
+  ],
+  "ticketHistory": []
 }
