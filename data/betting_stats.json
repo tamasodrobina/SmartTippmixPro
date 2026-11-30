@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:51:16.511Z",
+  "updatedAt": "2026-11-30T14:54:00.180Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -345,6 +345,72 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_török_bajnokság",
       "categorySubName": "Török bajnokság"
+    },
+    {
+      "id": "1_algrianigria_2026-11-30_1x2_nigria",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5695188",
+      "eventName": "Algéria - Nigéria",
+      "competitionName": "Nemzetközi - Válogatott mérkőzés, női",
+      "eventDate": "2026-11-30T18:00:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Nigéria",
+      "odds": 1.42,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:54:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "women",
+      "categoryGroupName": "Női Labdarúgás (Klub & Válogatott)",
+      "categorySubKey": "w_válogatott_mérkőzés_női",
+      "categorySubName": "Válogatott mérkőzés, női"
+    },
+    {
+      "id": "1_algrianigria_2026-11-30_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5695188",
+      "eventName": "Algéria - Nigéria",
+      "competitionName": "Nemzetközi - Válogatott mérkőzés, női",
+      "eventDate": "2026-11-30T18:00:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.62,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:54:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "women",
+      "categoryGroupName": "Női Labdarúgás (Klub & Válogatott)",
+      "categorySubKey": "w_válogatott_mérkőzés_női",
+      "categorySubName": "Válogatott mérkőzés, női"
+    },
+    {
+      "id": "1_algrianigria_2026-11-30_zsiaihendikep055_nigria05",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5695188",
+      "eventName": "Algéria - Nigéria",
+      "competitionName": "Nemzetközi - Válogatott mérkőzés, női",
+      "eventDate": "2026-11-30T18:00:00+01:00",
+      "marketName": "Ázsiai Hendikep 0,5 (.5)",
+      "outcomeName": "Nigéria -0,5",
+      "odds": 1.47,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-11-30T14:54:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "women",
+      "categoryGroupName": "Női Labdarúgás (Klub & Válogatott)",
+      "categorySubKey": "w_válogatott_mérkőzés_női",
+      "categorySubName": "Válogatott mérkőzés, női"
     }
   ],
   "history": [
@@ -11325,7 +11391,10 @@
     "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195",
     "1_gztepeizmrtrabzonspor_2026-11-30_mindktcsapatszerezglt_igen",
     "1_gztepeizmrtrabzonspor_2026-11-30_dntetlennlattvisszajr_trabzonspor",
-    "1_gztepeizmrtrabzonspor_2026-11-30_kezdknthnygltszerez_salahmohamed1"
+    "1_gztepeizmrtrabzonspor_2026-11-30_kezdknthnygltszerez_salahmohamed1",
+    "1_algrianigria_2026-11-30_1x2_nigria",
+    "1_algrianigria_2026-11-30_mindktcsapatszerezglt_nem",
+    "1_algrianigria_2026-11-30_zsiaihendikep055_nigria05"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
