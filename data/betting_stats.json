@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:09:57.086Z",
+  "updatedAt": "2026-11-30T19:30:22.385Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_lecceatalanta_2026-11-30_1x2_atalanta",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602448",
-      "eventName": "Lecce - Atalanta",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-11-30T18:30:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Atalanta",
-      "odds": 1.7,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-30T14:33:00.180Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
-    },
     {
       "id": "1_cagliarimilan_2026-11-30_1x2_milan",
       "sportId": 1,
@@ -279,6 +257,28 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "1_lecceatalanta_2026-11-30_1x2_atalanta",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5602448",
+      "eventName": "Lecce - Atalanta",
+      "competitionName": "Olaszország - Olasz A",
+      "eventDate": "2026-11-30T18:30:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Atalanta",
+      "odds": 1.7,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_interval",
+      "addedAt": "2026-11-30T14:33:00.180Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
     }
   ],
   "history": [
@@ -11612,11 +11612,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-11-30T19:30:22.385Z",
           "replacement": null
         },
         {
