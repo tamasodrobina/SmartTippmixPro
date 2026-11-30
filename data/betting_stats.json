@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:39:35.382Z",
+  "updatedAt": "2026-11-30T14:42:49.518Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -11367,11 +11367,11 @@
     {
       "ticketId": "tkt_2122163098_3",
       "createdAt": "2026-11-30T14:39:35.381Z",
-      "updatedAt": "2026-11-30T14:39:35.381Z",
+      "updatedAt": "2026-11-30T14:42:49.518Z",
       "totalItemsCount": 3,
       "betBuilderCount": 0,
       "combinedOdds": 4.01,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 3.99,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Magas kockázatú, kizárólag gólváltásokra építő gyűjtőszelvény",
@@ -11434,7 +11434,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Magyarország - NB II",
+            "eventId": "5600168",
+            "eventName": "Kecskemét - Soroksár",
+            "eventDate": "2026-11-30T20:15:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "1X2 + Gólszám 1,5 (1.5)",
+            "outcomeName": "Hazai és több",
+            "odds": 1.75,
+            "riskCategory": "medium",
+            "riskScore": 5,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 64,
+            "whySafer": "Az eredeti 'mindkét csapat szerez gólt' tippnél komoly kockázatot jelentett, hogy a Kecskemét zárt védelme miatt a Soroksár esetleg gól nélkül marad. Az '1X2 + Gólszám 1,5 (Hazai és több)' opció ezzel szemben elegendőnek találja a hazai csapat dominanciáját és legalább két találatot a mérkőzésen, ami jobban illeszkedik a Kecskemét esélyesebb szerepléséhez.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 3,
