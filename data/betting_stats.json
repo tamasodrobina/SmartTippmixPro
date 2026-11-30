@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T19:30:22.385Z",
+  "updatedAt": "2026-11-30T19:40:14.991Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 330,
-      "won": 200,
+      "totalChecked": 331,
+      "won": 201,
       "lost": 130,
       "winRate": 61,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 64
         },
         "medium": {
-          "totalChecked": 167,
-          "won": 97,
+          "totalChecked": 168,
+          "won": 98,
           "lost": 70,
           "winRate": 58
         },
@@ -257,31 +257,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_lecceatalanta_2026-11-30_1x2_atalanta",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602448",
       "eventName": "Lecce - Atalanta",
-      "competitionName": "Olaszország - Olasz A",
       "eventDate": "2026-11-30T18:30:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
       "marketName": "1X2",
       "outcomeName": "Atalanta",
       "odds": 1.7,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-30T14:33:00.180Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "1-2",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-11-30T19:40:14.991Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_olasz_a",
       "categorySubName": "Olasz A"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_algrianigria_2026-11-30_zsiaihendikep055_nigria05",
       "sportId": 1,
