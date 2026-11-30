@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-30T21:20:23.284Z",
+  "updatedAt": "2026-11-30T21:50:14.483Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 334,
-      "won": 203,
+      "totalChecked": 335,
+      "won": 204,
       "lost": 131,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 150,
-          "won": 96,
+          "totalChecked": 151,
+          "won": 97,
           "lost": 54,
           "winRate": 64
         },
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_cagliarimilan_2026-11-30_1x2_milan",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602445",
-      "eventName": "Cagliari - Milan",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-11-30T20:45:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Milan",
-      "odds": 1.66,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-11-30T14:33:00.180Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
-    },
     {
       "id": "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
       "sportId": 1,
@@ -194,6 +172,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_cagliarimilan_2026-11-30_1x2_milan",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Cagliari - Milan",
+      "eventDate": "2026-11-30T20:45:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
+      "marketName": "1X2",
+      "outcomeName": "Milan",
+      "odds": 1.66,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "0-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-11-30T21:50:14.483Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
     {
       "id": "1_kecskemtsoroksr_2026-11-30_glszm2525_tbbmint25",
       "sportId": 1,
