@@ -6,6 +6,7 @@ import { state, dom } from './state.js';
 import { escapeHtml, formatHungarianDate, getSportIcon, parseJsonResponse, saveQueriedTipsLocally, renderTipHistoricalBadgeHtml } from './utils.js';
 import { getFilterSettings, buildEmptyStateDiagnosticHtml, bindQuickFixButtons } from './filters.js';
 import { loadBettingStats } from './statsPanel.js';
+import { loadTicketStats } from './ticketAnalysis.js';
 
 export function switchNav(navKey) {
   state.activeNav = navKey;
@@ -42,6 +43,7 @@ export function switchNav(navKey) {
     dom.mainHomeView.classList.add('hidden');
     dom.sportLeagueView.classList.add('hidden');
     if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.remove('hidden');
+    loadTicketStats(false);
     return;
   }
 

@@ -38,7 +38,8 @@ let state = {
   pendingTips: [],
   history: [],
   seenTipIds: [],
-  replacedTipIds: []
+  replacedTipIds: [],
+  ticketHistory: []
 };
 
 function normalizeMatchKey(name = '') {
@@ -62,9 +63,10 @@ export async function initTracker() {
         pendingTips: Array.isArray(parsed.pendingTips) ? parsed.pendingTips : [],
         history: Array.isArray(parsed.history) ? parsed.history : [],
         seenTipIds: Array.isArray(parsed.seenTipIds) ? parsed.seenTipIds : [],
-        replacedTipIds: Array.isArray(parsed.replacedTipIds) ? parsed.replacedTipIds : []
+        replacedTipIds: Array.isArray(parsed.replacedTipIds) ? parsed.replacedTipIds : [],
+        ticketHistory: Array.isArray(parsed.ticketHistory) ? parsed.ticketHistory : []
       };
-      console.log(`📊 Tracker betöltve: Foci ${state.stats.football.winRate}%, Tenisz ${state.stats.tennis.winRate}%, NFL ${state.stats.nfl.winRate}%, Függőben: ${state.pendingTips.length}, Előzmények: ${state.history.length}`);
+      console.log(`📊 Tracker betöltve: Foci ${state.stats.football.winRate}%, Tenisz ${state.stats.tennis.winRate}%, NFL ${state.stats.nfl.winRate}%, Függőben: ${state.pendingTips.length}, Előzmények: ${state.history.length}, Szelvények: ${state.ticketHistory.length}`);
     }
   } catch (err) {
     console.warn('⚠️ Hiba a helyi statisztika betöltésekor:', err.message);
@@ -2137,6 +2139,576 @@ KIZÁRÓLAG egy érvényes JSON formátumban válaszolj az alábbi struktúrába
     }
     isEvaluating = false;
   }
+
+  // A szelvény-elemzőben elmentett szelvényeket és csere-tippeket is kiértékeljük
+  await evaluatePendingTickets().catch(() => {});
+}
+
+// ============================================================================
+// 6/B. SZELVÉNY ELEMZŐ & CSERE-HATÉKONYSÁG TRACKER (TICKET & REPLACEMENT TRACKER)
+// ============================================================================
+
+function computeTicketFingerprintId(items = []) {
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const parts = items.map(it => `${norm(it.eventName)}_${norm(it.marketName)}_${norm(it.outcomeName)}`).sort();
+  let hash = 0;
+  const full = parts.join('|');
+  for (let i = 0; i < full.length; i++) {
+    hash = ((hash << 5) - hash + full.charCodeAt(i)) | 0;
+  }
+  return `tkt_${Math.abs(hash)}_${items.length}`;
+}
+
+function tryMatchOfficialSingleMarket(matchedEv, marketName, outcomeName) {
+  if (!matchedEv || !Array.isArray(matchedEv.markets)) return null;
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const stripPeriod = s => String(s || '').replace(/\s*-\s*(rendes játékidő|hosszabbítással)$/i, '').trim();
+  const cleanMarket = m => stripPeriod(String(m || '').split('(')[0]).trim().toLowerCase();
+  const baseMarketType = m => cleanMarket(m).replace(/[0-9,.\-+]+/g, '').replace(/\s+/g, ' ').trim();
+
+  let market = matchedEv.markets.find(m =>
+    cleanMarket(m.name) === cleanMarket(marketName) ||
+    norm(m.name) === norm(marketName) ||
+    (m.rawName && (cleanMarket(m.rawName) === cleanMarket(marketName) || norm(m.rawName) === norm(marketName)))
+  );
+
+  let outcome = null;
+  if (market && Array.isArray(market.outcomes)) {
+    outcome = market.outcomes.find(o => norm(o.name) === norm(outcomeName));
+  }
+
+  if (!outcome) {
+    const targetBase = baseMarketType(marketName);
+    const sameTypeMarketWithOutcome = matchedEv.markets.find(m =>
+      (baseMarketType(m.name) === targetBase || (m.rawName && baseMarketType(m.rawName) === targetBase)) &&
+      Array.isArray(m.outcomes) &&
+      m.outcomes.some(o => norm(o.name) === norm(outcomeName))
+    );
+    if (sameTypeMarketWithOutcome) {
+      market = sameTypeMarketWithOutcome;
+      outcome = sameTypeMarketWithOutcome.outcomes.find(o => norm(o.name) === norm(outcomeName));
+    }
+  }
+
+  // Speciális szinonimák szelvényekről (pl. "Ki nyeri? - Hosszabbítással" vs. "A mérkőzés győztese", vagy "Jacksonville (-7,5)" vs "Jacksonville -7,5")
+  if (!outcome) {
+    const cleanOut = norm(String(outcomeName || '').replace(/[()]/g, ' '));
+    const isWinnerMkt = /ki nyeri|mérkőzés győztese|^1x2$/i.test(cleanMarket(marketName));
+    for (const m of matchedEv.markets) {
+      if (!Array.isArray(m.outcomes)) continue;
+      const mClean = cleanMarket(m.name);
+      const mIsWinner = /ki nyeri|mérkőzés győztese|^1x2$/i.test(mClean);
+      if (isWinnerMkt && mIsWinner) {
+        const f = m.outcomes.find(o => norm(o.name) === cleanOut || norm(o.name).includes(cleanOut) || cleanOut.includes(norm(o.name)));
+        if (f && (f.result === 'winner' || f.result === 'loser' || f.result === 'void')) {
+          market = m;
+          outcome = f;
+          break;
+        }
+      }
+      if (cleanMarket(marketName).includes('hendikep') && mClean.includes('hendikep')) {
+        const f = m.outcomes.find(o => norm(String(o.name || '').replace(/[()]/g, ' ')) === cleanOut);
+        if (f && (f.result === 'winner' || f.result === 'loser' || f.result === 'void')) {
+          market = m;
+          outcome = f;
+          break;
+        }
+      }
+    }
+  }
+
+  if (!outcome && market && Array.isArray(market.outcomes) && market.outcomes.length === 2) {
+    const outLower = String(outcomeName || '').toLowerCase();
+    if (outLower.startsWith('több, mint') || outLower.startsWith('kevesebb, mint')) {
+      const dirPrefix = outLower.startsWith('több, mint') ? 'több, mint' : 'kevesebb, mint';
+      outcome = market.outcomes.find(o => String(o.name || '').toLowerCase().startsWith(dirPrefix));
+    }
+  }
+
+  if (outcome && (outcome.result === 'winner' || outcome.result === 'loser' || outcome.result === 'void')) {
+    let score = null;
+    if (matchedEv.fulltimeScore && typeof matchedEv.fulltimeScore.participant1Score !== 'undefined') {
+      score = `${matchedEv.fulltimeScore.participant1Score}-${matchedEv.fulltimeScore.participant2Score}`;
+    }
+    return {
+      won: outcome.result === 'winner',
+      isVoid: outcome.result === 'void',
+      score
+    };
+  }
+  return null;
+}
+
+async function findOfficialSettledMatchForBet(betObj) {
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const sportId = normalizeSportId(betObj.sportId || betObj.sportName, betObj.competitionName) || 1;
+  const targetEventNorm = norm(betObj.eventName);
+
+  const datesToTry = [];
+  const addDate = (dStr) => {
+    if (dStr && !datesToTry.includes(dStr)) datesToTry.push(dStr);
+  };
+
+  if (betObj.eventDate) {
+    const baseDate = String(betObj.eventDate).slice(0, 10);
+    addDate(baseDate);
+    try {
+      const dObj = new Date(baseDate);
+      addDate(new Date(dObj.getTime() - 24 * 3600 * 1000).toISOString().slice(0, 10));
+      addDate(new Date(dObj.getTime() + 24 * 3600 * 1000).toISOString().slice(0, 10));
+    } catch (_) {}
+  }
+
+  // Ha képről olvastuk be és a meccs már lezajlott (nincs eventDate a jövőbeli katalógusban), megnézzük az elmúlt 4 napot is!
+  const nowMs = Date.now();
+  for (let daysAgo = 0; daysAgo <= 4; daysAgo++) {
+    addDate(new Date(nowMs - daysAgo * 24 * 3600 * 1000).toISOString().slice(0, 10));
+  }
+
+  const matchesTeamNames = (candidateName) => {
+    const cNorm = norm(candidateName);
+    if (!cNorm || !targetEventNorm) return false;
+    if (cNorm === targetEventNorm || cNorm.includes(targetEventNorm) || targetEventNorm.includes(cNorm)) return true;
+    const parts = String(betObj.eventName || '').split(/\s*-\s*/).map(p => norm(p)).filter(p => p.length >= 3);
+    if (parts.length >= 2 && parts.every(p => cNorm.includes(p))) return true;
+    return false;
+  };
+
+  const candidates = [];
+
+  if (betObj.eventId && String(betObj.eventId).length >= 15) {
+    const proDet = await fetchTippmixProMatchDetails(String(betObj.eventId));
+    if (proDet && Array.isArray(proDet.markets) && proDet.markets.length > 0) {
+      candidates.push({ ev: proDet, method: 'tippmixpro_official' });
+    }
+  }
+
+  for (const d of datesToTry) {
+    const proList = await fetchTippmixProOfficialResults(sportId, d);
+    if (Array.isArray(proList) && proList.length > 0) {
+      const matchedSummary = proList.find(item => {
+        const me = item?.matchEntity;
+        if (!me) return false;
+        if (betObj.eventId && String(me.id) === String(betObj.eventId)) return true;
+        return matchesTeamNames(me.name);
+      });
+      if (matchedSummary?.matchEntity?.id) {
+        const proDet = await fetchTippmixProMatchDetails(matchedSummary.matchEntity.id);
+        if (proDet && Array.isArray(proDet.markets) && proDet.markets.length > 0) {
+          candidates.push({ ev: proDet, method: 'tippmixpro_official' });
+          break;
+        }
+      }
+    }
+  }
+
+  for (const d of datesToTry) {
+    const tmList = await fetchTippmixOfficialResults(sportId, d);
+    if (Array.isArray(tmList) && tmList.length > 0) {
+      const matchedTm = tmList.find(e =>
+        (betObj.eventId && String(e.id) === String(betObj.eventId)) ||
+        matchesTeamNames(e.name)
+      );
+      if (matchedTm && Array.isArray(matchedTm.markets) && matchedTm.markets.length > 0) {
+        candidates.push({ ev: matchedTm, method: 'tippmix_official' });
+        break;
+      }
+    }
+  }
+
+  return candidates;
+}
+
+async function evaluateTicketBetObject(betObj) {
+  if (!betObj || betObj.status === 'won' || betObj.status === 'lost' || betObj.status === 'void') {
+    return false;
+  }
+
+  if (betObj.eventDate) {
+    const evTime = new Date(betObj.eventDate).getTime();
+    const sportId = normalizeSportId(betObj.sportId || betObj.sportName, betObj.competitionName) || 1;
+    const durationMs = sportId === 16 ? 200 * 60 * 1000 : 110 * 60 * 1000;
+    if (!isNaN(evTime) && Date.now() < evTime + durationMs) {
+      return false; // A mérkőzés még nem fejeződött be
+    }
+  }
+
+  const candidates = await findOfficialSettledMatchForBet(betObj);
+  if (candidates.length === 0) return false;
+
+  const isBB = Boolean(betObj.isBetBuilder && Array.isArray(betObj.subSelections) && betObj.subSelections.length > 1);
+
+  if (isBB) {
+    let allSettled = true;
+    let anyLost = false;
+    let foundScore = null;
+    let usedMethod = 'tippmixpro_official';
+
+    for (const sub of betObj.subSelections) {
+      if (sub.status === 'won' || sub.status === 'lost' || sub.status === 'void') {
+        if (sub.status === 'lost') anyLost = true;
+        continue;
+      }
+      let subRes = null;
+      for (const cand of candidates) {
+        const r = tryMatchOfficialSingleMarket(cand.ev, sub.marketName, sub.outcomeName);
+        if (r) {
+          subRes = { ...r, method: cand.method };
+          break;
+        }
+      }
+      if (subRes) {
+        sub.status = subRes.isVoid ? 'void' : (subRes.won ? 'won' : 'lost');
+        if (sub.status === 'lost') anyLost = true;
+        if (subRes.score) foundScore = subRes.score;
+        usedMethod = subRes.method;
+      } else {
+        allSettled = false;
+      }
+    }
+
+    if (anyLost) {
+      betObj.status = 'lost';
+      betObj.won = false;
+      betObj.finalScore = foundScore || candidates[0]?.ev?.fulltimeScore ? `${candidates[0].ev.fulltimeScore.participant1Score}-${candidates[0].ev.fulltimeScore.participant2Score}` : null;
+      betObj.verificationMethod = usedMethod;
+      betObj.evaluatedAt = new Date().toISOString();
+      return true;
+    }
+
+    if (allSettled) {
+      betObj.status = 'won';
+      betObj.won = true;
+      betObj.finalScore = foundScore || (candidates[0]?.ev?.fulltimeScore ? `${candidates[0].ev.fulltimeScore.participant1Score}-${candidates[0].ev.fulltimeScore.participant2Score}` : null);
+      betObj.verificationMethod = usedMethod;
+      betObj.evaluatedAt = new Date().toISOString();
+      return true;
+    }
+
+    return false;
+  }
+
+  // Egyszeres (sima) fogadás kiértékelése
+  for (const cand of candidates) {
+    const res = tryMatchOfficialSingleMarket(cand.ev, betObj.marketName, betObj.outcomeName);
+    if (res) {
+      betObj.status = res.isVoid ? 'void' : (res.won ? 'won' : 'lost');
+      betObj.won = Boolean(res.won);
+      betObj.finalScore = res.score;
+      betObj.verificationMethod = cand.method;
+      betObj.evaluatedAt = new Date().toISOString();
+      return true;
+    }
+  }
+
+  return false;
+}
+
+export async function evaluatePendingTickets() {
+  if (!Array.isArray(state.ticketHistory) || state.ticketHistory.length === 0) return false;
+  let changed = false;
+
+  for (const ticket of state.ticketHistory) {
+    if (!ticket || !Array.isArray(ticket.items)) continue;
+    for (const item of ticket.items) {
+      const itemChanged = await evaluateTicketBetObject(item);
+      if (itemChanged) changed = true;
+
+      if (item.replacement) {
+        const repChanged = await evaluateTicketBetObject(item.replacement);
+        if (repChanged) changed = true;
+      }
+    }
+  }
+
+  if (changed) {
+    saveState();
+  }
+  return changed;
+}
+
+export async function recordAnalyzedTicket({ ticketSummary = {}, analyzedItems = [] }) {
+  if (!Array.isArray(analyzedItems) || analyzedItems.length === 0) return null;
+  if (!Array.isArray(state.ticketHistory)) state.ticketHistory = [];
+
+  const ticketId = computeTicketFingerprintId(analyzedItems);
+  const nowIso = new Date().toISOString();
+  const existingIdx = state.ticketHistory.findIndex(t => t && t.ticketId === ticketId);
+  const existingTicket = existingIdx >= 0 ? state.ticketHistory[existingIdx] : null;
+
+  const builtItems = analyzedItems.map((it, idx) => {
+    const itemIndex = Number(it.itemIndex) || (idx + 1);
+    const prevItem = existingTicket?.items?.find(x => Number(x.itemIndex) === itemIndex) || null;
+    const sportId = normalizeSportId(it.sportId || it.sportName, it.competitionName) || 1;
+    const rInfo = determineRiskCategory(it);
+
+    const subs = Array.isArray(it.subSelections) ? it.subSelections.map((s, sIdx) => ({
+      marketName: s.marketName || '',
+      outcomeName: s.outcomeName || '',
+      status: prevItem?.subSelections?.[sIdx]?.status || 'pending'
+    })) : [];
+
+    return {
+      itemIndex,
+      sportId,
+      sportName: sportId === 16 ? 'Amerikai futball (NFL)' : (sportId === 5 ? 'Tenisz' : 'Labdarúgás (Foci)'),
+      competitionName: it.competitionName || '',
+      eventId: it.eventId || prevItem?.eventId || null,
+      eventName: it.eventName || '',
+      eventDate: it.eventDate || prevItem?.eventDate || null,
+      isBetBuilder: Boolean(it.isBetBuilder || subs.length > 1),
+      marketName: it.marketName || '',
+      outcomeName: it.outcomeName || '',
+      odds: Number(it.odds) || 1.5,
+      subSelections: subs,
+      riskCategory: rInfo.category,
+      riskScore: rInfo.score,
+      riskLevel: rInfo.label,
+      estimatedProbability: Number(it.estimatedProbability) || 50,
+      status: prevItem?.status || 'pending',
+      won: prevItem?.won ?? null,
+      finalScore: prevItem?.finalScore || null,
+      verificationMethod: prevItem?.verificationMethod || null,
+      evaluatedAt: prevItem?.evaluatedAt || null,
+      replacement: prevItem?.replacement || null
+    };
+  });
+
+  const ticketEntry = {
+    ticketId,
+    createdAt: existingTicket?.createdAt || nowIso,
+    updatedAt: nowIso,
+    totalItemsCount: builtItems.length,
+    betBuilderCount: builtItems.filter(i => i.isBetBuilder).length,
+    combinedOdds: Number(ticketSummary.combinedOdds) || Number(builtItems.reduce((a, b) => a * b.odds, 1).toFixed(2)),
+    newCombinedOdds: existingTicket?.newCombinedOdds || null,
+    overallRiskLevel: ticketSummary.overallRiskLevel || 'Közepes',
+    overallRiskScore: Number(ticketSummary.overallRiskScore) || 5,
+    overallVerdictTitle: ticketSummary.overallVerdictTitle || `${builtItems.length}es szelvény`,
+    items: builtItems
+  };
+
+  if (existingIdx >= 0) {
+    state.ticketHistory[existingIdx] = ticketEntry;
+  } else {
+    state.ticketHistory.unshift(ticketEntry);
+    if (state.ticketHistory.length > 200) {
+      state.ticketHistory = state.ticketHistory.slice(0, 200);
+    }
+  }
+
+  saveState();
+  await evaluatePendingTickets().catch(() => {});
+  return ticketEntry;
+}
+
+export async function recordTicketReplacements({ ticketId, analyzedItems = [], replacements = [], updatedTicketSummary = {} }) {
+  if (!Array.isArray(state.ticketHistory)) state.ticketHistory = [];
+  const resolvedId = ticketId || computeTicketFingerprintId(analyzedItems);
+
+  let ticket = state.ticketHistory.find(t => t && t.ticketId === resolvedId);
+  if (!ticket && analyzedItems.length > 0) {
+    ticket = await recordAnalyzedTicket({
+      ticketSummary: { combinedOdds: updatedTicketSummary.oldCombinedOdds },
+      analyzedItems
+    });
+  }
+  if (!ticket) return null;
+
+  ticket.updatedAt = new Date().toISOString();
+  if (updatedTicketSummary.newCombinedOdds) {
+    ticket.newCombinedOdds = Number(updatedTicketSummary.newCombinedOdds);
+  }
+
+  for (const rep of replacements) {
+    const idx = Number(rep.itemIndex || rep.originalItem?.itemIndex);
+    const targetItem = ticket.items.find(it => Number(it.itemIndex) === idx);
+    if (!targetItem || !rep.replacementTip) continue;
+
+    const rTip = rep.replacementTip;
+    const sportId = normalizeSportId(rTip.sportId || rTip.sportName, rTip.competitionName) || targetItem.sportId || 1;
+    const rInfo = determineRiskCategory({
+      odds: rTip.odds,
+      riskScore: rTip.riskScore,
+      riskLevel: rTip.riskLevel
+    });
+
+    targetItem.replacement = {
+      sportId,
+      sportName: sportId === 16 ? 'Amerikai futball (NFL)' : (sportId === 5 ? 'Tenisz' : 'Labdarúgás (Foci)'),
+      competitionName: rTip.competitionName || targetItem.competitionName || '',
+      eventId: rTip.eventId || (rTip.eventName === targetItem.eventName ? targetItem.eventId : null),
+      eventName: rTip.eventName || targetItem.eventName,
+      eventDate: rTip.eventDate || (rTip.eventName === targetItem.eventName ? targetItem.eventDate : null),
+      isBetBuilder: false,
+      marketName: rTip.marketName || '',
+      outcomeName: rTip.outcomeName || '',
+      odds: Number(rTip.odds) || 1.5,
+      riskCategory: rInfo.category,
+      riskScore: rInfo.score,
+      riskLevel: rInfo.label,
+      estimatedProbability: Number(rTip.estimatedProbability) || 65,
+      whySafer: rTip.whySafer || '',
+      status: 'pending',
+      won: null,
+      finalScore: null,
+      verificationMethod: null,
+      evaluatedAt: null
+    };
+  }
+
+  saveState();
+  await evaluatePendingTickets().catch(() => {});
+  return ticket;
+}
+
+export function getTicketStats() {
+  const tickets = Array.isArray(state.ticketHistory) ? state.ticketHistory : [];
+
+  // 1. AI Csere-Mérleg (Lecserélt eredeti kockázatos tipp vs. AI biztonságosabb csere-tipp)
+  const replacementComparison = {
+    totalPairs: 0,
+    evaluatedPairs: 0,
+    pendingPairs: 0,
+    originalChecked: 0,
+    originalWon: 0,
+    originalWinRate: 0,
+    replacementChecked: 0,
+    replacementWon: 0,
+    replacementWinRate: 0,
+    savedByAiCount: 0,      // Eredeti VESZTETT ❌, de az AI Csere NYERT ✅ (Megmentett fogadás!)
+    bothWonCount: 0,        // Mindkettő nyert ✅ / ✅
+    bothLostCount: 0,       // Mindkettő vesztett ❌ / ❌
+    originalBetterCount: 0  // Eredeti nyert ✅, AI Csere vesztett ❌
+  };
+
+  // 2. AI Veszély-jelző / Kockázat-kalibráció a szelvényeken lévő eredeti tippekre
+  const riskCalibration = {
+    overall: { totalChecked: 0, won: 0, lost: 0, winRate: 0, pendingCount: 0 },
+    low: { totalChecked: 0, won: 0, lost: 0, winRate: 0, pendingCount: 0 },
+    medium: { totalChecked: 0, won: 0, lost: 0, winRate: 0, pendingCount: 0 },
+    high: { totalChecked: 0, won: 0, lost: 0, winRate: 0, pendingCount: 0 }
+  };
+
+  // 3. Komplett Szelvény-szintű mérleg
+  const ticketLevelSummary = {
+    totalTickets: tickets.length,
+    settledTickets: 0,
+    pendingTickets: 0,
+    originalPerfectTickets: 0,
+    optimizedPerfectTickets: 0,
+    ticketsSavedByAi: 0
+  };
+
+  for (const tkt of tickets) {
+    if (!tkt || !Array.isArray(tkt.items) || tkt.items.length === 0) continue;
+
+    let allOrigSettled = true;
+    let allOrigWon = true;
+    let allOptSettled = true;
+    let allOptWon = true;
+    let hasAnyReplacement = false;
+
+    for (const item of tkt.items) {
+      const rCat = item.riskCategory || (Number(item.riskScore) >= 7 ? 'high' : (Number(item.riskScore) <= 3 ? 'low' : 'medium'));
+      const rBucket = riskCalibration[rCat] || riskCalibration.medium;
+
+      if (item.status === 'won' || item.status === 'lost') {
+        const isW = item.status === 'won';
+        riskCalibration.overall.totalChecked++;
+        rBucket.totalChecked++;
+        if (isW) {
+          riskCalibration.overall.won++;
+          rBucket.won++;
+        } else {
+          riskCalibration.overall.lost++;
+          rBucket.lost++;
+          allOrigWon = false;
+        }
+      } else if (item.status !== 'void') {
+        riskCalibration.overall.pendingCount++;
+        rBucket.pendingCount++;
+        allOrigSettled = false;
+        allOrigWon = false;
+      }
+
+      // Ha volt AI csere erre a tételre
+      if (item.replacement) {
+        hasAnyReplacement = true;
+        replacementComparison.totalPairs++;
+        const rep = item.replacement;
+
+        const origSettled = item.status === 'won' || item.status === 'lost';
+        const repSettled = rep.status === 'won' || rep.status === 'lost';
+
+        if (origSettled) {
+          replacementComparison.originalChecked++;
+          if (item.status === 'won') replacementComparison.originalWon++;
+        }
+        if (repSettled) {
+          replacementComparison.replacementChecked++;
+          if (rep.status === 'won') replacementComparison.replacementWon++;
+          if (rep.status === 'lost') allOptWon = false;
+        } else if (rep.status !== 'void') {
+          allOptSettled = false;
+          allOptWon = false;
+        }
+
+        if (origSettled && repSettled) {
+          replacementComparison.evaluatedPairs++;
+          const oW = item.status === 'won';
+          const rW = rep.status === 'won';
+          if (!oW && rW) replacementComparison.savedByAiCount++;
+          else if (oW && rW) replacementComparison.bothWonCount++;
+          else if (!oW && !rW) replacementComparison.bothLostCount++;
+          else if (oW && !rW) replacementComparison.originalBetterCount++;
+        } else {
+          replacementComparison.pendingPairs++;
+        }
+      } else {
+        // Megtartott tétel az optimalizált szelvényen
+        if (item.status === 'lost') {
+          allOptWon = false;
+        } else if (item.status !== 'won' && item.status !== 'void') {
+          allOptSettled = false;
+          allOptWon = false;
+        }
+      }
+    }
+
+    if (allOrigSettled) {
+      ticketLevelSummary.settledTickets++;
+      if (allOrigWon) ticketLevelSummary.originalPerfectTickets++;
+      if (allOptSettled && allOptWon) {
+        ticketLevelSummary.optimizedPerfectTickets++;
+        if (!allOrigWon && hasAnyReplacement) {
+          ticketLevelSummary.ticketsSavedByAi++;
+        }
+      }
+    } else {
+      ticketLevelSummary.pendingTickets++;
+    }
+  }
+
+  for (const k of ['overall', 'low', 'medium', 'high']) {
+    const b = riskCalibration[k];
+    b.winRate = b.totalChecked > 0 ? Math.round((b.won / b.totalChecked) * 100) : 0;
+  }
+
+  replacementComparison.originalWinRate = replacementComparison.originalChecked > 0
+    ? Math.round((replacementComparison.originalWon / replacementComparison.originalChecked) * 100)
+    : 0;
+  replacementComparison.replacementWinRate = replacementComparison.replacementChecked > 0
+    ? Math.round((replacementComparison.replacementWon / replacementComparison.replacementChecked) * 100)
+    : 0;
+
+  return {
+    ok: true,
+    replacementComparison,
+    riskCalibration,
+    ticketLevelSummary,
+    tickets: tickets.slice(0, 50)
+  };
 }
 
 // 7. GITHUB SZINKRONIZÁCIÓ
@@ -2261,6 +2833,24 @@ async function pullFromGitHub() {
       // Biztosítjuk, hogy ami már bekerült a kiértékelt history-ba, az soha ne maradjon bent a pendingTips-ben!
       const evaluatedIds = new Set((state.history || []).map(h => h?.id).filter(Boolean));
       state.pendingTips = (state.pendingTips || []).filter(p => p && !evaluatedIds.has(p.id));
+
+      // SZELVÉNY ELŐZMÉNYEK (ticketHistory) UNIÓJA
+      if (Array.isArray(remoteState.ticketHistory)) {
+        const tktMap = new Map();
+        for (const t of state.ticketHistory || []) {
+          if (t && t.ticketId) tktMap.set(t.ticketId, t);
+        }
+        for (const rt of remoteState.ticketHistory) {
+          if (!rt || !rt.ticketId) continue;
+          const loc = tktMap.get(rt.ticketId);
+          if (!loc || new Date(rt.updatedAt || 0) > new Date(loc.updatedAt || 0)) {
+            tktMap.set(rt.ticketId, rt);
+          }
+        }
+        state.ticketHistory = Array.from(tktMap.values())
+          .sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0))
+          .slice(0, 200);
+      }
 
       enrichAllStateTips();
 

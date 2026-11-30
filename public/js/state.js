@@ -42,7 +42,8 @@ export const state = {
 
   // Szelvény elemzés állapota
   ticketImages: [], // [{ mimeType, dataUrl, name }]
-  lastTicketAnalysis: null // { ticketSummary, analyzedItems }
+  lastTicketAnalysis: null, // { ticketId, ticketSummary, analyzedItems }
+  ticketHistoryOpen: false
 };
 
 export const dom = {
@@ -87,6 +88,13 @@ export const dom = {
   ticketAnalysisView: document.getElementById('ticketAnalysisView'),
 
   // Szelvény elemzés DOM elemek
+  ticketStatsDashboard: document.getElementById('ticketStatsDashboard'),
+  refreshTicketStatsBtn: document.getElementById('refreshTicketStatsBtn'),
+  toggleTicketHistoryBtn: document.getElementById('toggleTicketHistoryBtn'),
+  ticketHistoryBtnLabel: document.getElementById('ticketHistoryBtnLabel'),
+  ticketHistoryChevron: document.getElementById('ticketHistoryChevron'),
+  ticketStatsCardsContainer: document.getElementById('ticketStatsCardsContainer'),
+  ticketHistoryLogPanel: document.getElementById('ticketHistoryLogPanel'),
   ticketDropZone: document.getElementById('ticketDropZone'),
   ticketFileInput: document.getElementById('ticketFileInput'),
   ticketPreviewWrapper: document.getElementById('ticketPreviewWrapper'),

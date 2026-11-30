@@ -165,6 +165,322 @@ export function initTicketAnalysisControls() {
       runTicketReplacement();
     });
   }
+
+  if (dom.refreshTicketStatsBtn) {
+    dom.refreshTicketStatsBtn.addEventListener('click', () => {
+      loadTicketStats(true);
+    });
+  }
+
+  if (dom.toggleTicketHistoryBtn) {
+    dom.toggleTicketHistoryBtn.addEventListener('click', () => {
+      state.ticketHistoryOpen = !state.ticketHistoryOpen;
+      if (dom.ticketHistoryLogPanel) {
+        dom.ticketHistoryLogPanel.classList.toggle('hidden', !state.ticketHistoryOpen);
+      }
+      if (dom.ticketHistoryChevron) {
+        dom.ticketHistoryChevron.style.transform = state.ticketHistoryOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+      }
+    });
+  }
+}
+
+export async function loadTicketStats(forceEvaluate = false) {
+  try {
+    const url = forceEvaluate ? '/api/ticket-stats?evaluate=1' : '/api/ticket-stats';
+    const res = await fetch(url);
+    const data = await res.json();
+    if (data && data.ok) {
+      renderTicketStatsDashboard(data);
+    }
+  } catch (err) {
+    console.warn('Szelvény statisztika lekérési hiba:', err);
+  }
+}
+
+function renderStatusBadgeHtml(status, finalScore = null) {
+  const scorePart = finalScore ? ` (${escapeHtml(finalScore)})` : '';
+  if (status === 'won') {
+    return `<span class="px-2 py-0.5 rounded-md bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 text-[10px] font-black whitespace-nowrap">✅ NYERT${scorePart}</span>`;
+  }
+  if (status === 'lost') {
+    return `<span class="px-2 py-0.5 rounded-md bg-rose-500/20 border border-rose-500/50 text-rose-300 text-[10px] font-black whitespace-nowrap">❌ VESZTETT${scorePart}</span>`;
+  }
+  if (status === 'void') {
+    return `<span class="px-2 py-0.5 rounded-md bg-slate-800 border border-slate-600 text-slate-300 text-[10px] font-bold whitespace-nowrap">🔄 TÖRÖLVE</span>`;
+  }
+  return `<span class="px-2 py-0.5 rounded-md bg-amber-950/60 border border-amber-500/40 text-amber-300 text-[10px] font-bold whitespace-nowrap">⏳ FÜGGŐBEN</span>`;
+}
+
+export function renderTicketStatsDashboard(statsData) {
+  if (!statsData || !dom.ticketStatsCardsContainer) return;
+
+  const rep = statsData.replacementComparison || {};
+  const cal = statsData.riskCalibration || {};
+  const tSum = statsData.ticketLevelSummary || {};
+  const tickets = Array.isArray(statsData.tickets) ? statsData.tickets : [];
+
+  if (dom.ticketHistoryBtnLabel) {
+    dom.ticketHistoryBtnLabel.textContent = `Korábbi Szelvények & Cserék (${tickets.length})`;
+  }
+
+  const origRateText = rep.originalChecked > 0 ? `${rep.originalWinRate}%` : `--%`;
+  const origCountText = `(${rep.originalWon || 0}/${rep.originalChecked || 0} nyert)`;
+  const repRateText = rep.replacementChecked > 0 ? `${rep.replacementWinRate}%` : `--%`;
+  const repCountText = `(${rep.replacementWon || 0}/${rep.replacementChecked || 0} nyert)`;
+
+  const lowCal = cal.low || { totalChecked: 0, won: 0, winRate: 0, pendingCount: 0 };
+  const medCal = cal.medium || { totalChecked: 0, won: 0, winRate: 0, pendingCount: 0 };
+  const highCal = cal.high || { totalChecked: 0, won: 0, winRate: 0, pendingCount: 0 };
+
+  const lowCalTxt = lowCal.totalChecked > 0 ? `${lowCal.winRate}% (${lowCal.won}/${lowCal.totalChecked})` : `--% (0/0)`;
+  const medCalTxt = medCal.totalChecked > 0 ? `${medCal.winRate}% (${medCal.won}/${medCal.totalChecked})` : `--% (0/0)`;
+  const highCalTxt = highCal.totalChecked > 0 ? `${highCal.winRate}% (${highCal.won}/${highCal.totalChecked})` : `--% (0/0)`;
+
+  dom.ticketStatsCardsContainer.innerHTML = `
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 text-xs">
+
+      <!-- 1. KÁRTYA: AI CSERE-MÉRLEG (EREDETI KOCKÁZATOS TIPP VS. AI CSERE-TIPP) -->
+      <div class="bg-slate-950/90 p-3.5 rounded-xl border border-emerald-500/35 flex flex-col justify-between gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/35 flex items-center justify-center text-base shrink-0">🔄</div>
+            <div>
+              <span class="font-extrabold text-white text-[13px] block leading-tight">AI CSERE-MÉRLEG</span>
+              <span class="text-[10px] text-slate-400">Lecserélt veszélyes tipp vs. AI javaslat (${rep.totalPairs || 0} pár${rep.pendingPairs > 0 ? `, ${rep.pendingPairs} vár` : ''})</span>
+            </div>
+          </div>
+          <span class="px-2 py-1 rounded-lg bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[11px] font-black shrink-0" title="Az eredeti kockázatos tipp elbukott, de az AI által helyette javasolt tipp bejött!">
+            🏆 ${rep.savedByAiCount || 0} megmentve
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded-lg bg-rose-950/25 border border-rose-500/30 text-center">
+            <span class="text-[10px] font-bold uppercase text-rose-300 block">❌ Lecserélt tippek</span>
+            <span class="text-sm font-black text-rose-400 block mt-0.5">${origRateText}</span>
+            <span class="text-[10px] text-slate-400 block">${origCountText}</span>
+          </div>
+          <div class="p-2 rounded-lg bg-emerald-950/30 border border-emerald-500/40 text-center">
+            <span class="text-[10px] font-bold uppercase text-emerald-300 block">✅ AI Csere-tippek</span>
+            <span class="text-sm font-black text-emerald-400 block mt-0.5">${repRateText}</span>
+            <span class="text-[10px] text-slate-400 block">${repCountText}</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-1 pt-2 border-t border-slate-800/80 text-center text-[10px]">
+          <div class="px-1 py-1 rounded bg-emerald-950/40 border border-emerald-500/30" title="Eredeti vesztett ❌, AI csere nyert ✅">
+            <span class="block text-emerald-300 font-bold">🏆 Mentés</span>
+            <span class="font-black text-white">${rep.savedByAiCount || 0} db</span>
+          </div>
+          <div class="px-1 py-1 rounded bg-slate-900 border border-slate-800" title="Az eredeti és az AI csere is nyert">
+            <span class="block text-slate-300 font-semibold">✅/✅ Mindkettő</span>
+            <span class="font-bold text-white">${rep.bothWonCount || 0} db</span>
+          </div>
+          <div class="px-1 py-1 rounded bg-slate-900 border border-slate-800" title="Eredeti nyert, AI csere vesztett">
+            <span class="block text-amber-300 font-semibold">⚠️ Eredeti</span>
+            <span class="font-bold text-white">${rep.originalBetterCount || 0} db</span>
+          </div>
+          <div class="px-1 py-1 rounded bg-slate-900 border border-slate-800" title="Egyik sem jött be">
+            <span class="block text-rose-300 font-semibold">❌/❌ Egyik se</span>
+            <span class="font-bold text-white">${rep.bothLostCount || 0} db</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. KÁRTYA: AI VESZÉLY-JELZŐ PONTOSSÁGA A SZELVÉNYEKEN -->
+      <div class="bg-slate-950/90 p-3.5 rounded-xl border border-amber-500/35 flex flex-col justify-between gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-lg bg-amber-500/15 border border-amber-500/35 flex items-center justify-center text-base shrink-0">🎯</div>
+            <div>
+              <span class="font-extrabold text-white text-[13px] block leading-tight">AI KOCKÁZAT-KALIBRÁCIÓ</span>
+              <span class="text-[10px] text-slate-400">A szelvény-tippek valós bejövetele az AI kockázata szerint</span>
+            </div>
+          </div>
+          <span class="text-xs font-black text-amber-300 shrink-0">
+            ${cal.overall?.totalChecked > 0 ? `${cal.overall.winRate}% (${cal.overall.won}/${cal.overall.totalChecked})` : '0/0'}
+          </span>
+        </div>
+
+        <p class="text-[11px] text-slate-400 leading-relaxed">
+          Megmutatja, hogy a feltöltött szelvényeken szereplő tippek hány %-ban jöttek be aszerint, hogy az AI milyen kockázati szintre sorolta őket:
+        </p>
+
+        <div class="grid grid-cols-3 gap-1.5 pt-2 border-t border-slate-800/80 text-center">
+          <div class="h-12 flex flex-col items-center justify-center bg-emerald-950/35 border border-emerald-800/50 rounded-lg px-1">
+            <span class="text-emerald-400 text-[10px] font-bold uppercase leading-tight">Stabil (1–3)</span>
+            <span class="font-extrabold text-white text-[11px] leading-tight mt-0.5">${lowCalTxt}</span>
+          </div>
+          <div class="h-12 flex flex-col items-center justify-center bg-amber-950/35 border border-amber-800/50 rounded-lg px-1">
+            <span class="text-amber-400 text-[10px] font-bold uppercase leading-tight">Közepes (4–6)</span>
+            <span class="font-extrabold text-white text-[11px] leading-tight mt-0.5">${medCalTxt}</span>
+          </div>
+          <div class="h-12 flex flex-col items-center justify-center bg-rose-950/35 border border-rose-800/50 rounded-lg px-1" title="Amit az AI veszélyesnek (7-10/10) ítél a szelvényen, az milyen arányban jön be">
+            <span class="text-rose-400 text-[10px] font-bold uppercase leading-tight">Veszélyes (7–10)</span>
+            <span class="font-extrabold text-white text-[11px] leading-tight mt-0.5">${highCalTxt}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. KÁRTYA: KOMPLETT SZELVÉNY-SZINTŰ MÉRLEG -->
+      <div class="bg-slate-950/90 p-3.5 rounded-xl border border-indigo-500/35 flex flex-col justify-between gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-lg bg-indigo-500/15 border border-indigo-500/35 flex items-center justify-center text-base shrink-0">🧾</div>
+            <div>
+              <span class="font-extrabold text-white text-[13px] block leading-tight">KOMPLETT SZELVÉNY MÉRLEG</span>
+              <span class="text-[10px] text-slate-400">Telitalálatos szelvények (Eredeti vs. AI Optimalizált)</span>
+            </div>
+          </div>
+          <span class="px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-[10px] font-bold text-slate-300 shrink-0">
+            ${tSum.totalTickets || 0} szelvény (${tSum.pendingTickets || 0} vár)
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <div class="p-2 rounded-lg bg-slate-900/90 border border-slate-800 text-center">
+            <span class="text-[10px] font-bold uppercase text-slate-400 block">Eredeti Telitalálat</span>
+            <span class="text-sm font-black text-white block mt-0.5">${tSum.originalPerfectTickets || 0} / ${tSum.settledTickets || 0} db</span>
+          </div>
+          <div class="p-2 rounded-lg bg-emerald-950/25 border border-emerald-500/35 text-center">
+            <span class="text-[10px] font-bold uppercase text-emerald-300 block">AI Cserével Telitalálat</span>
+            <span class="text-sm font-black text-emerald-400 block mt-0.5">${tSum.optimizedPerfectTickets || 0} / ${tSum.settledTickets || 0} db</span>
+          </div>
+        </div>
+
+        <div class="p-2 rounded-lg bg-indigo-950/30 border border-indigo-500/30 flex items-center justify-between text-[11px]">
+          <span class="text-indigo-200 font-semibold">🏆 AI által teljesen megmentett szelvény:</span>
+          <strong class="text-emerald-400 font-black">${tSum.ticketsSavedByAi || 0} db</strong>
+        </div>
+      </div>
+
+    </div>
+  `;
+
+  // Lenyitható Korábbi Szelvények & Cserék Naplója
+  if (!dom.ticketHistoryLogPanel) return;
+
+  if (tickets.length === 0) {
+    dom.ticketHistoryLogPanel.innerHTML = `
+      <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800 text-center text-xs text-slate-400">
+        Még nincs elmentett szelvény. Tölts fel egy szelvényképet lent, és a rendszer automatikusan nyomon követi a tippek és az AI-cserék eredményét!
+      </div>
+    `;
+    return;
+  }
+
+  dom.ticketHistoryLogPanel.innerHTML = tickets.map((tkt, tIdx) => {
+    const items = Array.isArray(tkt.items) ? tkt.items : [];
+    const createdStr = formatHungarianDate(tkt.createdAt);
+    const hasReps = items.some(i => Boolean(i.replacement));
+
+    const allOrigSettled = items.every(i => i.status === 'won' || i.status === 'lost' || i.status === 'void');
+    const allOrigWon = allOrigSettled && items.every(i => i.status === 'won' || i.status === 'void');
+    const allOptSettled = items.every(i => {
+      const target = i.replacement || i;
+      return target.status === 'won' || target.status === 'lost' || target.status === 'void';
+    });
+    const allOptWon = allOptSettled && items.every(i => {
+      const target = i.replacement || i;
+      return target.status === 'won' || target.status === 'void';
+    });
+
+    let ticketVerdictBadge = `<span class="px-2.5 py-0.5 rounded-full bg-amber-950/70 border border-amber-500/40 text-amber-300 text-[10px] font-bold">⏳ Mérkőzések folyamatban</span>`;
+    if (allOrigSettled) {
+      if (!allOrigWon && allOptWon && hasReps) {
+        ticketVerdictBadge = `<span class="px-2.5 py-0.5 rounded-full bg-emerald-500 text-slate-950 text-[10px] font-black">🏆 AI CSERÉVEL TELITALÁLAT (MEGMENTVE!)</span>`;
+      } else if (allOrigWon) {
+        ticketVerdictBadge = `<span class="px-2.5 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-500/50 text-emerald-300 text-[10px] font-black">✅ Eredeti szelvény is telitalálat</span>`;
+      } else {
+        const origWonCnt = items.filter(i => i.status === 'won').length;
+        const optWonCnt = items.filter(i => (i.replacement || i).status === 'won').length;
+        ticketVerdictBadge = `<span class="px-2.5 py-0.5 rounded-full bg-slate-800 border border-slate-700 text-slate-300 text-[10px] font-bold">Lezárult: Eredeti ${origWonCnt}/${items.length} nyert${hasReps ? ` • AI Optimalizált: ${optWonCnt}/${items.length} nyert` : ''}</span>`;
+      }
+    }
+
+    const itemsRowsHtml = items.map(it => {
+      const subs = Array.isArray(it.subSelections) ? it.subSelections : [];
+      const rep = it.replacement;
+
+      const subsBadgesHtml = it.isBetBuilder && subs.length > 1
+        ? `<div class="flex flex-wrap items-center gap-1.5 mt-1">
+            ${subs.map(s => {
+              const sIcon = s.status === 'won' ? '✅' : (s.status === 'lost' ? '❌' : '⏳');
+              return `<span class="px-1.5 py-0.5 rounded bg-slate-950 border border-slate-800 text-[10px] text-slate-300">${sIcon} ${escapeHtml(s.marketName)}: <strong class="text-white">${escapeHtml(s.outcomeName)}</strong></span>`;
+            }).join('')}
+          </div>`
+        : '';
+
+      let replacementBlockHtml = '';
+      if (rep) {
+        const isSaved = it.status === 'lost' && rep.status === 'won';
+        replacementBlockHtml = `
+          <div class="mt-2 p-2.5 rounded-xl ${isSaved ? 'bg-emerald-950/40 border border-emerald-400/60' : 'bg-emerald-950/20 border border-emerald-500/30'} flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 text-[10px] font-black uppercase">🔄 AI Csere-javaslat</span>
+                ${isSaved ? `<span class="px-2 py-0.5 rounded bg-emerald-500 text-slate-950 text-[10px] font-black uppercase">🏆 MEGMENTETT FOGADÁS!</span>` : ''}
+                <span class="text-xs font-black text-white">${escapeHtml(rep.eventName)}</span>
+              </div>
+              <div class="text-xs text-slate-300 mt-0.5">
+                ${escapeHtml(rep.marketName)}: <strong class="text-emerald-400">${escapeHtml(rep.outcomeName)}</strong>
+                <span class="text-amber-300 font-bold ml-1">(${Number(rep.odds).toFixed(2)})</span>
+                <span class="text-[10px] text-slate-400 ml-1">• Kockázat: ${rep.riskScore}/10</span>
+              </div>
+            </div>
+            <div class="shrink-0 self-end sm:self-center">
+              ${renderStatusBadgeHtml(rep.status, rep.finalScore)}
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="p-2.5 sm:p-3 rounded-xl bg-slate-900/90 border border-slate-800/90 space-y-1">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-xs font-black text-white">#${it.itemIndex}. ${escapeHtml(it.eventName)}</span>
+                ${it.isBetBuilder ? `<span class="px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/35 text-[9px] font-black">🔗 Fogadáskészítő</span>` : ''}
+                <span class="text-[10px] px-1.5 py-0.2 rounded bg-slate-950 border border-slate-800 text-slate-400 font-bold">AI Kockázat: ${it.riskScore}/10 (${escapeHtml(it.riskLevel)})</span>
+              </div>
+              <div class="text-xs text-slate-300 mt-0.5">
+                ${escapeHtml(it.marketName)}: <strong class="text-amber-300">${escapeHtml(it.outcomeName)}</strong>
+                <span class="text-white font-black ml-1">(${Number(it.odds).toFixed(2)})</span>
+              </div>
+              ${subsBadgesHtml}
+            </div>
+            <div class="shrink-0 self-end sm:self-center">
+              ${renderStatusBadgeHtml(it.status, it.finalScore)}
+            </div>
+          </div>
+          ${replacementBlockHtml}
+        </div>
+      `;
+    }).join('');
+
+    return `
+      <div class="rounded-2xl bg-slate-950/95 border border-slate-800 p-3.5 sm:p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800/80 pb-2.5">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2 py-0.5 rounded-lg bg-amber-500/20 border border-amber-500/40 text-amber-300 text-xs font-black">
+              🧾 #${tickets.length - tIdx}. Szelvény (${items.length} tétel)
+            </span>
+            <span class="text-xs text-slate-400">🕒 ${escapeHtml(createdStr)}</span>
+            <span class="text-xs text-slate-300 font-bold">
+              Eredő odds: <strong class="text-amber-300">${Number(tkt.combinedOdds || 1).toFixed(2)}x</strong>
+              ${tkt.newCombinedOdds ? ` &rarr; AI Csere után: <strong class="text-emerald-400">${Number(tkt.newCombinedOdds).toFixed(2)}x</strong>` : ''}
+            </span>
+          </div>
+          ${ticketVerdictBadge}
+        </div>
+        <div class="space-y-2">
+          ${itemsRowsHtml}
+        </div>
+      </div>
+    `;
+  }).join('');
 }
 
 export async function runTicketAnalysis() {
@@ -190,6 +506,10 @@ export async function runTicketAnalysis() {
 
     const data = await parseJsonResponse(res);
     state.lastTicketAnalysis = data;
+
+    if (data.ticketStats) {
+      renderTicketStatsDashboard(data.ticketStats);
+    }
 
     renderTicketAnalysisResults(data);
     dom.ticketLoadingSection.classList.add('hidden');
@@ -471,12 +791,16 @@ export async function runTicketReplacement() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
+        ticketId: analysis.ticketId || null,
         analyzedItems: analysis.analyzedItems,
         replaceCount
       })
     });
 
     const data = await parseJsonResponse(res);
+    if (data.ticketStats) {
+      renderTicketStatsDashboard(data.ticketStats);
+    }
     renderTicketReplacementResults(data);
     dom.ticketReplaceLoading.classList.add('hidden');
     dom.ticketReplacementResults.classList.remove('hidden');

@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips } from './tracker.js';
+import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips, recordAnalyzedTicket, recordTicketReplacements, evaluatePendingTickets, getTicketStats } from './tracker.js';
 
 dotenv.config();
 
@@ -3606,14 +3606,34 @@ KIZÁRÓLAG érvényes JSON formátumban válaszolj az alábbi struktúrában:
           }))
     };
 
-    res.json({
-      ok: true,
-      modelUsed: aiEval.modelUsed || visionResult.modelUsed,
+    // Elmentjük a szelvényt és tételeit a Szelvény Trackerbe (és ha már lezárult meccs van rajta, azonnal ki is értékeli!)
+    const savedTicket = await recordAnalyzedTicket({
       ticketSummary,
       analyzedItems: mergedItems
     });
+
+    res.json({
+      ok: true,
+      ticketId: savedTicket?.ticketId || null,
+      modelUsed: aiEval.modelUsed || visionResult.modelUsed,
+      ticketSummary,
+      analyzedItems: mergedItems,
+      ticketStats: getTicketStats()
+    });
   } catch (err) {
     console.error('Szelvény elemzési hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+// 1/B. Szelvény & Csere-hatékonyság statisztikák és korábbi szelvények lekérése
+app.get('/api/ticket-stats', async (req, res) => {
+  try {
+    if (req.query.evaluate === '1') {
+      await evaluatePendingTickets().catch(() => {});
+    }
+    res.json(getTicketStats());
+  } catch (err) {
     res.status(500).json({ ok: false, error: err.message });
   }
 });
@@ -3873,20 +3893,31 @@ KIZÁRÓLAG érvényes JSON formátumban válaszolj az alábbi sémával:
     const oldAvgRisk = Number((analyzedItems.reduce((acc, i) => acc + (Number(i.riskAssessment?.score) || 5), 0) / analyzedItems.length).toFixed(1));
     const newAvgRisk = Number((finalTicketItems.reduce((acc, i) => acc + (Number(i.riskScore) || 3), 0) / finalTicketItems.length).toFixed(1));
 
+    const updatedTicketSummary = {
+      oldCombinedOdds,
+      newCombinedOdds,
+      oldCombinedProbability: oldCombinedProb,
+      newCombinedProbability: newCombinedProb,
+      oldAvgRiskScore: oldAvgRisk,
+      newAvgRiskScore: newAvgRisk,
+      finalTicketItems
+    };
+
+    // Elmentjük a cserélt párokat (Eredeti kockázatos tipp vs. AI Csere-tipp) a Szelvény Trackerbe
+    await recordTicketReplacements({
+      ticketId: req.body.ticketId || null,
+      analyzedItems,
+      replacements,
+      updatedTicketSummary
+    });
+
     res.json({
       ok: true,
       replaceCount,
       replacementOverview: aiRep.data?.replacementOverview || `A szelvény ${replaceCount} legkockázatosabb tételét biztonságosabb opcióra cseréltük, így a szelvény együttes nyerési esélye ${oldCombinedProb}%-ról ${newCombinedProb}%-ra emelkedett.`,
       replacements,
-      updatedTicketSummary: {
-        oldCombinedOdds,
-        newCombinedOdds,
-        oldCombinedProbability: oldCombinedProb,
-        newCombinedProbability: newCombinedProb,
-        oldAvgRiskScore: oldAvgRisk,
-        newAvgRiskScore: newAvgRisk,
-        finalTicketItems
-      }
+      updatedTicketSummary,
+      ticketStats: getTicketStats()
     });
   } catch (err) {
     console.error('Szelvény csere hiba:', err);
