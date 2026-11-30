@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:19:57.990Z",
+  "updatedAt": "2026-11-30T21:20:23.284Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -11697,11 +11697,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 58,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-11-30T21:20:23.284Z",
           "replacement": null
         }
       ]
