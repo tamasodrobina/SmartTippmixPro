@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-30T18:00:38.684Z",
+  "updatedAt": "2026-11-30T18:20:16.081Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 326,
+      "totalChecked": 327,
       "won": 197,
-      "lost": 129,
+      "lost": 130,
       "winRate": 60,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 64
         },
         "medium": {
-          "totalChecked": 165,
+          "totalChecked": 166,
           "won": 96,
-          "lost": 69,
+          "lost": 70,
           "winRate": 58
         },
         "high": {
@@ -345,31 +345,32 @@
       "categoryGroupName": "Női Labdarúgás (Klub & Válogatott)",
       "categorySubKey": "w_válogatott_mérkőzés_női",
       "categorySubName": "Válogatott mérkőzés, női"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_gztepeizmrtrabzonspor_2026-11-30_kezdknthnygltszerez_salahmohamed1",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602459",
       "eventName": "Göztepe Izmír - Trabzonspor",
-      "competitionName": "Törökország - Török bajnokság",
       "eventDate": "2026-11-30T17:00:00+01:00",
+      "competitionName": "Törökország - Török bajnokság",
       "marketName": "Kezdőként hány gólt szerez?",
       "outcomeName": "Salah, Mohamed 1+",
       "odds": 1.9,
       "riskCategory": "medium",
       "riskScore": 5,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-11-30T14:51:16.511Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "0-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-11-30T18:20:16.081Z",
+      "status": "lost",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_török_bajnokság",
       "categorySubName": "Török bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_gztepeizmrtrabzonspor_2026-11-30_dntetlennlattvisszajr_trabzonspor",
       "sportId": 1,
