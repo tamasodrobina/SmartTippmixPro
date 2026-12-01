@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-01T19:00:44.790Z",
+  "updatedAt": "2026-12-01T19:10:17.481Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 342,
+      "totalChecked": 343,
       "won": 209,
-      "lost": 133,
+      "lost": 134,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 153,
+          "totalChecked": 154,
           "won": 99,
-          "lost": 54,
-          "winRate": 65
+          "lost": 55,
+          "winRate": 64
         },
         "medium": {
           "totalChecked": 176,
@@ -301,31 +301,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_spanyol_kupa",
       "categorySubName": "Spanyol Kupa"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_holsteinkiel1fckln_2026-12-01_hazaicsapatnyerlegalbbegyflidt_nem",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5627514",
       "eventName": "Holstein Kiel - 1. FC Köln",
-      "competitionName": "Németország - Német Kupa",
       "eventDate": "2026-12-01T18:00:00+01:00",
+      "competitionName": "Németország - Német Kupa",
       "marketName": "Hazai csapat nyer legalább egy félidőt?",
       "outcomeName": "Nem",
       "odds": 1.51,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-01T15:57:36.580Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "5-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-01T19:10:17.481Z",
+      "status": "lost",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_német_kupa",
       "categorySubName": "Német Kupa"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_holsteinkiel1fckln_2026-12-01_1flidvendgcsapatglszm055_tbbmint05",
       "sportId": 1,
