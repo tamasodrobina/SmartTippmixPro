@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:00:51.788Z",
+  "updatedAt": "2026-12-01T22:00:58.156Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12124,11 +12124,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-01T22:00:57.487Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -12145,11 +12145,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 68,
             "whySafer": "A 'Mindkét csapat szerez gólt' piac helyett a 'Döntetlennél a tét visszajár - Coventry' opció sokkal biztonságosabb, mert nem függ a vendégcsapat gólszerzésétől, és X esetén a tétet is visszakapjuk, míg a hazaiak hazai pályán stabilabb teljesítményt nyújtanak.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "won",
+            "won": true,
+            "finalScore": "2-0",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-01T22:00:57.585Z"
           }
         },
         {
