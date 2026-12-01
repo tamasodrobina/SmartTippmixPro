@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:38:44.294Z",
+  "updatedAt": "2026-12-01T15:43:43.688Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -11842,11 +11842,11 @@
     {
       "ticketId": "tkt_1007192182_4",
       "createdAt": "2026-12-01T15:38:44.294Z",
-      "updatedAt": "2026-12-01T15:38:44.294Z",
+      "updatedAt": "2026-12-01T15:43:43.688Z",
       "totalItemsCount": 4,
       "betBuilderCount": 0,
       "combinedOdds": 6.43,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 7.04,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 7,
       "overallVerdictTitle": "Közepesen kockázatos kupaszelvény gólgazdag elképzelésekkel",
@@ -11879,7 +11879,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Anglia - Premier Liga",
+            "eventId": "5602621",
+            "eventName": "Coventry - Ipswich",
+            "eventDate": "2026-12-01T21:00:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Döntetlennél a tét visszajár",
+            "outcomeName": "Coventry",
+            "odds": 1.71,
+            "riskCategory": "medium",
+            "riskScore": 4,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 68,
+            "whySafer": "A 'Mindkét csapat szerez gólt' piac helyett a 'Döntetlennél a tét visszajár - Coventry' opció sokkal biztonságosabb, mert nem függ a vendégcsapat gólszerzésétől, és X esetén a tétet is visszakapjuk, míg a hazaiak hazai pályán stabilabb teljesítményt nyújtanak.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 2,
