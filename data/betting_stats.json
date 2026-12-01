@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:00:13.481Z",
+  "updatedAt": "2026-12-01T04:50:03.891Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,22 +55,22 @@
       }
     },
     "nfl": {
-      "totalChecked": 83,
-      "won": 51,
-      "lost": 32,
-      "winRate": 61,
+      "totalChecked": 86,
+      "won": 53,
+      "lost": 33,
+      "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 29,
-          "won": 16,
+          "totalChecked": 30,
+          "won": 17,
           "lost": 13,
-          "winRate": 55
+          "winRate": 57
         },
         "medium": {
-          "totalChecked": 54,
-          "won": 35,
-          "lost": 19,
-          "winRate": 65
+          "totalChecked": 56,
+          "won": 36,
+          "lost": 20,
+          "winRate": 64
         },
         "high": {
           "totalChecked": 0,
@@ -81,24 +81,26 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
-      "id": "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
+      "id": "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5602587",
       "eventName": "Tampa Bay - Carolina",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-01T02:15:00+01:00",
-      "marketName": "A mérkőzés győztese",
-      "outcomeName": "Tampa Bay",
-      "odds": 1.46,
+      "competitionName": "USA - NFL",
+      "marketName": "Vendégcsapat - Pontszám 19,5 (19.5)",
+      "outcomeName": "Több, mint 19,5",
+      "odds": 1.76,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-11-30T14:50:01.269Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "20-38",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-01T04:50:03.891Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
@@ -108,48 +110,48 @@
       "id": "16_tampabaycarolina_2026-12-01_pontszm425425_tbbmint425",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5602587",
       "eventName": "Tampa Bay - Carolina",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-01T02:15:00+01:00",
+      "competitionName": "USA - NFL",
       "marketName": "Pontszám 42,5 (42.5)",
       "outcomeName": "Több, mint 42,5",
       "odds": 1.7,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-11-30T14:50:01.269Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "20-38",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-01T04:50:03.783Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "16_tampabaycarolina_2026-12-01_vendgcsapatpontszm195195_tbbmint195",
+      "id": "16_tampabaycarolina_2026-12-01_amrkzsgyztese_tampabay",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5602587",
       "eventName": "Tampa Bay - Carolina",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-01T02:15:00+01:00",
-      "marketName": "Vendégcsapat - Pontszám 19,5 (19.5)",
-      "outcomeName": "Több, mint 19,5",
-      "odds": 1.76,
+      "competitionName": "USA - NFL",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Tampa Bay",
+      "odds": 1.46,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-11-30T14:50:01.269Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "20-38",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-01T04:50:03.585Z",
+      "status": "lost",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_espanyolgetafe_2026-11-30_mindktcsapatszerezglt_nem",
       "sportId": 1,
