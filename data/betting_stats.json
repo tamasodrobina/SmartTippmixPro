@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T21:00:06.685Z",
+  "updatedAt": "2026-12-01T21:50:17.881Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 341,
-      "won": 209,
+      "totalChecked": 342,
+      "won": 210,
       "lost": 132,
       "winRate": 61,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 173,
-          "won": 102,
+          "totalChecked": 174,
+          "won": 103,
           "lost": 71,
           "winRate": 59
         },
@@ -125,28 +125,6 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_olasz_kupa",
       "categorySubName": "Olasz Kupa"
-    },
-    {
-      "id": "1_bayernmnchenherthabsc_2026-12-01_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5627516",
-      "eventName": "Bayern München - Hertha BSC",
-      "competitionName": "Németország - Német Kupa",
-      "eventDate": "2026-12-01T20:45:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.53,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-01T15:18:24.615Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_német_kupa",
-      "categorySubName": "Német Kupa"
     },
     {
       "id": "1_cartagenaelche_2026-12-01_mindktcsapatszerezglt_igen",
@@ -282,6 +260,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_bayernmnchenherthabsc_2026-12-01_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Bayern München - Hertha BSC",
+      "eventDate": "2026-12-01T20:45:00+01:00",
+      "competitionName": "Németország - Német Kupa",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.53,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": "6-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-01T21:50:17.881Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_német_kupa",
+      "categorySubName": "Német Kupa"
+    },
     {
       "id": "1_albacetelaspalmas_2026-12-01_mindktcsapatszerezglt_igen",
       "sportId": 1,
