@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:43:40.179Z",
+  "updatedAt": "2026-12-02T17:47:34.379Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12000,6 +12000,230 @@
     "1_cartagenaelche_2026-12-01_mindktcsapatszerezglt_igen"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1054871739_7",
+      "createdAt": "2026-12-02T17:47:34.379Z",
+      "updatedAt": "2026-12-02T17:47:34.379Z",
+      "totalItemsCount": 7,
+      "betBuilderCount": 0,
+      "combinedOdds": 19.52,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas kockázatú, gólalapú gyűjtőszelvény többszörös bizonytalansággal",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol bajnokság",
+          "eventId": "5638905",
+          "eventName": "Barcelona - Atl. Madrid",
+          "eventDate": "2026-12-02T21:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.47,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5603215",
+          "eventName": "Bournemouth - Brighton",
+          "eventDate": "2026-12-02T21:15:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.6,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Németország - Német Kupa",
+          "eventId": "5627518",
+          "eventName": "E. Frankfurt - Dortmund",
+          "eventDate": "2026-12-02T20:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.38,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 70,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Dánia - Dán Kupa",
+          "eventId": "5656037",
+          "eventName": "FC Köbenhavn - Midtjylland",
+          "eventDate": "2026-12-02T19:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.85,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 8,
+          "riskLevel": "Magas",
+          "estimatedProbability": 55,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol bajnokság",
+          "eventId": "5638904",
+          "eventName": "Real Sociedad - Real Madrid",
+          "eventDate": "2026-12-02T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2 - Rendes játékidő",
+          "outcomeName": "Real Madrid",
+          "odds": 1.4,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Rendes játékidő",
+              "outcomeName": "Real Madrid",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 6,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5603217",
+          "eventName": "Chelsea - Crystal Palace",
+          "eventDate": "2026-12-02T20:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.58,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 60,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 7,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Svájc - Svájci Kupa",
+          "eventId": "5603028",
+          "eventName": "St. Gallen - Lugano",
+          "eventDate": "2026-12-02T19:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.47,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 65,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1144524345_4",
       "createdAt": "2026-12-02T17:42:54.079Z",
