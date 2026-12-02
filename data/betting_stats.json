@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:34:51.185Z",
+  "updatedAt": "2026-12-02T21:38:39.983Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12148,11 +12148,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T21:35:08.981Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -12169,11 +12169,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 70,
             "whySafer": "A BTTS (Mindkét csapat szerez gólt) kockázatos volt a támadószárnyak esetleges gyengélkedése miatt. Ezzel szemben a 'Döntetlennél a tét visszajár' opció megvéd minket a pontos osztozkodástól, és a hazai pálya előnyét élvező Köbenhavn győzelme esetén azonnal nyerünk.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "lost",
+            "won": false,
+            "finalScore": "0-2",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-02T21:35:15.454Z"
           }
         },
         {
@@ -12199,11 +12199,11 @@
           "riskScore": 3,
           "riskLevel": "Alacsony",
           "estimatedProbability": 78,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "0-4",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T21:36:13.580Z",
           "replacement": null
         },
         {
@@ -12229,11 +12229,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T21:36:13.786Z",
           "replacement": null
         },
         {
@@ -12259,11 +12259,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 65,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T21:37:01.479Z",
           "replacement": null
         }
       ]
@@ -12363,11 +12363,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 72,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-02T21:38:39.878Z",
           "replacement": null
         },
         {
@@ -12393,11 +12393,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 54,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T21:38:39.980Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -12414,11 +12414,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 68,
             "whySafer": "Az eredeti BTTS ('Igen') tippnél fennállt a veszélye egy óvatos, gól nélküli vagy 1-0-s meccsnek. A Köbenhavn hazai pályán domináns, és ha a találkozó döntetlenre is végezné a rendes játékidőt, a 'Döntetlennél a tét visszajár' piacon visszakapjuk a tétet, így elimináltuk a teljes vereség kockázatát.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "lost",
+            "won": false,
+            "finalScore": "0-2",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-02T21:38:39.982Z"
           }
         }
       ]
