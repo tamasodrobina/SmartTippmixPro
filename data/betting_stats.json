@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-02T22:14:11.794Z",
+  "updatedAt": "2026-12-02T22:32:42.593Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 352,
-      "won": 218,
+      "totalChecked": 353,
+      "won": 219,
       "lost": 134,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 159,
-          "won": 103,
+          "totalChecked": 160,
+          "won": 104,
           "lost": 56,
           "winRate": 65
         },
@@ -81,31 +81,31 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
       "id": "1_barcelonaatlmadrid_2026-12-02_1x2_barcelona",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5638905",
       "eventName": "Barcelona - Atl. Madrid",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
       "eventDate": "2026-12-02T21:30:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
       "marketName": "1X2",
       "outcomeName": "Barcelona",
       "odds": 1.41,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-02T17:39:03.580Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "2-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-02T22:32:36.995Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_manchestercityleeds_2026-12-02_kezdknthnygltszerez_erlinghaaland1",
       "sportId": 1,
@@ -12040,11 +12040,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T22:32:42.495Z",
           "replacement": null
         },
         {
@@ -12306,11 +12306,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T22:32:42.508Z",
           "replacement": null
         },
         {
