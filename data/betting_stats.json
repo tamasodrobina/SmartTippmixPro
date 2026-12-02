@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:13:53.194Z",
+  "updatedAt": "2026-12-02T22:14:11.794Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12070,11 +12070,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T22:14:11.395Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -12091,11 +12091,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 70,
             "whySafer": "Az eredeti önálló BTTS piac kockázata abból adódott, hogy Kluivert hiányában akadozhat a Bournemouth gépezete. Ezzel a robusztusabb, de mégis értékes opcióval a mérkőzés nyílt, gólgazdag jellegét célozzuk meg, ahol a statisztikák alapján a felek stabilan termelik a találatokat.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "lost",
+            "won": false,
+            "finalScore": "0-0",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-02T22:14:11.696Z"
           }
         },
         {
@@ -12336,11 +12336,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-02T22:14:11.794Z",
           "replacement": null
         },
         {
