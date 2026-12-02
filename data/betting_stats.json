@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:47:34.379Z",
+  "updatedAt": "2026-12-02T17:48:04.884Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12003,11 +12003,11 @@
     {
       "ticketId": "tkt_1054871739_7",
       "createdAt": "2026-12-02T17:47:34.379Z",
-      "updatedAt": "2026-12-02T17:47:34.379Z",
+      "updatedAt": "2026-12-02T17:48:04.884Z",
       "totalItemsCount": 7,
       "betBuilderCount": 0,
       "combinedOdds": 19.52,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 17.47,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Magas kockázatú, gólalapú gyűjtőszelvény többszörös bizonytalansággal",
@@ -12070,7 +12070,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Anglia - Premier Liga",
+            "eventId": "5603215",
+            "eventName": "Bournemouth - Brighton",
+            "eventDate": "2026-12-02T21:15:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
+            "outcomeName": "Igen és több, mint 2,5",
+            "odds": 1.79,
+            "riskCategory": "medium",
+            "riskScore": 5,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 70,
+            "whySafer": "Az eredeti önálló BTTS piac kockázata abból adódott, hogy Kluivert hiányában akadozhat a Bournemouth gépezete. Ezzel a robusztusabb, de mégis értékes opcióval a mérkőzés nyílt, gólgazdag jellegét célozzuk meg, ahol a statisztikák alapján a felek stabilan termelik a találatokat.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 3,
@@ -12130,7 +12151,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Dánia - Dán Kupa",
+            "eventId": "5656037",
+            "eventName": "FC Köbenhavn - Midtjylland",
+            "eventDate": "2026-12-02T19:30:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Döntetlennél a tét visszajár",
+            "outcomeName": "FC Köbenhavn",
+            "odds": 1.48,
+            "riskCategory": "medium",
+            "riskScore": 4,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 70,
+            "whySafer": "A BTTS (Mindkét csapat szerez gólt) kockázatos volt a támadószárnyak esetleges gyengélkedése miatt. Ezzel szemben a 'Döntetlennél a tét visszajár' opció megvéd minket a pontos osztozkodástól, és a hazai pálya előnyét élvező Köbenhavn győzelme esetén azonnal nyerünk.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 5,
