@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:42:54.079Z",
+  "updatedAt": "2026-12-02T17:43:40.179Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12003,11 +12003,11 @@
     {
       "ticketId": "tkt_1144524345_4",
       "createdAt": "2026-12-02T17:42:54.079Z",
-      "updatedAt": "2026-12-02T17:42:54.079Z",
+      "updatedAt": "2026-12-02T17:43:40.124Z",
       "totalItemsCount": 4,
       "betBuilderCount": 0,
       "combinedOdds": 6.04,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 4.8,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Kifejezetten Kockázatos, Gólgazdag Spekulatív Szelvény",
@@ -12130,7 +12130,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Dánia - Dán Kupa",
+            "eventId": "5656037",
+            "eventName": "FC Köbenhavn - Midtjylland",
+            "eventDate": "2026-12-02T19:30:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Döntetlennél a tét visszajár",
+            "outcomeName": "FC Köbenhavn",
+            "odds": 1.48,
+            "riskCategory": "medium",
+            "riskScore": 4,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 68,
+            "whySafer": "Az eredeti BTTS ('Igen') tippnél fennállt a veszélye egy óvatos, gól nélküli vagy 1-0-s meccsnek. A Köbenhavn hazai pályán domináns, és ha a találkozó döntetlenre is végezné a rendes játékidőt, a 'Döntetlennél a tét visszajár' piacon visszakapjuk a tétet, így elimináltuk a teljes vereség kockázatát.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         }
       ]
     },
