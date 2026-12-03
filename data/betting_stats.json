@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-03T18:31:51.408Z",
+  "updatedAt": "2026-12-03T19:41:44.294Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 356,
-      "won": 221,
+      "totalChecked": 357,
+      "won": 222,
       "lost": 135,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 162,
-          "won": 105,
+          "totalChecked": 163,
+          "won": 106,
           "lost": 57,
           "winRate": 65
         },
@@ -149,28 +149,6 @@
       "categorySubName": "Spanyol Kupa"
     },
     {
-      "id": "1_emmenutrecht_2026-12-03_1x2_utrecht",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5632751",
-      "eventName": "Emmen - Utrecht",
-      "competitionName": "Hollandia - Holland Kupa",
-      "eventDate": "2026-12-03T18:45:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Utrecht",
-      "odds": 1.5,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_holland_kupa",
-      "categorySubName": "Holland Kupa"
-    },
-    {
       "id": "1_realjaenvalencia_2026-12-03_1x2_valencia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -238,6 +216,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_emmenutrecht_2026-12-03_1x2_utrecht",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Emmen - Utrecht",
+      "eventDate": "2026-12-03T18:45:00+01:00",
+      "competitionName": "Hollandia - Holland Kupa",
+      "marketName": "1X2",
+      "outcomeName": "Utrecht",
+      "odds": 1.5,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "2-5",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-03T19:41:44.294Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_holland_kupa",
+      "categorySubName": "Holland Kupa"
+    },
     {
       "id": "1_tbbniecieczajagielloniabialystok_2026-12-03_1x2_jagielloniabialystok",
       "sportId": 1,
