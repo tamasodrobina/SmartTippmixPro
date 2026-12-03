@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T19:41:44.294Z",
+  "updatedAt": "2026-12-03T20:01:50.996Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 357,
+      "totalChecked": 358,
       "won": 222,
-      "lost": 135,
+      "lost": 136,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 163,
+          "totalChecked": 164,
           "won": 106,
-          "lost": 57,
+          "lost": 58,
           "winRate": 65
         },
         "medium": {
@@ -127,28 +127,6 @@
       "categorySubName": "Olasz Kupa"
     },
     {
-      "id": "1_realavilagetafe_2026-12-03_1x2_getafe",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5685577",
-      "eventName": "Real Avila - Getafe",
-      "competitionName": "Spanyolország - Spanyol Kupa",
-      "eventDate": "2026-12-03T19:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Getafe",
-      "odds": 1.41,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_spanyol_kupa",
-      "categorySubName": "Spanyol Kupa"
-    },
-    {
       "id": "1_realjaenvalencia_2026-12-03_1x2_valencia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -216,6 +194,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_realavilagetafe_2026-12-03_1x2_getafe",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Real Avila - Getafe",
+      "eventDate": "2026-12-03T19:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol Kupa",
+      "marketName": "1X2",
+      "outcomeName": "Getafe",
+      "odds": 1.41,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-03T20:01:50.995Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_spanyol_kupa",
+      "categorySubName": "Spanyol Kupa"
+    },
     {
       "id": "1_emmenutrecht_2026-12-03_1x2_utrecht",
       "sportId": 1,
