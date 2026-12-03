@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T20:01:50.996Z",
+  "updatedAt": "2026-12-03T21:31:44.700Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 358,
-      "won": 222,
+      "totalChecked": 359,
+      "won": 223,
       "lost": 136,
       "winRate": 62,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 181,
-          "won": 109,
+          "totalChecked": 182,
+          "won": 110,
           "lost": 72,
           "winRate": 60
         },
@@ -169,31 +169,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_spanyol_kupa",
       "categorySubName": "Spanyol Kupa"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_xamaxservette_2026-12-03_1x2_servette",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5602686",
       "eventName": "Xamax - Servette",
-      "competitionName": "Svájc - Svájci Kupa",
       "eventDate": "2026-12-03T20:30:00+01:00",
+      "competitionName": "Svájc - Svájci Kupa",
       "marketName": "1X2",
       "outcomeName": "Servette",
       "odds": 1.7,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "0-3",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-03T21:31:44.700Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_svájci_kupa",
       "categorySubName": "Svájci Kupa"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_realavilagetafe_2026-12-03_1x2_getafe",
       "sportId": 1,
