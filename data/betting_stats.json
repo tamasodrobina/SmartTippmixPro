@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:01:42.905Z",
+  "updatedAt": "2026-12-03T15:02:03.400Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12239,11 +12239,11 @@
     {
       "ticketId": "tkt_1628132576_3",
       "createdAt": "2026-12-03T15:01:42.905Z",
-      "updatedAt": "2026-12-03T15:01:42.905Z",
+      "updatedAt": "2026-12-03T15:02:03.400Z",
       "totalItemsCount": 3,
       "betBuilderCount": 0,
       "combinedOdds": 5.26,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 4.78,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Magas kockázatú gólalapú triplázás",
@@ -12306,7 +12306,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Olaszország - Olasz Kupa",
+            "eventId": "5603487",
+            "eventName": "Juventus - Sassuolo",
+            "eventDate": "2026-12-03T21:00:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Hazai csapat kapott gól nélkül játssza le a mérkőzést",
+            "outcomeName": "Nem",
+            "odds": 1.58,
+            "riskCategory": "low",
+            "riskScore": 3,
+            "riskLevel": "Alacsony",
+            "estimatedProbability": 70,
+            "whySafer": "Az eredeti 'Mindkét csapat szerez gólt - Igen' tipp akkor bukik el, ha a Sassuolo nem talál be. Ezzel szemben a 'Hazai csapat kapott gól nélkül játssza le a mérkőzést - Nem' piac azt jelenti, hogy a Juventus kap gólt, vagyis ha a Juventus lehozza kapott gól nélkül a meccset, az is kedvező, de a legfontosabb, hogy függetlenítjük magunkat a Sassuolo gólszerzési nehézségeitől, hiszen a Juventus stabil védelmére támaszkodunk.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 3,
