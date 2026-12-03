@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T15:02:03.400Z",
+  "updatedAt": "2026-12-03T16:41:52.502Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 353,
+      "totalChecked": 354,
       "won": 219,
-      "lost": 134,
+      "lost": 135,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 160,
+          "totalChecked": 161,
           "won": 104,
-          "lost": 56,
+          "lost": 57,
           "winRate": 65
         },
         "medium": {
@@ -171,28 +171,6 @@
       "categorySubName": "Holland Kupa"
     },
     {
-      "id": "1_alshababksaalettifaq_2026-12-03_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5656056",
-      "eventName": "Al-Shabab (KSA) - Al-Ettifaq",
-      "competitionName": "Szaúd-Arábia - Szaúdi bajnokság",
-      "eventDate": "2026-12-03T15:40:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.47,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_szaúdi_bajnokság",
-      "categorySubName": "Szaúdi bajnokság"
-    },
-    {
       "id": "1_realjaenvalencia_2026-12-03_1x2_valencia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -304,6 +282,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_alshababksaalettifaq_2026-12-03_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Al-Shabab (KSA) - Al-Ettifaq",
+      "eventDate": "2026-12-03T15:40:00+01:00",
+      "competitionName": "Szaúd-Arábia - Szaúdi bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.47,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-03T16:41:52.502Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_szaúdi_bajnokság",
+      "categorySubName": "Szaúdi bajnokság"
+    },
     {
       "id": "1_barcelonaatlmadrid_2026-12-02_1x2_barcelona",
       "sportId": 1,
