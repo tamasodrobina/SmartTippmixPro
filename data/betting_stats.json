@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-03T16:41:52.502Z",
+  "updatedAt": "2026-12-03T18:31:51.408Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 354,
-      "won": 219,
+      "totalChecked": 356,
+      "won": 221,
       "lost": 135,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 161,
-          "won": 104,
+          "totalChecked": 162,
+          "won": 105,
           "lost": 57,
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 180,
-          "won": 108,
+          "totalChecked": 181,
+          "won": 109,
           "lost": 72,
           "winRate": 60
         },
@@ -235,24 +235,27 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_svájci_kupa",
       "categorySubName": "Svájci Kupa"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_tbbniecieczajagielloniabialystok_2026-12-03_1x2_jagielloniabialystok",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5621605",
       "eventName": "TBB Nieciecza - Jagiellonia Bialystok",
-      "competitionName": "Lengyelország - Lengyel Kupa",
       "eventDate": "2026-12-03T17:00:00+01:00",
+      "competitionName": "Lengyelország - Lengyel Kupa",
       "marketName": "1X2",
       "outcomeName": "Jagiellonia Bialystok",
       "odds": 1.48,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "0-3",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-03T18:31:51.407Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_lengyel_kupa",
@@ -262,26 +265,25 @@
       "id": "1_celjekalcerradomlje_2026-12-03_hazaicsapatglszm2525_tbbmint25",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5603019",
       "eventName": "Celje - Kalcer Radomlje",
-      "competitionName": "Szlovénia - Szlovén bajnokság",
       "eventDate": "2026-12-03T17:30:00+01:00",
+      "competitionName": "Szlovénia - Szlovén bajnokság",
       "marketName": "Hazai csapat - Gólszám 2,5 (2.5)",
       "outcomeName": "Több, mint 2,5",
       "odds": 1.8,
       "riskCategory": "medium",
       "riskScore": 5,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-03T14:19:25.294Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "5-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-03T18:31:43.295Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_szlovén_bajnokság",
       "categorySubName": "Szlovén bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_alshababksaalettifaq_2026-12-03_mindktcsapatszerezglt_igen",
       "sportId": 1,
