@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:19:25.294Z",
+  "updatedAt": "2026-12-03T15:01:42.905Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12236,6 +12236,110 @@
     "1_cartagenaelche_2026-12-01_mindktcsapatszerezglt_igen"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1628132576_3",
+      "createdAt": "2026-12-03T15:01:42.905Z",
+      "updatedAt": "2026-12-03T15:01:42.905Z",
+      "totalItemsCount": 3,
+      "betBuilderCount": 0,
+      "combinedOdds": 5.26,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas kockázatú gólalapú triplázás",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5603449",
+          "eventName": "Tottenham - Fulham",
+          "eventDate": "2026-12-03T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.8,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 54,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Olaszország - Olasz Kupa",
+          "eventId": "5603487",
+          "eventName": "Juventus - Sassuolo",
+          "eventDate": "2026-12-03T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.74,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 8,
+          "riskLevel": "Magas",
+          "estimatedProbability": 45,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Dánia - Dán Kupa",
+          "eventId": "5656071",
+          "eventName": "Lyngby - Nordsjaelland",
+          "eventDate": "2026-12-03T20:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.68,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 52,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1054871739_7",
       "createdAt": "2026-12-02T17:47:34.379Z",
