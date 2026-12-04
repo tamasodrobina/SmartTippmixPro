@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-04T19:02:15.710Z",
+  "updatedAt": "2026-12-04T21:01:57.003Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 364,
-      "won": 227,
+      "totalChecked": 365,
+      "won": 228,
       "lost": 137,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 164,
-          "won": 106,
+          "totalChecked": 165,
+          "won": 107,
           "lost": 58,
           "winRate": 65
         },
@@ -169,31 +169,32 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_telstargroningen_2026-12-04_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5612968",
       "eventName": "Telstar - Groningen",
-      "competitionName": "Hollandia - Holland bajnokság",
       "eventDate": "2026-12-04T20:00:00+01:00",
+      "competitionName": "Hollandia - Holland bajnokság",
       "marketName": "Mindkét csapat szerez gólt",
       "outcomeName": "Igen",
       "odds": 1.46,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-04T15:28:56.200Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "1-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-04T21:01:57.003Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_holland_bajnokság",
       "categorySubName": "Holland bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_galatasarayrizespor_2026-12-04_1x2glszm2525_hazaistbb",
       "sportId": 1,
