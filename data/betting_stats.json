@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-04T21:02:28.699Z",
+  "updatedAt": "2026-12-04T21:32:24.196Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 365,
-      "won": 228,
+      "totalChecked": 366,
+      "won": 229,
       "lost": 137,
-      "winRate": 62,
+      "winRate": 63,
       "byRisk": {
         "low": {
-          "totalChecked": 165,
-          "won": 107,
+          "totalChecked": 166,
+          "won": 108,
           "lost": 58,
           "winRate": 65
         },
@@ -127,28 +127,6 @@
       "categorySubName": "Olasz A"
     },
     {
-      "id": "1_bayernmnchenpaderborn_2026-12-04_lesz11es_nem",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613380",
-      "eventName": "Bayern München - Paderborn",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-12-04T20:30:00+01:00",
-      "marketName": "Lesz 11-es?",
-      "outcomeName": "Nem",
-      "odds": 1.4,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-04T15:28:56.200Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
-    {
       "id": "1_alavsespanyol_2026-12-04_mindktcsapatszerezglt_nem",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -172,6 +150,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_bayernmnchenpaderborn_2026-12-04_lesz11es_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Bayern München - Paderborn",
+      "eventDate": "2026-12-04T20:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
+      "marketName": "Lesz 11-es?",
+      "outcomeName": "Nem",
+      "odds": 1.4,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-04T21:32:24.196Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
     {
       "id": "1_telstargroningen_2026-12-04_mindktcsapatszerezglt_igen",
       "sportId": 1,
@@ -12472,11 +12473,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 70,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-04T21:32:29.102Z",
           "replacement": null
         },
         {
