@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T21:42:45.897Z",
+  "updatedAt": "2026-12-04T22:01:49.097Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 368,
+      "totalChecked": 369,
       "won": 230,
-      "lost": 138,
-      "winRate": 63,
+      "lost": 139,
+      "winRate": 62,
       "byRisk": {
         "low": {
           "totalChecked": 168,
@@ -15,9 +15,9 @@
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 187,
+          "totalChecked": 188,
           "won": 114,
-          "lost": 73,
+          "lost": 74,
           "winRate": 61
         },
         "high": {
@@ -81,31 +81,31 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
       "id": "1_alavsespanyol_2026-12-04_mindktcsapatszerezglt_nem",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615837",
       "eventName": "Alavés - Espanyol",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
       "eventDate": "2026-12-04T21:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
       "marketName": "Mindkét csapat szerez gólt",
       "outcomeName": "Nem",
       "odds": 1.72,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-04T15:28:56.200Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-04T22:01:49.097Z",
+      "status": "lost",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_bolognaroma_2026-12-04_1x2_roma",
       "sportId": 1,
