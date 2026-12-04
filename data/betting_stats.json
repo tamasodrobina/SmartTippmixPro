@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T16:01:03.397Z",
+  "updatedAt": "2026-12-04T19:02:15.710Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 363,
-      "won": 226,
+      "totalChecked": 364,
+      "won": 227,
       "lost": 137,
       "winRate": 62,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 65
         },
         "medium": {
-          "totalChecked": 186,
-          "won": 113,
+          "totalChecked": 187,
+          "won": 114,
           "lost": 73,
           "winRate": 61
         },
@@ -191,31 +191,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_holland_bajnokság",
       "categorySubName": "Holland bajnokság"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_galatasarayrizespor_2026-12-04_1x2glszm2525_hazaistbb",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5612763",
       "eventName": "Galatasaray - Rizespor",
-      "competitionName": "Törökország - Török bajnokság",
       "eventDate": "2026-12-04T18:00:00+01:00",
+      "competitionName": "Törökország - Török bajnokság",
       "marketName": "1X2 + Gólszám 2,5 (2.5)",
       "outcomeName": "Hazai és több",
       "odds": 1.64,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-04T15:28:56.200Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "3-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-04T19:02:15.709Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_török_bajnokság",
       "categorySubName": "Török bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_cdcoriamalaga_2026-12-03_1x2_malaga",
       "sportId": 1,
