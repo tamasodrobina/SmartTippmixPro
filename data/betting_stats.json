@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:54:03.099Z",
+  "updatedAt": "2026-12-04T16:01:03.397Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12387,11 +12387,11 @@
     {
       "ticketId": "tkt_1201263947_6",
       "createdAt": "2026-12-04T15:54:03.099Z",
-      "updatedAt": "2026-12-04T15:54:03.099Z",
+      "updatedAt": "2026-12-04T16:01:03.396Z",
       "totalItemsCount": 6,
       "betBuilderCount": 0,
       "combinedOdds": 17.42,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 13.53,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 7,
       "overallVerdictTitle": "Közepesen magas kockázatú 6-os kötés rejtett statisztikai csapdával",
@@ -12424,7 +12424,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Olaszország - Olasz A",
+            "eventId": "5612953",
+            "eventName": "Bologna - Roma",
+            "eventDate": "2026-12-04T20:45:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Lesszám 3,5 (3.5)",
+            "outcomeName": "Kevesebb, mint 3,5",
+            "odds": 1.55,
+            "riskCategory": "medium",
+            "riskScore": 4,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 65,
+            "whySafer": "A Roma győzelme a Bologna intenzív, fizikai játéka ellen kockázatos kimenetel. A 3,5 gól alatti opció biztonságosabb, mivel a Serie A-ban a Bologna-Roma párharcok gyakran taktikusak és kevés gólt hoznak.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 2,
@@ -12544,7 +12565,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Németország - Bundesliga 2.",
+            "eventId": "5613389",
+            "eventName": "Cottbus - Osnabrück",
+            "eventDate": "2026-12-04T18:30:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Kétesély",
+            "outcomeName": "Cottbus vagy Döntetlen",
+            "odds": 1.35,
+            "riskCategory": "low",
+            "riskScore": 3,
+            "riskLevel": "Alacsony",
+            "estimatedProbability": 72,
+            "whySafer": "A 'Mindkét csapat szerez gólt' piac rendkívül kiszámíthatatlan az Osnabrück idegenbeli gólképtelensége miatt. A kétesély (1X) kiküszöböli a vendéggyőzelem kockázatát, és a Cottbus hazai stabilitására épít.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 6,
