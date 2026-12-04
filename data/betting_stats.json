@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:01:57.003Z",
+  "updatedAt": "2026-12-04T21:02:28.699Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -12562,11 +12562,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 48,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-04T21:02:15.518Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -12583,11 +12583,11 @@
             "riskLevel": "Alacsony",
             "estimatedProbability": 72,
             "whySafer": "A 'Mindkét csapat szerez gólt' piac rendkívül kiszámíthatatlan az Osnabrück idegenbeli gólképtelensége miatt. A kétesély (1X) kiküszöböli a vendéggyőzelem kockázatát, és a Cottbus hazai stabilitására épít.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "won",
+            "won": true,
+            "finalScore": "2-1",
+            "verificationMethod": "tippmix_official",
+            "evaluatedAt": "2026-12-04T21:02:15.996Z"
           }
         },
         {
@@ -12613,11 +12613,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 61,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-04T21:02:28.699Z",
           "replacement": null
         }
       ]
