@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-05T21:45:24.888Z",
+  "updatedAt": "2026-12-05T22:05:21.178Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 407,
-      "won": 246,
-      "lost": 161,
+      "totalChecked": 409,
+      "won": 247,
+      "lost": 162,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 201,
-          "won": 121,
+          "totalChecked": 202,
+          "won": 122,
           "lost": 80,
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 193,
+          "totalChecked": 194,
           "won": 118,
-          "lost": 75,
+          "lost": 76,
           "winRate": 61
         },
         "high": {
@@ -81,53 +81,54 @@
       }
     }
   },
-  "pendingTips": [
-    {
-      "id": "1_barcelonaceltavigo_2026-12-05_1flid1x2_barcelona",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615839",
-      "eventName": "Barcelona - Celta Vigo",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-12-05T21:00:00+01:00",
-      "marketName": "1. félidő - 1X2",
-      "outcomeName": "Barcelona",
-      "odds": 1.45,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T15:28:39.194Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
+  "pendingTips": [],
+  "history": [
     {
       "id": "1_brentfordmanchestercity_2026-12-05_1x2_manchestercity",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5614577",
       "eventName": "Brentford - Manchester City",
-      "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-12-05T21:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
       "marketName": "1X2",
       "outcomeName": "Manchester City",
       "odds": 1.89,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T15:28:39.194Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "1-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-05T22:05:21.178Z",
+      "status": "lost",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    }
-  ],
-  "history": [
+    },
+    {
+      "id": "1_barcelonaceltavigo_2026-12-05_1flid1x2_barcelona",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Barcelona - Celta Vigo",
+      "eventDate": "2026-12-05T21:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "marketName": "1. félidő - 1X2",
+      "outcomeName": "Barcelona",
+      "odds": 1.45,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "4-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-05T22:04:45.980Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
     {
       "id": "1_lenslehavre_2026-12-05_1flid1x2_lens",
       "sportId": 1,
@@ -13543,11 +13544,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 64,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-05T22:05:21.383Z",
           "replacement": null
         },
         {
