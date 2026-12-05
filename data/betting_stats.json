@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-05T18:14:41.274Z",
+  "updatedAt": "2026-12-05T18:43:43.975Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 389,
-      "won": 238,
+      "totalChecked": 390,
+      "won": 239,
       "lost": 151,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 188,
-          "won": 117,
+          "totalChecked": 189,
+          "won": 118,
           "lost": 71,
           "winRate": 62
         },
@@ -521,31 +521,32 @@
       "categoryGroupName": "Magyar NB I & Magyar Kupa",
       "categorySubKey": "hun_1",
       "categorySubName": "NB I"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613853",
       "eventName": "Manchester Utd. - Coventry",
-      "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-12-05T16:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
       "marketName": "Büntetőlap-szám 4,5 (4.5)",
       "outcomeName": "Kevesebb, mint 4,5",
       "odds": 1.46,
       "riskCategory": "low",
       "riskScore": 1,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-05T10:49:55.419Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "3-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-05T18:43:43.975Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_lilleauxerre_2026-12-05_1x2_lille",
       "sportId": 1,
