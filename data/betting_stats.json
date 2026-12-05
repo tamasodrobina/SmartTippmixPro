@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T18:43:43.975Z",
+  "updatedAt": "2026-12-05T19:03:53.487Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 390,
+      "totalChecked": 391,
       "won": 239,
-      "lost": 151,
+      "lost": 152,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 189,
+          "totalChecked": 190,
           "won": 118,
-          "lost": 71,
+          "lost": 72,
           "winRate": 62
         },
         "medium": {
@@ -191,28 +191,6 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_frosinoneinternazionale_2026-12-05_1x2_internazionale",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5614243",
-      "eventName": "Frosinone - Internazionale",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-12-05T18:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Internazionale",
-      "odds": 1.41,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T15:28:39.194Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
     },
     {
       "id": "1_barcelonaceltavigo_2026-12-05_1flid1x2_barcelona",
@@ -524,6 +502,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_frosinoneinternazionale_2026-12-05_1x2_internazionale",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Frosinone - Internazionale",
+      "eventDate": "2026-12-05T18:00:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
+      "marketName": "1X2",
+      "outcomeName": "Internazionale",
+      "odds": 1.41,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "4-4",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-05T19:03:47.483Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
     {
       "id": "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45",
       "sportId": 1,
@@ -13405,11 +13406,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "4-4",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-05T19:03:53.486Z",
           "replacement": null
         },
         {
