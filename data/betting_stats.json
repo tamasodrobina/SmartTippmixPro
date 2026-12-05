@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-05T17:33:56.474Z",
+  "updatedAt": "2026-12-05T17:54:09.781Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 386,
-      "won": 237,
+      "totalChecked": 387,
+      "won": 238,
       "lost": 149,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 185,
-          "won": 116,
+          "totalChecked": 186,
+          "won": 117,
           "lost": 69,
           "winRate": 63
         },
@@ -567,28 +567,6 @@
       "categorySubName": "NB I"
     },
     {
-      "id": "1_manchesterutdcoventry_2026-12-05_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613853",
-      "eventName": "Manchester Utd. - Coventry",
-      "competitionName": "Anglia - Premier Liga",
-      "eventDate": "2026-12-05T16:00:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.51,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-05T10:49:55.419Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "eng_1",
-      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
       "id": "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -612,6 +590,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_manchesterutdcoventry_2026-12-05_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Manchester Utd. - Coventry",
+      "eventDate": "2026-12-05T16:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.51,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-05T17:53:58.777Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
     {
       "id": "1_willemiifeyenoord_2026-12-05_1flid1x2_feyenoord",
       "sportId": 1,
