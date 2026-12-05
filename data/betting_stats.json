@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:56:32.133Z",
+  "updatedAt": "2026-12-05T11:01:03.395Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_rbleipzigmainz_2026-12-05_1x2_rbleipzig",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613379",
-      "eventName": "RB Leipzig - Mainz",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-12-05T15:30:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "RB Leipzig",
-      "odds": 1.43,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T10:45:15.619Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
     {
       "id": "1_leverkusenmnchengladbach_2026-12-05_melyikcsapatszerziaz1glt1_leverkusen",
       "sportId": 1,
@@ -609,6 +587,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_rbleipzigmainz_2026-12-05_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613379",
+      "eventName": "RB Leipzig - Mainz",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-05T15:30:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T11:01:03.395Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_rbleipzigmainz_2026-12-05_1x2glszm1515_hazaistbb",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613379",
+      "eventName": "RB Leipzig - Mainz",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-05T15:30:00+01:00",
+      "marketName": "1X2 + Gólszám 1,5 (1.5)",
+      "outcomeName": "Hazai és több",
+      "odds": 1.55,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T11:01:03.395Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_rbleipzigmainz_2026-12-05_zsiaihendikep055_rbleipzig05",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613379",
+      "eventName": "RB Leipzig - Mainz",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-05T15:30:00+01:00",
+      "marketName": "Ázsiai Hendikep -0,5 (-.5)",
+      "outcomeName": "RB Leipzig -0,5",
+      "odds": 1.47,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T11:01:03.395Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
     }
   ],
   "history": [
@@ -12736,7 +12780,6 @@
     "1_alavsespanyol_2026-12-04_mindktcsapatszerezglt_nem",
     "1_telstargroningen_2026-12-04_mindktcsapatszerezglt_igen",
     "1_galatasarayrizespor_2026-12-04_1x2glszm2525_hazaistbb",
-    "1_rbleipzigmainz_2026-12-05_1x2_rbleipzig",
     "1_leverkusenmnchengladbach_2026-12-05_melyikcsapatszerziaz1glt1_leverkusen",
     "1_frosinoneinternazionale_2026-12-05_1x2_internazionale",
     "1_monzacomo_2026-12-05_1x2_como",
@@ -12759,7 +12802,10 @@
     "1_nottinghambrighton_2026-12-05_szgletszm8585_tbbmint85",
     "1_barcelonaceltavigo_2026-12-05_1x2glszm3535_hazaistbb",
     "1_barcelonaceltavigo_2026-12-05_szgletszm9595_tbbmint95",
-    "1_barcelonaceltavigo_2026-12-05_bntetlapszm2525_tbbmint25"
+    "1_barcelonaceltavigo_2026-12-05_bntetlapszm2525_tbbmint25",
+    "1_rbleipzigmainz_2026-12-05_glszm2525_tbbmint25",
+    "1_rbleipzigmainz_2026-12-05_1x2glszm1515_hazaistbb",
+    "1_rbleipzigmainz_2026-12-05_zsiaihendikep055_rbleipzig05"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -12945,7 +12991,9 @@
     "1_nottinghambrighton_2026-12-05_hazaicsapatglszm1515_kevesebbmint15",
     "1_nottinghambrighton_2026-12-05_bntetlapszm5555_kevesebbmint55",
     "1_barcelonaceltavigo_2026-12-05_1x2glszm2525_hazaistbb",
-    "1_barcelonaceltavigo_2026-12-05_1flidszgletszm3535_tbbmint35"
+    "1_barcelonaceltavigo_2026-12-05_1flidszgletszm3535_tbbmint35",
+    "1_rbleipzigmainz_2026-12-05_1x2_rbleipzig",
+    "1_rbleipzigmainz_2026-12-05_mindktcsapatszerezglt_igen"
   ],
   "ticketHistory": [
     {
