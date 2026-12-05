@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T17:04:05.580Z",
+  "updatedAt": "2026-12-05T17:13:45.978Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 384,
+      "totalChecked": 385,
       "won": 237,
-      "lost": 147,
+      "lost": 148,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 183,
+          "totalChecked": 184,
           "won": 116,
-          "lost": 67,
+          "lost": 68,
           "winRate": 63
         },
         "medium": {
@@ -589,28 +589,6 @@
       "categorySubName": "NB I"
     },
     {
-      "id": "1_manchesterutdcoventry_2026-12-05_hazaicsapatglszm2525_kevesebbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613853",
-      "eventName": "Manchester Utd. - Coventry",
-      "competitionName": "Anglia - Premier Liga",
-      "eventDate": "2026-12-05T16:00:00+01:00",
-      "marketName": "Hazai csapat - Gólszám 2,5 (2.5)",
-      "outcomeName": "Kevesebb, mint 2,5",
-      "odds": 1.48,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-05T10:49:55.419Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "eng_1",
-      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
       "id": "1_manchesterutdcoventry_2026-12-05_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -656,6 +634,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_manchesterutdcoventry_2026-12-05_hazaicsapatglszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Manchester Utd. - Coventry",
+      "eventDate": "2026-12-05T16:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
+      "marketName": "Hazai csapat - Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.48,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-05T17:13:35.275Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
     {
       "id": "1_bournemouthhullcity_2026-12-05_szgletszm8585_tbbmint85",
       "sportId": 1,
