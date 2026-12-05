@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:40:14.656Z",
+  "updatedAt": "2026-12-05T16:05:45.874Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -851,6 +851,72 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_portugál_bajnokság",
       "categorySubName": "Portugál bajnokság"
+    },
+    {
+      "id": "1_nyregyhzamtk_2026-12-05_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614424",
+      "eventName": "Nyíregyháza - MTK",
+      "competitionName": "Magyarország - NB I",
+      "eventDate": "2026-12-05T19:15:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.55,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T16:05:45.874Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_1",
+      "categoryGroupName": "Magyar NB I & Magyar Kupa",
+      "categorySubKey": "hun_1",
+      "categorySubName": "NB I"
+    },
+    {
+      "id": "1_nyregyhzamtk_2026-12-05_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614424",
+      "eventName": "Nyíregyháza - MTK",
+      "competitionName": "Magyarország - NB I",
+      "eventDate": "2026-12-05T19:15:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.62,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T16:05:45.874Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_1",
+      "categoryGroupName": "Magyar NB I & Magyar Kupa",
+      "categorySubKey": "hun_1",
+      "categorySubName": "NB I"
+    },
+    {
+      "id": "1_nyregyhzamtk_2026-12-05_1x2_nyregyhza",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614424",
+      "eventName": "Nyíregyháza - MTK",
+      "competitionName": "Magyarország - NB I",
+      "eventDate": "2026-12-05T19:15:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Nyíregyháza",
+      "odds": 1.85,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T16:05:45.874Z",
+      "status": "pending",
+      "categoryGroupKey": "hun_1",
+      "categoryGroupName": "Magyar NB I & Magyar Kupa",
+      "categorySubKey": "hun_1",
+      "categorySubName": "NB I"
     }
   ],
   "history": [
@@ -13084,7 +13150,10 @@
     "1_santaclaraporto_2026-12-05_vendgcsapatglszm1515_tbbmint15",
     "1_santaclaraporto_2026-12-05_flidvgeredmny_portoporto",
     "1_santaclaraporto_2026-12-05_2flidvendgcsapatglszm055_tbbmint05",
-    "1_santaclaraporto_2026-12-05_zsiaihendikep07575_porto075"
+    "1_santaclaraporto_2026-12-05_zsiaihendikep07575_porto075",
+    "1_nyregyhzamtk_2026-12-05_mindktcsapatszerezglt_igen",
+    "1_nyregyhzamtk_2026-12-05_glszm2525_tbbmint25",
+    "1_nyregyhzamtk_2026-12-05_1x2_nyregyhza"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
