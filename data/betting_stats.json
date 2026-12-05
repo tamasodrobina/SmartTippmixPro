@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T17:13:45.978Z",
+  "updatedAt": "2026-12-05T17:33:56.474Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 385,
+      "totalChecked": 386,
       "won": 237,
-      "lost": 148,
-      "winRate": 62,
+      "lost": 149,
+      "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 184,
+          "totalChecked": 185,
           "won": 116,
-          "lost": 68,
+          "lost": 69,
           "winRate": 63
         },
         "medium": {
@@ -391,28 +391,6 @@
       "categorySubName": "Török bajnokság"
     },
     {
-      "id": "1_willemiifeyenoord_2026-12-05_1flid1x2_feyenoord",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5614113",
-      "eventName": "Willem II - Feyenoord",
-      "competitionName": "Hollandia - Holland bajnokság",
-      "eventDate": "2026-12-05T16:30:00+01:00",
-      "marketName": "1. félidő - 1X2",
-      "outcomeName": "Feyenoord",
-      "odds": 1.46,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T15:28:39.194Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_holland_bajnokság",
-      "categorySubName": "Holland bajnokság"
-    },
-    {
       "id": "1_santaclaraporto_2026-12-05_1x2glszm1515_vendgstbb",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -634,6 +612,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_willemiifeyenoord_2026-12-05_1flid1x2_feyenoord",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Willem II - Feyenoord",
+      "eventDate": "2026-12-05T16:30:00+01:00",
+      "competitionName": "Hollandia - Holland bajnokság",
+      "marketName": "1. félidő - 1X2",
+      "outcomeName": "Feyenoord",
+      "odds": 1.46,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-05T17:33:42.773Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_holland_bajnokság",
+      "categorySubName": "Holland bajnokság"
+    },
     {
       "id": "1_manchesterutdcoventry_2026-12-05_hazaicsapatglszm2525_kevesebbmint25",
       "sportId": 1,
