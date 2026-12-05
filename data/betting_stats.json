@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T16:05:45.874Z",
+  "updatedAt": "2026-12-05T16:12:51.573Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 372,
+      "totalChecked": 373,
       "won": 232,
-      "lost": 140,
+      "lost": 141,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 171,
+          "totalChecked": 172,
           "won": 111,
-          "lost": 60,
+          "lost": 61,
           "winRate": 65
         },
         "medium": {
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_monzacomo_2026-12-05_1x2_como",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613708",
-      "eventName": "Monza - Como",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-12-05T15:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Como",
-      "odds": 1.36,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T10:45:15.619Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
-    },
     {
       "id": "1_lilleauxerre_2026-12-05_1x2_lille",
       "sportId": 1,
@@ -920,6 +898,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_monzacomo_2026-12-05_1x2_como",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Monza - Como",
+      "eventDate": "2026-12-05T15:00:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
+      "marketName": "1X2",
+      "outcomeName": "Como",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "2-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-05T16:12:51.486Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
     {
       "id": "1_chelsealiverpool_2026-12-05_1flidbntetlapszm2525_kevesebbmint25",
       "sportId": 1,
