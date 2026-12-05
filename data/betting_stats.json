@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T17:57:55.093Z",
+  "updatedAt": "2026-12-05T18:04:23.576Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 387,
+      "totalChecked": 388,
       "won": 238,
-      "lost": 149,
+      "lost": 150,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 186,
+          "totalChecked": 187,
           "won": 117,
-          "lost": 69,
+          "lost": 70,
           "winRate": 63
         },
         "medium": {
@@ -369,28 +369,6 @@
       "categorySubName": "🇫🇷 Ligue 1 (Francia 1.)"
     },
     {
-      "id": "1_istanbulbasaksehirfenerbahce_2026-12-05_1x2_fenerbahce",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5614097",
-      "eventName": "Istanbul Basaksehir - Fenerbahce",
-      "competitionName": "Törökország - Török bajnokság",
-      "eventDate": "2026-12-05T17:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Fenerbahce",
-      "odds": 1.49,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T15:28:39.194Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_török_bajnokság",
-      "categorySubName": "Török bajnokság"
-    },
-    {
       "id": "1_santaclaraporto_2026-12-05_1x2glszm1515_vendgstbb",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -590,6 +568,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_istanbulbasaksehirfenerbahce_2026-12-05_1x2_fenerbahce",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Istanbul Basaksehir - Fenerbahce",
+      "eventDate": "2026-12-05T17:00:00+01:00",
+      "competitionName": "Törökország - Török bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Fenerbahce",
+      "odds": 1.49,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "2-2",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-05T18:02:59.075Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_bajnokság",
+      "categorySubName": "Török bajnokság"
+    },
     {
       "id": "1_manchesterutdcoventry_2026-12-05_mindktcsapatszerezglt_igen",
       "sportId": 1,
