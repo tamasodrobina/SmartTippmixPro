@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:49:55.419Z",
+  "updatedAt": "2026-12-05T10:50:27.641Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -472,6 +472,72 @@
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
       "addedAt": "2026-12-05T10:49:55.419Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghambrighton_2026-12-05_dntetlennlattvisszajr_brighton",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614237",
+      "eventName": "Nottingham - Brighton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-05T18:30:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Brighton",
+      "odds": 1.58,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:50:27.641Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghambrighton_2026-12-05_vendgcsapatglszm0505_tbbmint05",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614237",
+      "eventName": "Nottingham - Brighton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-05T18:30:00+01:00",
+      "marketName": "Vendégcsapat - Gólszám 0,5 (0.5)",
+      "outcomeName": "Több, mint 0,5",
+      "odds": 1.68,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:50:27.641Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghambrighton_2026-12-05_szgletszm8585_tbbmint85",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614237",
+      "eventName": "Nottingham - Brighton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-05T18:30:00+01:00",
+      "marketName": "Szögletszám 8,5 (8.5)",
+      "outcomeName": "Több, mint 8,5",
+      "odds": 1.5,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:50:27.641Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -12621,7 +12687,10 @@
     "1_bournemouthhullcity_2026-12-05_szgletszm8585_tbbmint85",
     "1_manchesterutdcoventry_2026-12-05_hazaicsapatglszm2525_kevesebbmint25",
     "1_manchesterutdcoventry_2026-12-05_mindktcsapatszerezglt_igen",
-    "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45"
+    "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45",
+    "1_nottinghambrighton_2026-12-05_dntetlennlattvisszajr_brighton",
+    "1_nottinghambrighton_2026-12-05_vendgcsapatglszm0505_tbbmint05",
+    "1_nottinghambrighton_2026-12-05_szgletszm8585_tbbmint85"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -12802,7 +12871,10 @@
     "1_cartagenaelche_2026-12-01_dntetlennlattvisszajr_elche",
     "1_cartagenaelche_2026-12-01_glszm2525_tbbmint25",
     "1_cartagenaelche_2026-12-01_mindktcsapatszerezglt_igen",
-    "1_manchesterutdcoventry_2026-12-05_hazaicsapatkapottglnlkljtsszaleamrkzst_nem"
+    "1_manchesterutdcoventry_2026-12-05_hazaicsapatkapottglnlkljtsszaleamrkzst_nem",
+    "1_nottinghambrighton_2026-12-05_szgletszm115115_kevesebbmint115",
+    "1_nottinghambrighton_2026-12-05_hazaicsapatglszm1515_kevesebbmint15",
+    "1_nottinghambrighton_2026-12-05_bntetlapszm5555_kevesebbmint55"
   ],
   "ticketHistory": [
     {
