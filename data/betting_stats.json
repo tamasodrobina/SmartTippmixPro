@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:03:01.795Z",
+  "updatedAt": "2026-12-05T12:19:45.860Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -13046,6 +13046,175 @@
     "1_leverkusenmnchengladbach_2026-12-05_melyikcsapatvgzielazelsszgletet_leverkusen"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1457599848_5",
+      "createdAt": "2026-12-05T12:19:45.859Z",
+      "updatedAt": "2026-12-05T12:19:45.859Z",
+      "totalItemsCount": 5,
+      "betBuilderCount": 1,
+      "combinedOdds": 10.61,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas szorzójú, erős favoritokra és gólokra épülő kombinált szelvény",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5613509",
+          "eventName": "Chelsea - Liverpool",
+          "eventDate": "2026-12-05T13:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+          "outcomeName": "Igen és Több, mint 2,5",
+          "odds": 1.74,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+              "outcomeName": "Igen és Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 54,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5614237",
+          "eventName": "Nottingham - Brighton",
+          "eventDate": "2026-12-05T18:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Szögletszám 7,5 - Rendes játékidő",
+          "outcomeName": "Több, mint 7,5",
+          "odds": 1.27,
+          "subSelections": [
+            {
+              "marketName": "Szögletszám 7,5 - Rendes játékidő",
+              "outcomeName": "Több, mint 7,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol bajnokság",
+          "eventId": "5615839",
+          "eventName": "Barcelona - Celta Vigo",
+          "eventDate": "2026-12-05T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (2 feltétel egy meccsen)",
+          "outcomeName": "Barcelona és Több, mint 2,5 + Több, mint 7,5",
+          "odds": 2,
+          "subSelections": [
+            {
+              "marketName": "1X2 + Gólszám 2,5 - Rendes játékidő",
+              "outcomeName": "Barcelona és Több, mint 2,5",
+              "status": "pending"
+            },
+            {
+              "marketName": "Szögletszám 7,5 - Rendes játékidő",
+              "outcomeName": "Több, mint 7,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 48,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Németország - Bundesliga 1.",
+          "eventId": "5613379",
+          "eventName": "RB Leipzig - Mainz",
+          "eventDate": "2026-12-05T15:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2 + Gólszám 1,5 - Rendes játékidő",
+          "outcomeName": "RB Leipzig és Több, mint 1,5",
+          "odds": 1.69,
+          "subSelections": [
+            {
+              "marketName": "1X2 + Gólszám 1,5 - Rendes játékidő",
+              "outcomeName": "RB Leipzig és Több, mint 1,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Németország - Bundesliga 1.",
+          "eventId": "5613385",
+          "eventName": "Leverkusen - Mönchengladbach",
+          "eventDate": "2026-12-05T15:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2 + Gólszám 1,5 - Rendes játékidő",
+          "outcomeName": "Leverkusen és Több, mint 1,5",
+          "odds": 1.42,
+          "subSelections": [
+            {
+              "marketName": "1X2 + Gólszám 1,5 - Rendes játékidő",
+              "outcomeName": "Leverkusen és Több, mint 1,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 72,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1201263947_6",
       "createdAt": "2026-12-04T15:54:03.099Z",
