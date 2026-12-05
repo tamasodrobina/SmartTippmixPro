@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:02:11.095Z",
+  "updatedAt": "2026-12-05T10:43:23.997Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,96 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "1_rbleipzigmainz_2026-12-05_1x2_rbleipzig",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613379",
+      "eventName": "RB Leipzig - Mainz",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-05T15:30:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "RB Leipzig",
+      "odds": 1.43,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-05T10:43:23.996Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_leverkusenmnchengladbach_2026-12-05_melyikcsapatszerziaz1glt1_leverkusen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613385",
+      "eventName": "Leverkusen - Mönchengladbach",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-05T15:30:00+01:00",
+      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
+      "outcomeName": "Leverkusen",
+      "odds": 1.3,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-05T10:43:23.996Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_frosinoneinternazionale_2026-12-05_1x2_internazionale",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5614243",
+      "eventName": "Frosinone - Internazionale",
+      "competitionName": "Olaszország - Olasz A",
+      "eventDate": "2026-12-05T18:00:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Internazionale",
+      "odds": 1.39,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-05T10:43:23.996Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
+    {
+      "id": "1_monzacomo_2026-12-05_1x2_como",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5613708",
+      "eventName": "Monza - Como",
+      "competitionName": "Olaszország - Olasz A",
+      "eventDate": "2026-12-05T15:00:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Como",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-05T10:43:23.996Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    }
+  ],
   "history": [
     {
       "id": "1_alavsespanyol_2026-12-04_mindktcsapatszerezglt_nem",
@@ -12206,7 +12295,11 @@
     "1_bayernmnchenpaderborn_2026-12-04_lesz11es_nem",
     "1_alavsespanyol_2026-12-04_mindktcsapatszerezglt_nem",
     "1_telstargroningen_2026-12-04_mindktcsapatszerezglt_igen",
-    "1_galatasarayrizespor_2026-12-04_1x2glszm2525_hazaistbb"
+    "1_galatasarayrizespor_2026-12-04_1x2glszm2525_hazaistbb",
+    "1_rbleipzigmainz_2026-12-05_1x2_rbleipzig",
+    "1_leverkusenmnchengladbach_2026-12-05_melyikcsapatszerziaz1glt1_leverkusen",
+    "1_frosinoneinternazionale_2026-12-05_1x2_internazionale",
+    "1_monzacomo_2026-12-05_1x2_como"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
