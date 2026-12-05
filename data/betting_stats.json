@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-05T18:04:23.576Z",
+  "updatedAt": "2026-12-05T18:14:41.274Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 388,
+      "totalChecked": 389,
       "won": 238,
-      "lost": 150,
+      "lost": 151,
       "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 187,
+          "totalChecked": 188,
           "won": 117,
-          "lost": 70,
-          "winRate": 63
+          "lost": 71,
+          "winRate": 62
         },
         "medium": {
           "totalChecked": 188,
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_lilleauxerre_2026-12-05_1x2_lille",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5614086",
-      "eventName": "Lille - Auxerre",
-      "competitionName": "Franciaország - Francia bajnokság",
-      "eventDate": "2026-12-05T17:15:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Lille",
-      "odds": 1.31,
-      "riskCategory": "low",
-      "riskScore": 1,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-05T10:45:15.619Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "fra_1",
-      "categorySubName": "🇫🇷 Ligue 1 (Francia 1.)"
-    },
     {
       "id": "1_parisfclemans_2026-12-05_1x2_parisfc",
       "sportId": 1,
@@ -568,6 +546,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_lilleauxerre_2026-12-05_1x2_lille",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Lille - Auxerre",
+      "eventDate": "2026-12-05T17:15:00+01:00",
+      "competitionName": "Franciaország - Francia bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Lille",
+      "odds": 1.31,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-05T18:13:36.478Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "fra_1",
+      "categorySubName": "🇫🇷 Ligue 1 (Francia 1.)"
+    },
     {
       "id": "1_istanbulbasaksehirfenerbahce_2026-12-05_1x2_fenerbahce",
       "sportId": 1,
