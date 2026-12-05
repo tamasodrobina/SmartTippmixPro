@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:50:27.641Z",
+  "updatedAt": "2026-12-05T10:56:26.354Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -543,6 +543,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_barcelonaceltavigo_2026-12-05_1x2glszm2525_hazaistbb",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5615839",
+      "eventName": "Barcelona - Celta Vigo",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-05T21:00:00+01:00",
+      "marketName": "1X2 + Gólszám 2,5 (2.5)",
+      "outcomeName": "Hazai és több",
+      "odds": 1.41,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:56:26.354Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_barcelonaceltavigo_2026-12-05_1flidszgletszm3535_tbbmint35",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5615839",
+      "eventName": "Barcelona - Celta Vigo",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-05T21:00:00+01:00",
+      "marketName": "1. félidő - Szögletszám 3,5 (3.5)",
+      "outcomeName": "Több, mint 3,5",
+      "odds": 1.4,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:56:26.354Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_barcelonaceltavigo_2026-12-05_bntetlapszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5615839",
+      "eventName": "Barcelona - Celta Vigo",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-05T21:00:00+01:00",
+      "marketName": "Büntetőlap-szám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.31,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-05T10:56:26.354Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     }
   ],
   "history": [
@@ -12690,7 +12756,10 @@
     "1_manchesterutdcoventry_2026-12-05_bntetlapszm4545_kevesebbmint45",
     "1_nottinghambrighton_2026-12-05_dntetlennlattvisszajr_brighton",
     "1_nottinghambrighton_2026-12-05_vendgcsapatglszm0505_tbbmint05",
-    "1_nottinghambrighton_2026-12-05_szgletszm8585_tbbmint85"
+    "1_nottinghambrighton_2026-12-05_szgletszm8585_tbbmint85",
+    "1_barcelonaceltavigo_2026-12-05_1x2glszm2525_hazaistbb",
+    "1_barcelonaceltavigo_2026-12-05_1flidszgletszm3535_tbbmint35",
+    "1_barcelonaceltavigo_2026-12-05_bntetlapszm2525_tbbmint25"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
