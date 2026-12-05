@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:05:21.178Z",
+  "updatedAt": "2026-12-05T22:06:17.584Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -13761,23 +13761,23 @@
             {
               "marketName": "1X2 + Gólszám 2,5 - Rendes játékidő",
               "outcomeName": "Barcelona és Több, mint 2,5",
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Szögletszám 7,5 - Rendes játékidő",
               "outcomeName": "Több, mint 7,5",
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "high",
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 48,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "4-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-05T22:06:17.584Z",
           "replacement": null
         },
         {
