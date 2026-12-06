@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:18:29.174Z",
+  "updatedAt": "2026-12-06T09:52:16.604Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -13783,6 +13783,80 @@
     "1_santaclaraporto_2026-12-05_1x2glszm1515_vendgstbb"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_697835290_2",
+      "createdAt": "2026-12-06T09:52:16.604Z",
+      "updatedAt": "2026-12-06T09:52:16.604Z",
+      "totalItemsCount": 2,
+      "betBuilderCount": 0,
+      "combinedOdds": 2.28,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Közepes",
+      "overallRiskScore": 6,
+      "overallVerdictTitle": "Közepes kockázatú, gólokra építő szelvény",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "5615177",
+          "eventName": "Burnley - Preston",
+          "eventDate": "2026-12-06T13:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.63,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 58,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Hollandia - Holland bajnokság",
+          "eventId": "5615254",
+          "eventName": "Heerenveen - Cambuur",
+          "eventDate": "2026-12-06T12:15:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.4,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1788528047_9",
       "createdAt": "2026-12-05T15:38:07.209Z",
