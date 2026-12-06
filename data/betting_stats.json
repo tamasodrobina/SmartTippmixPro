@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-06T13:33:31.876Z",
+  "updatedAt": "2026-12-06T13:43:02.279Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 411,
-      "won": 247,
+      "totalChecked": 412,
+      "won": 248,
       "lost": 164,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 204,
-          "won": 122,
+          "totalChecked": 205,
+          "won": 123,
           "lost": 82,
           "winRate": 60
         },
@@ -367,31 +367,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_angol_liga_bajnokság",
       "categorySubName": "Angol Liga bajnokság"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_heerenveencambuur_2026-12-06_mindktcsapatszerezgltglszm2525_igenstbbmint25",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615254",
       "eventName": "Heerenveen - Cambuur",
-      "competitionName": "Hollandia - Holland bajnokság",
       "eventDate": "2026-12-06T12:15:00+01:00",
+      "competitionName": "Hollandia - Holland bajnokság",
       "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
       "outcomeName": "Igen és több, mint 2,5",
       "odds": 1.48,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-06T09:13:17.891Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "2-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-06T13:43:02.279Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_holland_bajnokság",
       "categorySubName": "Holland bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_genoatorino_2026-12-06_hazaicsapatglszm1515_kevesebbmint15",
       "sportId": 1,
