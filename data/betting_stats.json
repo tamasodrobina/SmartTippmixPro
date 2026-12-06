@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T16:06:34.172Z",
+  "updatedAt": "2026-12-06T16:34:34.278Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 426,
+      "totalChecked": 427,
       "won": 255,
-      "lost": 171,
+      "lost": 172,
       "winRate": 60,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 204,
+          "totalChecked": 205,
           "won": 123,
-          "lost": 81,
+          "lost": 82,
           "winRate": 60
         },
         "high": {
@@ -103,28 +103,6 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
-    {
-      "id": "1_schalkedortmund_2026-12-06_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613378",
-      "eventName": "Schalke - Dortmund",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-12-06T15:30:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.63,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-06T13:56:15.878Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
     },
     {
       "id": "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart",
@@ -238,6 +216,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_schalkedortmund_2026-12-06_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Schalke - Dortmund",
+      "eventDate": "2026-12-06T15:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.63,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "0-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-06T16:34:34.278Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
     {
       "id": "1_newcastlesunderland_2026-12-06_melyikcsapatkaptbbbntetlapot_sunderland",
       "sportId": 1,
