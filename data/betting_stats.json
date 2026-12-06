@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T15:14:26.171Z",
+  "updatedAt": "2026-12-06T15:34:40.175Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 418,
+      "totalChecked": 419,
       "won": 251,
-      "lost": 167,
+      "lost": 168,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 207,
+          "totalChecked": 208,
           "won": 125,
-          "lost": 82,
+          "lost": 83,
           "winRate": 60
         },
         "medium": {
@@ -103,28 +103,6 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_ajaxutrecht_2026-12-06_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615384",
-      "eventName": "Ajax - Utrecht",
-      "competitionName": "Hollandia - Holland bajnokság",
-      "eventDate": "2026-12-06T14:30:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.5,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-06T09:13:17.891Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_holland_bajnokság",
-      "categorySubName": "Holland bajnokság"
     },
     {
       "id": "1_lazioatalanta_2026-12-06_dntetlennlattvisszajr_lazio",
@@ -436,6 +414,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_ajaxutrecht_2026-12-06_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Ajax - Utrecht",
+      "eventDate": "2026-12-06T14:30:00+01:00",
+      "competitionName": "Hollandia - Holland bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.5,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "4-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-06T15:34:40.175Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_holland_bajnokság",
+      "categorySubName": "Holland bajnokság"
+    },
     {
       "id": "1_osasunaelche_2026-12-06_mindktcsapatszerezglt_igen",
       "sportId": 1,
