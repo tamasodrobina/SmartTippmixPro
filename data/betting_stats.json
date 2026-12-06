@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T17:15:46.072Z",
+  "updatedAt": "2026-12-06T17:26:41.672Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 428,
-      "won": 255,
-      "lost": 173,
+      "totalChecked": 426,
+      "won": 254,
+      "lost": 172,
       "winRate": 60,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 205,
-          "won": 123,
-          "lost": 82,
+          "totalChecked": 203,
+          "won": 122,
+          "lost": 81,
           "winRate": 60
         },
         "high": {
@@ -191,6 +191,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "16_nygiantssanfrancisco_2026-12-06_pontszm475475_kevesebbmint475",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5615770",
+      "eventName": "NY Giants - San Francisco",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-06T19:00:00+01:00",
+      "marketName": "Pontszám 47,5 (47.5)",
+      "outcomeName": "Kevesebb, mint 47,5",
+      "odds": 1.79,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-06T17:26:41.671Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_nygiantssanfrancisco_2026-12-06_leszpasszoltpassingtouchdownja_purdybrock2",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5615770",
+      "eventName": "NY Giants - San Francisco",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-06T19:00:00+01:00",
+      "marketName": "Lesz passzolt (passing) touchdown-ja?",
+      "outcomeName": "Purdy, Brock 2+",
+      "odds": 1.49,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-06T17:26:41.672Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_nygiantssanfrancisco_2026-12-06_hendikep7575_nygiants75",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5615770",
+      "eventName": "NY Giants - San Francisco",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-06T19:00:00+01:00",
+      "marketName": "Hendikep 7,5 (7.5)",
+      "outcomeName": "NY Giants +7,5",
+      "odds": 1.76,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-06T17:26:41.672Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -304,52 +370,6 @@
       "verificationMethod": "tippmixpro_official",
       "evaluatedAt": "2026-12-06T16:06:33.399Z",
       "status": "won",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "eng_1",
-      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_newcastlesunderland_2026-12-06_glszm2525_kevesebbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Newcastle - Sunderland",
-      "eventDate": "2026-12-06T15:00:00+01:00",
-      "competitionName": "Anglia - Premier Liga",
-      "marketName": "Gólszám 2,5 (2.5)",
-      "outcomeName": "Kevesebb, mint 2,5",
-      "odds": 1.67,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "won": true,
-      "finalScore": "0-1",
-      "verificationMethod": "tippmixpro_official",
-      "evaluatedAt": "2026-12-06T16:06:33.370Z",
-      "status": "won",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "eng_1",
-      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_newcastlesunderland_2026-12-06_1x2_newcastle",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Newcastle - Sunderland",
-      "eventDate": "2026-12-06T15:00:00+01:00",
-      "competitionName": "Anglia - Premier Liga",
-      "marketName": "1X2",
-      "outcomeName": "Newcastle",
-      "odds": 1.59,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "won": false,
-      "finalScore": "0-1",
-      "verificationMethod": "tippmixpro_official",
-      "evaluatedAt": "2026-12-06T16:06:32.993Z",
-      "status": "lost",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
@@ -13792,7 +13812,10 @@
     "1_elversbergvfbstuttgart_2026-12-06_vendgcsapatglszm1515_tbbmint15",
     "1_elversbergvfbstuttgart_2026-12-06_dntetlennlattvisszajr_vfbstuttgart",
     "1_elversbergvfbstuttgart_2026-12-06_zsiaiglszm275275_tbbmint275",
-    "1_elversbergvfbstuttgart_2026-12-06_melyikcsapatvgezeltbbszgletet_vfbstuttgart"
+    "1_elversbergvfbstuttgart_2026-12-06_melyikcsapatvgezeltbbszgletet_vfbstuttgart",
+    "16_nygiantssanfrancisco_2026-12-06_pontszm475475_kevesebbmint475",
+    "16_nygiantssanfrancisco_2026-12-06_leszpasszoltpassingtouchdownja_purdybrock2",
+    "16_nygiantssanfrancisco_2026-12-06_hendikep7575_nygiants75"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -13996,7 +14019,9 @@
     "1_lazioatalanta_2026-12-06_mindktcsapatszerezglt_igen",
     "1_schalkedortmund_2026-12-06_1x2_dortmund",
     "1_burnleypreston_2026-12-06_hazaicsapatglszm1515_tbbmint15",
-    "1_burnleypreston_2026-12-06_1x2_burnley"
+    "1_burnleypreston_2026-12-06_1x2_burnley",
+    "1_newcastlesunderland_2026-12-06_glszm2525_kevesebbmint25",
+    "1_newcastlesunderland_2026-12-06_1x2_newcastle"
   ],
   "ticketHistory": [
     {
