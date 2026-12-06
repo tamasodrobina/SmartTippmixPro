@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:34:17.878Z",
+  "updatedAt": "2026-12-06T21:35:28.674Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14135,11 +14135,11 @@
           "riskScore": 3,
           "riskLevel": "Alacsony",
           "estimatedProbability": 78,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "12-20",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-06T21:34:38.972Z",
           "replacement": null
         },
         {
@@ -14165,11 +14165,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 56,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "27-9",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-06T21:34:57.472Z",
           "replacement": null
         },
         {
@@ -14195,11 +14195,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 80,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "27-10",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-06T21:35:15.374Z",
           "replacement": null
         },
         {
@@ -14225,11 +14225,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 72,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "20-33",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-06T21:35:28.673Z",
           "replacement": null
         },
         {
