@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:14:39.645Z",
+  "updatedAt": "2026-12-06T13:13:11.651Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -169,28 +169,6 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_cseh_bajnokság",
       "categorySubName": "Cseh bajnokság"
-    },
-    {
-      "id": "1_heerenveencambuur_2026-12-06_mindktcsapatszerezgltglszm2525_igenstbbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615254",
-      "eventName": "Heerenveen - Cambuur",
-      "competitionName": "Hollandia - Holland bajnokság",
-      "eventDate": "2026-12-06T12:15:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
-      "outcomeName": "Igen és több, mint 2,5",
-      "odds": 1.48,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-06T09:13:17.891Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_holland_bajnokság",
-      "categorySubName": "Holland bajnokság"
     },
     {
       "id": "1_lazioatalanta_2026-12-06_mindktcsapatszerezglt_igen",
@@ -499,6 +477,28 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_olasz_a",
       "categorySubName": "Olasz A"
+    },
+    {
+      "id": "1_heerenveencambuur_2026-12-06_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5615254",
+      "eventName": "Heerenveen - Cambuur",
+      "competitionName": "Hollandia - Holland bajnokság",
+      "eventDate": "2026-12-06T12:15:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
+      "outcomeName": "Igen és több, mint 2,5",
+      "odds": 1.48,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-06T09:13:17.891Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_holland_bajnokság",
+      "categorySubName": "Holland bajnokság"
     }
   ],
   "history": [
@@ -14042,11 +14042,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-06T13:13:11.650Z",
           "replacement": null
         }
       ]
