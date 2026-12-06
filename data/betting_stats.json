@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:52:16.604Z",
+  "updatedAt": "2026-12-06T11:14:39.645Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -13783,6 +13783,200 @@
     "1_santaclaraporto_2026-12-05_1x2glszm1515_vendgstbb"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1308103188_6",
+      "createdAt": "2026-12-06T11:14:39.645Z",
+      "updatedAt": "2026-12-06T11:14:39.645Z",
+      "totalItemsCount": 6,
+      "betBuilderCount": 0,
+      "combinedOdds": 6.06,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas szorzójú NFL akkumulátor több látens eséllyel és mérsékelt favorit-kockázattal",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5615771",
+          "eventName": "Atlanta - Detroit",
+          "eventDate": "2026-12-06T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Detroit",
+          "odds": 1.33,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Detroit",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5615767",
+          "eventName": "Chicago - Jacksonville",
+          "eventDate": "2026-12-06T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Chicago",
+          "odds": 1.6,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Chicago",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 56,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5615772",
+          "eventName": "Cleveland - Cincinnati",
+          "eventDate": "2026-12-06T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Cincinnati",
+          "odds": 1.29,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Cincinnati",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 80,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5615768",
+          "eventName": "New Orleans - Green Bay",
+          "eventDate": "2026-12-06T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Green Bay",
+          "odds": 1.37,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Green Bay",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 72,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5616001",
+          "eventName": "Minnesota - Carolina",
+          "eventDate": "2026-12-06T22:25:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Minnesota",
+          "odds": 1.31,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Minnesota",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 79,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 6,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5615999",
+          "eventName": "New England - Buffalo",
+          "eventDate": "2026-12-06T22:25:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Buffalo",
+          "odds": 1.23,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Buffalo",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 82,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_697835290_2",
       "createdAt": "2026-12-06T09:52:16.604Z",
