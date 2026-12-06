@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:35:28.674Z",
+  "updatedAt": "2026-12-06T21:54:44.171Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,10 +55,10 @@
       }
     },
     "nfl": {
-      "totalChecked": 88,
-      "won": 53,
+      "totalChecked": 89,
+      "won": 54,
       "lost": 35,
-      "winRate": 60,
+      "winRate": 61,
       "byRisk": {
         "low": {
           "totalChecked": 30,
@@ -67,10 +67,10 @@
           "winRate": 57
         },
         "medium": {
-          "totalChecked": 58,
-          "won": 36,
+          "totalChecked": 59,
+          "won": 37,
           "lost": 22,
-          "winRate": 62
+          "winRate": 63
         },
         "high": {
           "totalChecked": 0,
@@ -147,31 +147,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "16_nygiantssanfrancisco_2026-12-06_leszpasszoltpassingtouchdownja_purdybrock2",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5615770",
       "eventName": "NY Giants - San Francisco",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-06T19:00:00+01:00",
+      "competitionName": "USA - NFL",
       "marketName": "Lesz passzolt (passing) touchdown-ja?",
       "outcomeName": "Purdy, Brock 2+",
       "odds": 1.49,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-06T17:26:41.672Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "23-33",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-06T21:54:44.171Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "16_nygiantssanfrancisco_2026-12-06_hendikep7575_nygiants75",
       "sportId": 16,
