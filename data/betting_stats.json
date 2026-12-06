@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-06T18:34:18.371Z",
+  "updatedAt": "2026-12-06T18:54:29.476Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 430,
-      "won": 256,
+      "totalChecked": 431,
+      "won": 257,
       "lost": 174,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 212,
-          "won": 126,
+          "totalChecked": 213,
+          "won": 127,
           "lost": 86,
-          "winRate": 59
+          "winRate": 60
         },
         "medium": {
           "totalChecked": 205,
@@ -213,31 +213,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_elversbergvfbstuttgart_2026-12-06_zsiaiglszm275275_tbbmint275",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613386",
       "eventName": "Elversberg - VfB Stuttgart",
-      "competitionName": "Németország - Bundesliga 1.",
       "eventDate": "2026-12-06T17:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
       "marketName": "Ázsiai Gólszám 2,75 (2.75)",
       "outcomeName": "Több, mint 2,75",
       "odds": 1.4,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-06T14:01:31.888Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "5-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-06T18:54:29.476Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_elversbergvfbstuttgart_2026-12-06_melyikcsapatvgezeltbbszgletet_vfbstuttgart",
       "sportId": 1,
