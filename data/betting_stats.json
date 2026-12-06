@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T14:33:11.979Z",
+  "updatedAt": "2026-12-06T15:14:26.171Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 419,
+      "totalChecked": 418,
       "won": 251,
-      "lost": 168,
+      "lost": 167,
       "winRate": 60,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 199,
+          "totalChecked": 198,
           "won": 119,
-          "lost": 80,
+          "lost": 79,
           "winRate": 60
         },
         "high": {
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_osasunaelche_2026-12-06_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615827",
-      "eventName": "Osasuna - Elche",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-12-06T14:00:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.84,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-06T09:11:22.474Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
     {
       "id": "1_evertonfulham_2026-12-06_mindktcsapatszerezglt_igen",
       "sportId": 1,
@@ -459,6 +437,29 @@
   ],
   "history": [
     {
+      "id": "1_osasunaelche_2026-12-06_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Osasuna - Elche",
+      "eventDate": "2026-12-06T14:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.84,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "2-0",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-06T15:14:26.171Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
       "id": "1_wolfsburgmagdeburg_2026-12-06_1x2_wolfsburg",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -568,52 +569,6 @@
       "verificationMethod": "tippmixpro_official",
       "evaluatedAt": "2026-12-06T14:03:37.975Z",
       "status": "won",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_angol_liga_bajnokság",
-      "categorySubName": "Angol Liga bajnokság"
-    },
-    {
-      "id": "1_burnleypreston_2026-12-06_hazaicsapatglszm1515_tbbmint15",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Burnley - Preston",
-      "eventDate": "2026-12-06T13:00:00+01:00",
-      "competitionName": "Anglia - Angol Liga bajnokság",
-      "marketName": "Hazai csapat - Gólszám 1,5 (1.5)",
-      "outcomeName": "Több, mint 1,5",
-      "odds": 1.65,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "won": false,
-      "finalScore": "1-1",
-      "verificationMethod": "tippmix_official",
-      "evaluatedAt": "2026-12-06T14:03:37.378Z",
-      "status": "lost",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_angol_liga_bajnokság",
-      "categorySubName": "Angol Liga bajnokság"
-    },
-    {
-      "id": "1_burnleypreston_2026-12-06_1x2_burnley",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Burnley - Preston",
-      "eventDate": "2026-12-06T13:00:00+01:00",
-      "competitionName": "Anglia - Angol Liga bajnokság",
-      "marketName": "1X2",
-      "outcomeName": "Burnley",
-      "odds": 1.58,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "won": false,
-      "finalScore": "1-1",
-      "verificationMethod": "tippmixpro_official",
-      "evaluatedAt": "2026-12-06T14:03:25.483Z",
-      "status": "lost",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_angol_liga_bajnokság",
@@ -14028,7 +13983,9 @@
     "1_genoatorino_2026-12-06_ktesly_dntetlenvagytorino",
     "1_genoatorino_2026-12-06_dntetlennlattvisszajr_genoa",
     "1_lazioatalanta_2026-12-06_mindktcsapatszerezglt_igen",
-    "1_schalkedortmund_2026-12-06_1x2_dortmund"
+    "1_schalkedortmund_2026-12-06_1x2_dortmund",
+    "1_burnleypreston_2026-12-06_hazaicsapatglszm1515_tbbmint15",
+    "1_burnleypreston_2026-12-06_1x2_burnley"
   ],
   "ticketHistory": [
     {
