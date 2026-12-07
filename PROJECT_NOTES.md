@@ -51,16 +51,3 @@ Ez a fájl összefoglalja a **SmartTippmixPro AI** projekt jelenlegi állapotát
    - **`N` darab legkockázatosabb tipp helyettesítése (`POST /api/analyze/ticket/replace`):** hasonló szorzójú, de alacsonyabb kockázatú TippmixPro alternatívát javasol, és összeveti a régi vs. optimalizált szelvényt.
    - **Szelvény & Csere-Mérleg Tracker (`ticketHistory`, `GET /api/ticket-stats`):** elmenti az eredeti szelvényeket (a Fogadáskészítő lábakkal együtt) és az AI cseréket, automatikusan kiértékeli őket, és 3 kártyán mutatja a mérleget (`AI Csere-Mérleg`, `AI Kockázat-Kalibráció`, `Komplett Szelvény Mérleg`) + lenyitható naplót.
 
----
-
-## 3. Új gépen (laptopon) történő elindítás
-
-```powershell
-git clone https://github.com/tamasodrobina/SmartTippmixPro.git
-cd SmartTippmixPro
-npm install
-```
-
-1. Másold át az asztali gépről a `.env` fájlt (`GEMINI_API_KEY=...`, opcionálisan `GITHUB_TOKEN=...`), mert biztonsági okból nincs a repóban.
-2. Indítás: `npm start` (vagy `node server.js`).
-3. Munka előtt `git pull`, fejlesztés után `git add` + `git commit` + `git push` -> így mindkét gép és a Render is naprakész marad.
