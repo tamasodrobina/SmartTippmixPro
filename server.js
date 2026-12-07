@@ -4079,7 +4079,7 @@ app.get('/api/builder/competitions', async (req, res) => {
 function attachComboBuildingMarkets(enrichedEvents = [], maxOdds = 2.00) {
   const comboCeiling = Math.max(1.25, Math.min(maxOdds, 1.95));
   for (const ev of enrichedEvents) {
-    const rawMarkets = Array.isArray(ev.markets) ? ev.markets : [];
+    const rawMarkets = Array.isArray(ev.allMarketsList) ? ev.allMarketsList : (Array.isArray(ev.markets) ? ev.markets : []);
     ev.comboBuildingMarkets = rawMarkets.length > 0
       ? extractTargetOddsMarkets(rawMarkets, 1.06, comboCeiling, 14)
       : [];
@@ -4089,7 +4089,7 @@ function attachComboBuildingMarkets(enrichedEvents = [], maxOdds = 2.00) {
 
 function findMatchingMarketInEvent(ev, rawMarketName = '', rawOutcomeName = '') {
   const pool = [
-    ...(Array.isArray(ev.targetOddsMarkets) ? ev.targetOddsMarkets : []),
+    ...(Array.isArray(ev.availableTargetMarkets) ? ev.availableTargetMarkets : []),
     ...(Array.isArray(ev.comboBuildingMarkets) ? ev.comboBuildingMarkets : [])
   ];
   if (pool.length === 0) return null;
@@ -4256,7 +4256,7 @@ app.post('/api/builder/generate', async (req, res) => {
       maxOdds
     );
     const validEvents = enriched.filter(ev =>
-      (Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0) ||
+      (Array.isArray(ev.availableTargetMarkets) && ev.availableTargetMarkets.length > 0) ||
       (Array.isArray(ev.comboBuildingMarkets) && ev.comboBuildingMarkets.length >= 2)
     );
 
@@ -4275,7 +4275,7 @@ app.post('/api/builder/generate', async (req, res) => {
 
     // ESPN + RSS háttérkutatás a legjobb jelöltekhez
     const researchSlice = validEvents.slice(0, Math.min(validEvents.length, Math.max(tipCount + 4, 12)));
-    const { researchText, sources } = await gatherWebResearchForMatches(researchSlice);
+    const { researchText, webSources } = await gatherWebResearchForMatches(researchSlice);
 
     const eventsPayload = researchSlice.map(ev => ({
       eventId: String(ev.eventId),
@@ -4284,7 +4284,7 @@ app.post('/api/builder/generate', async (req, res) => {
       competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
       eventName: ev.eventName,
       eventDate: ev.eventDate,
-      availableMarkets: (ev.targetOddsMarkets || []).slice(0, 14).map(m => ({
+      availableMarkets: (ev.availableTargetMarkets || []).slice(0, 14).map(m => ({
         marketName: m.marketName,
         outcomeName: m.outcomeName,
         odds: m.odds
@@ -4341,8 +4341,8 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
   ]
 }`;
 
-    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: sources });
-    let parsed = parseJsonFromAiResponse(aiRes.text);
+    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: webSources });
+    const parsed = aiRes?.data || {};
     let rawTips = Array.isArray(parsed?.tips) ? parsed.tips : [];
 
     // Hivatalos TippmixPro piacokra pattintás (sima ÉS Fogadáskészítő kombi támogatással) + duplikátum-szűrés
@@ -4363,7 +4363,7 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
       for (const ev of validEvents) {
         const evId = String(ev.eventId);
         if (seenEventIds.has(evId)) continue;
-        const bestM = ev.targetOddsMarkets[0];
+        const bestM = (ev.availableTargetMarkets && ev.availableTargetMarkets[0]) || (ev.comboBuildingMarkets && ev.comboBuildingMarkets[0]);
         if (!bestM) continue;
         seenEventIds.add(evId);
         const implied = Math.max(25, Math.min(85, Math.round((1 / Number(bestM.odds)) * 96)));
@@ -4463,7 +4463,7 @@ app.post('/api/builder/replace', async (req, res) => {
       maxOdds
     );
     const validEvents = enriched.filter(ev =>
-      (Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0) ||
+      (Array.isArray(ev.availableTargetMarkets) && ev.availableTargetMarkets.length > 0) ||
       (Array.isArray(ev.comboBuildingMarkets) && ev.comboBuildingMarkets.length >= 2)
     );
 
@@ -4476,7 +4476,7 @@ app.post('/api/builder/replace', async (req, res) => {
     }
 
     const topPool = validEvents.slice(0, 6);
-    const { researchText, sources } = await gatherWebResearchForMatches(topPool);
+    const { researchText, webSources } = await gatherWebResearchForMatches(topPool);
 
     const eventsPayload = topPool.map(ev => ({
       eventId: String(ev.eventId),
@@ -4485,7 +4485,7 @@ app.post('/api/builder/replace', async (req, res) => {
       competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
       eventName: ev.eventName,
       eventDate: ev.eventDate,
-      availableMarkets: (ev.targetOddsMarkets || []).slice(0, 12).map(m => ({
+      availableMarkets: (ev.availableTargetMarkets || []).slice(0, 12).map(m => ({
         marketName: m.marketName,
         outcomeName: m.outcomeName,
         odds: m.odds
@@ -4534,15 +4534,15 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
   }
 }`;
 
-    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: sources });
-    const parsed = parseJsonFromAiResponse(aiRes.text);
+    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: webSources });
+    const parsed = aiRes?.data || {};
     let newTip = parsed?.replacementTip
       ? validateAndSnapBuilderTip(parsed.replacementTip, topPool, minOdds, maxOdds)
       : null;
 
     if (!newTip || excludedEventIds.has(String(newTip.eventId || ''))) {
-      const fbEv = topPool.find(e => Array.isArray(e.targetOddsMarkets) && e.targetOddsMarkets.length > 0) || topPool[0];
-      const fbM = (fbEv.targetOddsMarkets && fbEv.targetOddsMarkets[0]) || (fbEv.comboBuildingMarkets && fbEv.comboBuildingMarkets[0]);
+      const fbEv = topPool.find(e => Array.isArray(e.availableTargetMarkets) && e.availableTargetMarkets.length > 0) || topPool[0];
+      const fbM = (fbEv.availableTargetMarkets && fbEv.availableTargetMarkets[0]) || (fbEv.comboBuildingMarkets && fbEv.comboBuildingMarkets[0]);
       const implied = Math.max(25, Math.min(85, Math.round((1 / Number(fbM.odds)) * 96)));
       const rScore = fbM.odds <= 1.45 ? 3 : (fbM.odds <= 1.85 ? 5 : 7);
       newTip = {
