@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T21:59:42.994Z",
+  "updatedAt": "2026-12-07T22:19:18.092Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 438,
-      "won": 262,
+      "totalChecked": 439,
+      "won": 263,
       "lost": 176,
       "winRate": 60,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 211,
-          "won": 127,
+          "totalChecked": 212,
+          "won": 128,
           "lost": 84,
           "winRate": 60
         },
@@ -147,31 +147,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_alvercamoreirense_2026-12-07_1x2_alverca",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615036",
       "eventName": "Alverca - Moreirense",
-      "competitionName": "Portugália - Portugál bajnokság",
       "eventDate": "2026-12-07T21:15:00+01:00",
+      "competitionName": "Portugália - Portugál bajnokság",
       "marketName": "1X2",
       "outcomeName": "Alverca",
       "odds": 1.65,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "4-2",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T22:19:18.092Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_portugál_bajnokság",
       "categorySubName": "Portugál bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_sevillamalaga_2026-12-07_1x2_sevilla",
       "sportId": 1,
