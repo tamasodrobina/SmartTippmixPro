@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T13:59:17.890Z",
+  "updatedAt": "2026-12-07T14:09:01.993Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 430,
+      "totalChecked": 431,
       "won": 256,
-      "lost": 174,
-      "winRate": 60,
+      "lost": 175,
+      "winRate": 59,
       "byRisk": {
         "low": {
           "totalChecked": 212,
@@ -15,9 +15,9 @@
           "winRate": 59
         },
         "medium": {
-          "totalChecked": 205,
+          "totalChecked": 206,
           "won": 123,
-          "lost": 82,
+          "lost": 83,
           "winRate": 60
         },
         "high": {
@@ -323,31 +323,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_ázsiai_bl_nyugati_csoport",
       "categorySubName": "Ázsiai BL, Nyugati csoport"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_radnickinisimtnovibelgrd_2026-12-07_1x2_imtnovibelgrd",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615486",
       "eventName": "Radnicki Nis - IMT Novi Belgrád",
-      "competitionName": "Szerbia - Szerb bajnokság",
       "eventDate": "2026-12-07T13:00:00+01:00",
+      "competitionName": "Szerbia - Szerb bajnokság",
       "marketName": "1X2",
       "outcomeName": "IMT Novi Belgrád",
       "odds": 1.88,
       "riskCategory": "medium",
       "riskScore": 5,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "3-2",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T14:09:01.992Z",
+      "status": "lost",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_szerb_bajnokság",
       "categorySubName": "Szerb bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_vereszrivnelevyberegkijev_2026-12-07_1x2_levyberegkijev",
       "sportId": 1,
