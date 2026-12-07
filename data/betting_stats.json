@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:19:18.092Z",
+  "updatedAt": "2026-12-07T22:19:54.894Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16353,7 +16353,7 @@
               "marketName": "1X2",
               "outcomeName": "Rangers",
               "odds": 1.39,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
@@ -16368,11 +16368,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Rangers kirobbanó formában van, zsinórban 5 bajnoki győzelemmel érkezik az Easter Roadra, és a tabella élének visszaszerzéséért hajt. Ryan Naderi remek góllövő formát mutat (9 gól a szezonban, legutóbbi 3 meccsén 3 gól). A Hibernian komoly sérüléshullámmal és eltiltással küzd: a csapatkapitány Joe Newell eltiltott, Martin Boyle játéka csípősérülés miatt bizonytalan, és összesen 11 hiányzó nehezíti a hazaiak dolgát. A Rangers átlagosan 22 lövést halmoz fel meccsenként.",
           "riskExplanation": "Egy skót rangadón az Easter Road közönsége extra energiát adhat a Hiberniannak, és egy korai bekapott gól esetén a Rangersnek hátrányból kellene megfordítania a találkozót.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T22:19:54.889Z"
         },
         {
           "itemIndex": 2,
@@ -16486,7 +16486,7 @@
               "marketName": "1X2",
               "outcomeName": "Rangers",
               "odds": 1.39,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
@@ -16501,11 +16501,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Rangers kirobbanó formában van, zsinórban 5 bajnoki győzelemmel érkezik az Easter Roadra, és a tabella élének visszaszerzéséért hajt. Ryan Naderi remek góllövő formát mutat (9 gól a szezonban, legutóbbi 3 meccsén 3 gól). A Hibernian komoly sérüléshullámmal és eltiltással küzd: a csapatkapitány Joe Newell eltiltott, Martin Boyle játéka csípősérülés miatt bizonytalan, és összesen 11 hiányzó nehezíti a hazaiak dolgát. A Rangers átlagosan 22 lövést halmoz fel meccsenként.",
           "riskExplanation": "Egy skót rangadón az Easter Road közönsége extra energiát adhat a Hiberniannak, és egy korai bekapott gól esetén a Rangersnek hátrányból kellene megfordítania a találkozót.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T22:19:54.894Z"
         },
         {
           "itemIndex": 2,
