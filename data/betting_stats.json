@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T14:09:01.993Z",
+  "updatedAt": "2026-12-07T15:39:10.493Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 431,
+      "totalChecked": 432,
       "won": 256,
-      "lost": 175,
+      "lost": 176,
       "winRate": 59,
       "byRisk": {
         "low": {
@@ -15,10 +15,10 @@
           "winRate": 59
         },
         "medium": {
-          "totalChecked": 206,
+          "totalChecked": 207,
           "won": 123,
-          "lost": 83,
-          "winRate": 60
+          "lost": 84,
+          "winRate": 59
         },
         "high": {
           "totalChecked": 13,
@@ -259,28 +259,6 @@
       "categorySubName": "Lengyel bajnokság"
     },
     {
-      "id": "1_abhaalkholood_2026-12-07_1x2_alkholood",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5622771",
-      "eventName": "Abha - Al-Kholood",
-      "competitionName": "Szaúd-Arábia - Szaúdi bajnokság",
-      "eventDate": "2026-12-07T14:40:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Al-Kholood",
-      "odds": 1.87,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_szaúdi_bajnokság",
-      "categorySubName": "Szaúdi bajnokság"
-    },
-    {
       "id": "1_alvercamoreirense_2026-12-07_1x2_alverca",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -326,6 +304,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_abhaalkholood_2026-12-07_1x2_alkholood",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Abha - Al-Kholood",
+      "eventDate": "2026-12-07T14:40:00+01:00",
+      "competitionName": "Szaúd-Arábia - Szaúdi bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Al-Kholood",
+      "odds": 1.87,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "1-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T15:39:10.493Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_szaúdi_bajnokság",
+      "categorySubName": "Szaúdi bajnokság"
+    },
     {
       "id": "1_radnickinisimtnovibelgrd_2026-12-07_1x2_imtnovibelgrd",
       "sportId": 1,
