@@ -4432,6 +4432,13 @@ app.post('/api/builder/replace', async (req, res) => {
         replaceItem?.eventId
       ].filter(Boolean).map(String)
     );
+    const excludedEventNames = new Set(
+      [
+        ...(Array.isArray(req.body.excludedEventNames) ? req.body.excludedEventNames : []),
+        ...currentItems.map(i => i?.eventName),
+        replaceItem?.eventName
+      ].filter(Boolean).map(n => normalizeMatchLookupKey(n)).filter(Boolean)
+    );
 
     const catalog = await fetchTippmixCatalog();
     const compKeySet = new Set(competitionKeys);
@@ -4441,6 +4448,8 @@ app.post('/api/builder/replace', async (req, res) => {
       if (!isWithinBuilderTimeframe(ev.eventDate, timeframe)) return false;
       if (compKeySet.size > 0 && !compKeySet.has(getBuilderCompetitionKey(ev))) return false;
       if (excludedEventIds.has(String(ev.eventId))) return false;
+      const evNameKey = normalizeMatchLookupKey(ev.eventName);
+      if (evNameKey && excludedEventNames.has(evNameKey)) return false;
       return true;
     });
 
@@ -4460,7 +4469,7 @@ app.post('/api/builder/replace', async (req, res) => {
     });
 
     const enriched = attachComboBuildingMarkets(
-      await enrichCandidateEvents(remainingCandidates.slice(0, 10), minOdds, maxOdds, false, 14),
+      await enrichCandidateEvents(remainingCandidates.slice(0, 6), minOdds, maxOdds, false, 12),
       maxOdds
     );
     const validEvents = enriched.filter(ev =>
@@ -4476,8 +4485,16 @@ app.post('/api/builder/replace', async (req, res) => {
       });
     }
 
-    const topPool = validEvents.slice(0, 6);
-    const { researchText, webSources } = await gatherWebResearchForMatches(topPool);
+    const topPool = validEvents.slice(0, 4);
+    let researchText = '';
+    let webSources = [];
+    try {
+      const resData = await gatherWebResearchForMatches(topPool);
+      researchText = resData.researchText || '';
+      webSources = resData.webSources || [];
+    } catch (rErr) {
+      console.warn('Builder replace research figyelmeztetés:', rErr.message);
+    }
 
     const eventsPayload = topPool.map(ev => ({
       eventId: String(ev.eventId),
@@ -4535,15 +4552,28 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
   }
 }`;
 
-    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: webSources });
-    const parsed = aiRes?.data || {};
-    let newTip = parsed?.replacementTip
-      ? validateAndSnapBuilderTip(parsed.replacementTip, topPool, minOdds, maxOdds)
-      : null;
+    let newTip = null;
+    try {
+      const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: webSources });
+      const parsed = aiRes?.data || {};
+      if (parsed?.replacementTip) {
+        newTip = validateAndSnapBuilderTip(parsed.replacementTip, topPool, minOdds, maxOdds);
+      }
+    } catch (aiErr) {
+      console.warn('Builder replace AI fallback:', aiErr.message);
+    }
 
-    if (!newTip || excludedEventIds.has(String(newTip.eventId || ''))) {
-      const fbEv = topPool.find(e => Array.isArray(e.availableTargetMarkets) && e.availableTargetMarkets.length > 0) || topPool[0];
-      const fbM = (fbEv.availableTargetMarkets && fbEv.availableTargetMarkets[0]) || (fbEv.comboBuildingMarkets && fbEv.comboBuildingMarkets[0]);
+    const isInvalidOrDuplicate = !newTip
+      || excludedEventIds.has(String(newTip.eventId || ''))
+      || excludedEventNames.has(normalizeMatchLookupKey(newTip.eventName || ''));
+
+    if (isInvalidOrDuplicate) {
+      const fbEv = topPool.find(e => Array.isArray(e.availableTargetMarkets) && e.availableTargetMarkets.some(m => m.odds >= minOdds && m.odds <= maxOdds))
+        || topPool.find(e => Array.isArray(e.availableTargetMarkets) && e.availableTargetMarkets.length > 0)
+        || topPool[0];
+      const fbM = (fbEv.availableTargetMarkets || []).find(m => m.odds >= minOdds && m.odds <= maxOdds)
+        || (fbEv.availableTargetMarkets && fbEv.availableTargetMarkets[0])
+        || (fbEv.comboBuildingMarkets && fbEv.comboBuildingMarkets[0]);
       const implied = Math.max(25, Math.min(85, Math.round((1 / Number(fbM.odds)) * 96)));
       const rScore = fbM.odds <= 1.45 ? 3 : (fbM.odds <= 1.85 ? 5 : 7);
       newTip = {

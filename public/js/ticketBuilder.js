@@ -475,13 +475,15 @@ function renderBuilderResults() {
     const histBadge = renderTipHistoricalBadgeHtml(tip);
     const factors = Array.isArray(tip.keyFactors) ? tip.keyFactors : [];
     const isKombi = Boolean(tip.isBetBuilder && Array.isArray(tip.subSelections) && tip.subSelections.length > 1);
+    const justReplaced = Boolean(tip._justReplaced);
 
     return `
-      <div class="glass-card rounded-2xl p-4 border ${isKombi ? 'border-purple-500/40' : 'border-slate-800'} hover:border-cyan-500/30 transition space-y-3" data-builder-idx="${idx}">
+      <div class="glass-card rounded-2xl p-4 border ${justReplaced ? 'border-emerald-400 ring-2 ring-emerald-500/30' : (isKombi ? 'border-purple-500/40' : 'border-slate-800')} hover:border-cyan-500/30 transition space-y-3" data-builder-idx="${idx}">
         <div class="flex flex-wrap items-start justify-between gap-3">
           <div class="space-y-1 min-w-0 flex-1">
             <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400">
               <span class="px-1.5 py-0.5 rounded bg-slate-800 text-white font-black">#${idx + 1}</span>
+              ${justReplaced ? '<span class="px-2 py-0.5 rounded bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[10px] font-black uppercase">✨ ÚJ CSERE TIPP</span>' : ''}
               ${isKombi ? '<span class="px-2 py-0.5 rounded bg-purple-500/20 border border-purple-500/40 text-purple-300 text-[10px] font-black uppercase">🧩 FOGADÁSKÉSZÍTŐ KOMBI (1 tipp)</span>' : ''}
               <span>${icon}</span>
               <span class="font-semibold text-slate-300">${escapeHtml(tip.competitionName || tip.sportName || '')}</span>
@@ -616,6 +618,7 @@ async function handleGenerateTicket() {
     state.builderGeneratedTips = Array.isArray(data.tips) ? data.tips : [];
     state.builderSummary = data.summary || null;
     state.builderExcludedEventIds = new Set(state.builderGeneratedTips.map(t => String(t.eventId)));
+    state.builderExcludedEventNames = new Set(state.builderGeneratedTips.map(t => String(t.eventName || '')).filter(Boolean));
     state.builderLastSavedSignature = null;
 
     renderBuilderResults();
@@ -644,6 +647,8 @@ async function handleReplaceSingleTip(index, btnEl) {
 
     // Hozzáadjuk a lecserélt meccset a kizártakhoz, hogy ne jöjjön vissza
     if (target.eventId) state.builderExcludedEventIds.add(String(target.eventId));
+    if (!state.builderExcludedEventNames) state.builderExcludedEventNames = new Set();
+    if (target.eventName) state.builderExcludedEventNames.add(String(target.eventName));
 
     const res = await fetch('/api/builder/replace', {
       method: 'POST',
@@ -656,7 +661,8 @@ async function handleReplaceSingleTip(index, btnEl) {
         maxOdds,
         replaceItem: target,
         currentItems: currentTips,
-        excludedEventIds: Array.from(state.builderExcludedEventIds)
+        excludedEventIds: Array.from(state.builderExcludedEventIds),
+        excludedEventNames: Array.from(state.builderExcludedEventNames)
       })
     });
     const data = await parseJsonResponse(res);
@@ -675,16 +681,27 @@ async function handleReplaceSingleTip(index, btnEl) {
     }
 
     if (data.replacementTip) {
-      state.builderGeneratedTips[index] = data.replacementTip;
+      // Korábbi csere-jelzők törlése, új tipp kiemelése
+      state.builderGeneratedTips.forEach(t => { if (t) delete t._justReplaced; });
+      state.builderGeneratedTips[index] = { ...data.replacementTip, _justReplaced: true };
       if (data.replacementTip.eventId) {
         state.builderExcludedEventIds.add(String(data.replacementTip.eventId));
       }
+      if (data.replacementTip.eventName) {
+        state.builderExcludedEventNames.add(String(data.replacementTip.eventName));
+      }
       state.builderLastSavedSignature = null;
-      // Újrakalkulálja az eredő oddsot, esélyt, kockázatot és újrarendereli a kártyákat
+      // Összesítő szöveg frissítése, eredő odds/esély/kockázat újrakalkulálása
+      state.builderSummary = computeSummaryFromTips(state.builderGeneratedTips, '');
       renderBuilderResults();
     }
   } catch (err) {
-    showBuilderError(err.message || 'Hiba a tipp cseréjekor.');
+    showBuilderAlertModal({
+      title: 'Csere sikertelen',
+      message: err.message || 'Hiba történt a tipp cseréjekor. Próbáld újra!',
+      availableMatches: 0,
+      allowTimeframeSwitch: false
+    });
   } finally {
     if (btnEl && btnEl.isConnected) {
       btnEl.disabled = false;
