@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:44:58.032Z",
+  "updatedAt": "2026-12-07T13:59:17.890Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -303,28 +303,6 @@
       "categorySubName": "Portugál bajnokság"
     },
     {
-      "id": "1_radnickinisimtnovibelgrd_2026-12-07_1x2_imtnovibelgrd",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615486",
-      "eventName": "Radnicki Nis - IMT Novi Belgrád",
-      "competitionName": "Szerbia - Szerb bajnokság",
-      "eventDate": "2026-12-07T13:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "IMT Novi Belgrád",
-      "odds": 1.88,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_szerb_bajnokság",
-      "categorySubName": "Szerb bajnokság"
-    },
-    {
       "id": "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -345,6 +323,28 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_ázsiai_bl_nyugati_csoport",
       "categorySubName": "Ázsiai BL, Nyugati csoport"
+    },
+    {
+      "id": "1_radnickinisimtnovibelgrd_2026-12-07_1x2_imtnovibelgrd",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5615486",
+      "eventName": "Radnicki Nis - IMT Novi Belgrád",
+      "competitionName": "Szerbia - Szerb bajnokság",
+      "eventDate": "2026-12-07T13:00:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "IMT Novi Belgrád",
+      "odds": 1.88,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-07T08:32:55.951Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_szerb_bajnokság",
+      "categorySubName": "Szerb bajnokság"
     }
   ],
   "history": [
@@ -16637,11 +16637,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Pathum Utd. történelmileg domináns a Prachuap ellen, az utolsó 11 találkozójukon veretlenek maradtak, ami statisztikailag rendkívül erős alapot ad a vendég pontszerzésnek.",
           "riskExplanation": "A thaiföldi bajnokságban gyakoriak a meglepetés eredmények, a hazai pálya és a klimatikus viszonyok nehezíthetik a vendégek dolgát.",
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-07T13:59:17.889Z"
         }
       ]
     }
