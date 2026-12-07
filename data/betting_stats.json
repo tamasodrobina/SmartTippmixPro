@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-07T21:49:47.292Z",
+  "updatedAt": "2026-12-07T21:59:27.496Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 437,
-      "won": 261,
+      "totalChecked": 438,
+      "won": 262,
       "lost": 176,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 213,
-          "won": 127,
+          "totalChecked": 214,
+          "won": 128,
           "lost": 86,
           "winRate": 60
         },
@@ -149,28 +149,6 @@
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "1_sevillamalaga_2026-12-07_1x2_sevilla",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615823",
-      "eventName": "Sevilla - Malaga",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-12-07T21:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Sevilla",
-      "odds": 1.45,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
-    {
       "id": "1_alvercamoreirense_2026-12-07_1x2_alverca",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -194,6 +172,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_sevillamalaga_2026-12-07_1x2_sevilla",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Sevilla - Malaga",
+      "eventDate": "2026-12-07T21:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Sevilla",
+      "odds": 1.45,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "6-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T21:59:27.496Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
     {
       "id": "1_fiorentinacagliari_2026-12-07_1x2_fiorentina",
       "sportId": 1,
