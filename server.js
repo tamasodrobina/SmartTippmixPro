@@ -4173,10 +4173,11 @@ function validateAndSnapBuilderTip(rawTip, eventPool = [], minOdds = 1.30, maxOd
     }
   }
 
-  // Sima 1-piacos tipp hivatalos piacokra pattintása
-  const snappedArr = snapTipsToOfficialMarkets([rawTip], [ev]);
-  const t = snappedArr[0];
-  if (!t) return null;
+  // Sima 1-piacos tipp hivatalos piacokra pattintása (helyben módosít!)
+  const tipCopy = { ...rawTip };
+  snapTipsToOfficialMarkets([tipCopy], [ev]);
+  const t = tipCopy;
+  if (!t || !t.marketName || !t.outcomeName) return null;
   const numOdds = Number(t.odds);
   if (isNaN(numOdds) || numOdds < minOdds - 0.02 || numOdds > maxOdds + 0.02) return null;
 
