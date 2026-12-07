@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-07T01:04:08.470Z",
+  "updatedAt": "2026-12-07T08:31:29.851Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 431,
-      "won": 257,
-      "lost": 174,
+      "totalChecked": 429,
+      "won": 256,
+      "lost": 173,
       "winRate": 60,
       "byRisk": {
         "low": {
-          "totalChecked": 213,
-          "won": 127,
+          "totalChecked": 212,
+          "won": 126,
           "lost": 86,
-          "winRate": 60
+          "winRate": 59
         },
         "medium": {
-          "totalChecked": 205,
+          "totalChecked": 204,
           "won": 123,
-          "lost": 82,
+          "lost": 81,
           "winRate": 60
         },
         "high": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "16_seattledallas_2026-12-08_amrkzsgyztese_seattle",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5623098",
+      "eventName": "Seattle - Dallas",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-08T02:15:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Seattle",
+      "odds": 1.3,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-07T08:31:29.851Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattledallas_2026-12-08_pontszm495495_tbbmint495",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5623098",
+      "eventName": "Seattle - Dallas",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-08T02:15:00+01:00",
+      "marketName": "Pontszám 49,5 (49.5)",
+      "outcomeName": "Több, mint 49,5",
+      "odds": 1.62,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-07T08:31:29.851Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattledallas_2026-12-08_leszpasszoltpassingtouchdownja_darnoldsam2",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5623098",
+      "eventName": "Seattle - Dallas",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-08T02:15:00+01:00",
+      "marketName": "Lesz passzolt (passing) touchdown-ja?",
+      "outcomeName": "Darnold, Sam 2+",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-07T08:31:29.851Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    }
+  ],
   "history": [
     {
       "id": "16_newenglandbuffalo_2026-12-06_shakirkhalilelkapottreceivingyardjainakszma385_tbbmint385",
@@ -284,52 +351,6 @@
       "finalScore": "5-2",
       "verificationMethod": "tippmixpro_official",
       "evaluatedAt": "2026-12-06T18:34:06.870Z",
-      "status": "lost",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
-    {
-      "id": "1_elversbergvfbstuttgart_2026-12-06_vendgcsapatglszm1515_tbbmint15",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Elversberg - VfB Stuttgart",
-      "eventDate": "2026-12-06T17:30:00+01:00",
-      "competitionName": "Németország - Bundesliga 1.",
-      "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
-      "outcomeName": "Több, mint 1,5",
-      "odds": 1.52,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "won": true,
-      "finalScore": null,
-      "verificationMethod": "tippmix_official",
-      "evaluatedAt": "2026-12-06T18:34:06.678Z",
-      "status": "won",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
-    {
-      "id": "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventName": "Elversberg - VfB Stuttgart",
-      "eventDate": "2026-12-06T17:30:00+01:00",
-      "competitionName": "Németország - Bundesliga 1.",
-      "marketName": "1X2",
-      "outcomeName": "VfB Stuttgart",
-      "odds": 1.82,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "won": false,
-      "finalScore": "5-2",
-      "verificationMethod": "tippmixpro_official",
-      "evaluatedAt": "2026-12-06T18:33:59.478Z",
       "status": "lost",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -13894,7 +13915,10 @@
     "16_nygiantssanfrancisco_2026-12-06_hendikep7575_nygiants75",
     "16_newenglandbuffalo_2026-12-06_vendgcsapatpontszm265265_tbbmint265",
     "16_newenglandbuffalo_2026-12-06_flidvgeredmny_buffalobuffalo",
-    "16_newenglandbuffalo_2026-12-06_shakirkhalilelkapottreceivingyardjainakszma385_tbbmint385"
+    "16_newenglandbuffalo_2026-12-06_shakirkhalilelkapottreceivingyardjainakszma385_tbbmint385",
+    "16_seattledallas_2026-12-08_amrkzsgyztese_seattle",
+    "16_seattledallas_2026-12-08_pontszm495495_tbbmint495",
+    "16_seattledallas_2026-12-08_leszpasszoltpassingtouchdownja_darnoldsam2"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -14100,7 +14124,9 @@
     "1_burnleypreston_2026-12-06_hazaicsapatglszm1515_tbbmint15",
     "1_burnleypreston_2026-12-06_1x2_burnley",
     "1_newcastlesunderland_2026-12-06_glszm2525_kevesebbmint25",
-    "1_newcastlesunderland_2026-12-06_1x2_newcastle"
+    "1_newcastlesunderland_2026-12-06_1x2_newcastle",
+    "1_elversbergvfbstuttgart_2026-12-06_vendgcsapatglszm1515_tbbmint15",
+    "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart"
   ],
   "ticketHistory": [
     {
