@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:39:25.591Z",
+  "updatedAt": "2026-12-07T13:44:58.032Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16309,6 +16309,139 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_621568974_4",
+      "createdAt": "2026-12-07T13:44:58.032Z",
+      "updatedAt": "2026-12-07T13:44:58.032Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 6.67,
+      "combinedProbability": 28.7,
+      "avgRiskScore": 2.5,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "10h",
+        "minOdds": 1.4,
+        "maxOdds": 2.2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Skócia - Skót bajnokság",
+          "eventId": "5622964",
+          "eventName": "Hibernian - Rangers",
+          "eventDate": "2026-12-07T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Rangers + Vendégcsapat - Gólszám 1,5 (1.5): Több, mint 1,5",
+          "odds": 1.97,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Rangers",
+              "odds": 1.39,
+              "status": "pending"
+            },
+            {
+              "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
+              "outcomeName": "Több, mint 1,5",
+              "odds": 1.51,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A Rangers kirobbanó formában van, zsinórban 5 bajnoki győzelemmel érkezik az Easter Roadra, és a tabella élének visszaszerzéséért hajt. Ryan Naderi remek góllövő formát mutat (9 gól a szezonban, legutóbbi 3 meccsén 3 gól). A Hibernian komoly sérüléshullámmal és eltiltással küzd: a csapatkapitány Joe Newell eltiltott, Martin Boyle játéka csípősérülés miatt bizonytalan, és összesen 11 hiányzó nehezíti a hazaiak dolgát. A Rangers átlagosan 22 lövést halmoz fel meccsenként.",
+          "riskExplanation": "Egy skót rangadón az Easter Road közönsége extra energiát adhat a Hiberniannak, és egy korai bekapott gól esetén a Rangersnek hátrányból kellene megfordítania a találkozót.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol bajnokság",
+          "eventId": "5615823",
+          "eventName": "Sevilla - Malaga",
+          "eventDate": "2026-12-07T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Sevilla",
+          "odds": 1.42,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 76,
+          "reasoning": "A Sevilla a Ramon Sanchez-Pizjuanban hagyományosan rendkívül erős, jelenleg a tabella 5. helyét foglalják el 22 ponttal. A Malaga újoncként a fiatal keretére támaszkodik, de az utolsó 4 tétmeccsét mind elveszítette a spanyol élvonalbeli/kupa ellenfelekkel szemben (Betis, Racing Santander, Osasuna, Athletic Club). A Sevilla kerete minőségben és tapasztalatban is messze felülmúlja a vendégekét.",
+          "riskExplanation": "A Malaga csatára, Adrián Niño jó formában termeli a gólokat (7 gól a szezonban), így egy esetleges sevillai védelmi megingást kihasználva meglepetésgólt szerezhetnek.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol FA Kupa",
+          "eventId": "5651763",
+          "eventName": "Guiseley - Notts County",
+          "eventDate": "2026-12-07T20:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Notts County",
+          "odds": 1.41,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "Az Angol FA Kupában a magasabb osztályban szereplő Notts County látogat az alacsonyabb ligás Guiseley együtteséhez. A statisztikák alapján a Notts County támadójátéka rendkívül aktív (meccsenként közel 19 lövés és 6+ kaput találó kísérlet), míg a hazaiak ellenfélként jóval szerényebb mutatókkal bírnak. A vendégek győzelme stabil és értékálló alternatíva a törölt tipp helyett.",
+          "riskExplanation": "Az FA Kupa mérkőzések gyakran rejtenek meglepetéseket a nagy motivációval küzdő alacsonyabb osztályú csapatok miatt, de a minőségi különbség és a Notts County jobb formája dominálhat.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Dánia - Dán bajnokság",
+          "eventId": "5622785",
+          "eventName": "Viborg - Sönderjyske",
+          "eventDate": "2026-12-07T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
+          "outcomeName": "Igen és több, mint 2,5",
+          "odds": 1.69,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 72,
+          "reasoning": "Mindkét csapat mérkőzéseit a magas gólszám és a nyílt sisakos játék jellemzi. A Viborg utolsó 5 meccséből 4 alkalommal volt 2.5 gól feletti az eredmény (pl. 4-2 a Lyngby, 2-1 az OB ellen), és meccsenként 15.7 lövést enged el. A Sönderjyske védelme rendkívül sebezhető (legutóbb 5-1-re kaptak ki a Horsenstől), de elöl Mohamed Haidara és De Rosario révén szinte minden meccsen betalálnak.",
+          "riskExplanation": "Ha a Viborg korán kétgólos előnybe kerül és elkezdi kontrollálni a meccs ritmusát, a Sönderjyske némileg feladhatja a támadásépítést, meghiúsítva a mindkét csapat gólszerzését.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_1838046819_4",
       "createdAt": "2026-12-07T13:39:25.591Z",
