@@ -4076,6 +4076,126 @@ app.get('/api/builder/competitions', async (req, res) => {
   }
 });
 
+function attachComboBuildingMarkets(enrichedEvents = [], maxOdds = 2.00) {
+  const comboCeiling = Math.max(1.25, Math.min(maxOdds, 1.95));
+  for (const ev of enrichedEvents) {
+    const rawMarkets = Array.isArray(ev.markets) ? ev.markets : [];
+    ev.comboBuildingMarkets = rawMarkets.length > 0
+      ? extractTargetOddsMarkets(rawMarkets, 1.06, comboCeiling, 14)
+      : [];
+  }
+  return enrichedEvents;
+}
+
+function findMatchingMarketInEvent(ev, rawMarketName = '', rawOutcomeName = '') {
+  const pool = [
+    ...(Array.isArray(ev.targetOddsMarkets) ? ev.targetOddsMarkets : []),
+    ...(Array.isArray(ev.comboBuildingMarkets) ? ev.comboBuildingMarkets : [])
+  ];
+  if (pool.length === 0) return null;
+
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const mTarget = norm(rawMarketName);
+  const oTarget = norm(rawOutcomeName);
+
+  // 1. Pontos egyezés
+  let match = pool.find(m => norm(m.marketName) === mTarget && norm(m.outcomeName) === oTarget);
+  if (match) return match;
+
+  // 2. Részleges egyezés
+  match = pool.find(m =>
+    (norm(m.marketName).includes(mTarget) || mTarget.includes(norm(m.marketName))) &&
+    (norm(m.outcomeName).includes(oTarget) || oTarget.includes(norm(m.outcomeName)))
+  );
+  return match || null;
+}
+
+function validateAndSnapBuilderTip(rawTip, eventPool = [], minOdds = 1.30, maxOdds = 2.00) {
+  if (!rawTip) return null;
+
+  const evIdStr = String(rawTip.eventId || '');
+  let ev = eventPool.find(e => String(e.eventId) === evIdStr);
+  if (!ev && rawTip.eventName) {
+    const k = normalizeMatchLookupKey(rawTip.eventName);
+    ev = eventPool.find(e => normalizeMatchLookupKey(e.eventName) === k);
+  }
+  if (!ev) return null;
+
+  // Ha az AI Fogadáskészítő (Kombi) tippet rakott össze ugyanarra a meccsre
+  if (rawTip.isBetBuilder && Array.isArray(rawTip.subSelections) && rawTip.subSelections.length >= 2) {
+    const snappedLegs = [];
+    const seenMarkets = new Set();
+
+    for (const sub of rawTip.subSelections.slice(0, 3)) {
+      const matched = findMatchingMarketInEvent(ev, sub.marketName, sub.outcomeName);
+      if (!matched) continue;
+      const mKey = String(matched.marketName || '').toLowerCase().trim();
+      if (seenMarkets.has(mKey)) continue;
+      seenMarkets.add(mKey);
+      snappedLegs.push({
+        marketName: matched.marketName,
+        outcomeName: matched.outcomeName,
+        odds: Number(Number(matched.odds).toFixed(2))
+      });
+    }
+
+    if (snappedLegs.length >= 2) {
+      const rawProduct = snappedLegs.reduce((acc, l) => acc * (Number(l.odds) || 1), 1);
+      // TippmixPro Fogadáskészítő korrelációs korrekció (~6% korrekció)
+      const estCombined = Number((rawProduct * 0.94).toFixed(2));
+      const aiOdds = Number(rawTip.odds);
+      const finalOdds = (!isNaN(aiOdds) && aiOdds >= rawProduct * 0.78 && aiOdds <= rawProduct * 1.02)
+        ? Number(aiOdds.toFixed(2))
+        : estCombined;
+
+      if (finalOdds >= minOdds - 0.03 && finalOdds <= maxOdds + 0.03) {
+        const rScore = Math.max(1, Math.min(10, Math.round(Number(rawTip.riskScore) || 4)));
+        return {
+          eventId: String(ev.eventId),
+          sportId: ev.sportId,
+          sportName: ev.sportName,
+          competitionName: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
+          eventName: ev.eventName,
+          eventDate: ev.eventDate,
+          isBetBuilder: true,
+          marketName: 'Fogadáskészítő (Kombi)',
+          outcomeName: snappedLegs.map(l => `${l.marketName}: ${l.outcomeName}`).join(' + '),
+          subSelections: snappedLegs,
+          odds: finalOdds,
+          riskScore: rScore,
+          riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+          estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(rawTip.estimatedProbability) || Math.round((1 / finalOdds) * 100)))),
+          reasoning: rawTip.reasoning || 'Meccsen belüli Fogadáskészítő kombináció stabilabb szorzó-érték aránnyal.',
+          riskExplanation: rawTip.riskExplanation || 'Mivel kombinált fogadásról van szó, a meccsen belüli mindkét feltételnek teljesülnie kell.',
+          keyFactors: Array.isArray(rawTip.keyFactors) ? rawTip.keyFactors.slice(0, 4) : []
+        };
+      }
+    }
+  }
+
+  // Sima 1-piacos tipp hivatalos piacokra pattintása
+  const snappedArr = snapTipsToOfficialMarkets([rawTip], [ev]);
+  const t = snappedArr[0];
+  if (!t) return null;
+  const numOdds = Number(t.odds);
+  if (isNaN(numOdds) || numOdds < minOdds - 0.02 || numOdds > maxOdds + 0.02) return null;
+
+  const rScore = Math.max(1, Math.min(10, Math.round(Number(t.riskScore) || 4)));
+  return {
+    ...t,
+    eventId: String(ev.eventId),
+    isBetBuilder: false,
+    subSelections: [],
+    odds: Number(numOdds.toFixed(2)),
+    riskScore: rScore,
+    riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+    estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(t.estimatedProbability) || Math.round((1 / numOdds) * 100)))),
+    reasoning: t.reasoning || 'Stabil statisztikai alapokon nyugvó TippmixPro választás.',
+    riskExplanation: t.riskExplanation || 'A sportfogadás természetes varianciája és váratlan meccsesemények.',
+    keyFactors: Array.isArray(t.keyFactors) ? t.keyFactors.slice(0, 4) : []
+  };
+}
+
 // 9.2 SZELVÉNY GENERÁLÁSA
 app.post('/api/builder/generate', async (req, res) => {
   try {
@@ -4129,10 +4249,16 @@ app.post('/api/builder/generate', async (req, res) => {
       return new Date(a.eventDate).getTime() - new Date(b.eventDate).getTime();
     });
 
-    // Dúsítjuk a legígéretesebb meccseket valós TippmixPro piacokkal
+    // Dúsítjuk a legígéretesebb meccseket valós TippmixPro piacokkal (+ alacsonyabb oddsú kombi építőelemekkel)
     const poolSize = Math.min(candidateEvents.length, Math.max(tipCount * 3, 18));
-    const enriched = await enrichCandidateEvents(candidateEvents.slice(0, poolSize), minOdds, maxOdds, false, 18);
-    const validEvents = enriched.filter(ev => Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0);
+    const enriched = attachComboBuildingMarkets(
+      await enrichCandidateEvents(candidateEvents.slice(0, poolSize), minOdds, maxOdds, false, 18),
+      maxOdds
+    );
+    const validEvents = enriched.filter(ev =>
+      (Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0) ||
+      (Array.isArray(ev.comboBuildingMarkets) && ev.comboBuildingMarkets.length >= 2)
+    );
 
     if (validEvents.length < tipCount) {
       return res.json({
@@ -4158,7 +4284,12 @@ app.post('/api/builder/generate', async (req, res) => {
       competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
       eventName: ev.eventName,
       eventDate: ev.eventDate,
-      availableMarkets: ev.targetOddsMarkets.slice(0, 14).map(m => ({
+      availableMarkets: (ev.targetOddsMarkets || []).slice(0, 14).map(m => ({
+        marketName: m.marketName,
+        outcomeName: m.outcomeName,
+        odds: m.odds
+      })),
+      comboBuildingMarkets: (ev.comboBuildingMarkets || []).slice(0, 12).map(m => ({
         marketName: m.marketName,
         outcomeName: m.outcomeName,
         odds: m.odds
@@ -4170,10 +4301,13 @@ A feladatod egy pontosan ${tipCount} kötéses, valódi TippmixPro piacokra ép�
 
 SZIGORÚ SZABÁLYOK:
 1. PONTOSAN ${tipCount} darab tippet válassz ki, és MINDEN tipp KÜLÖNBÖZŐ mérkőzésről (különböző eventId) származzon! Egy meccsről legfeljebb 1 tipp lehet.
-2. KIZÁRÓLAG az alábbi "ELÉRHETŐ MÉRKŐZÉSEK ÉS PIACOK" listában szereplő pontos eventId, marketName, outcomeName és odds értékeket használd!
-3. Minden kiválasztott tipp oddsa legyen ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között.
-4. Minden tippnél adj alapos, magyar nyelvű szakmai indoklást ("reasoning": forma, statisztika, sérülések, speciális mutatók alapján) ÉS külön emeld ki a lehetséges buktatókat / kockázatokat ("riskExplanation"), valamint 2-3 rövid kulcstényezőt ("keyFactors").
-5. Adj valósághű becsült találati valószínűséget ("estimatedProbability", pl. 55-82%) és 1–10-es kockázati pontszámot ("riskScore": 1-3 Alacsony, 4-6 Közepes, 7-10 Magas).
+2. Sima 1-piacos tippnél KIZÁRÓLAG az "availableMarkets" listából válassz pontos eventId, marketName, outcomeName és odds értékekkel.
+3. FOGADÁSKÉSZÍTŐ (KOMBI) OPCIÓ: Ha egy mérkőzésnél 2 biztonságosabb, egymással összeegyeztethető, NEM ellentmondó piac kombinálásával (a "comboBuildingMarkets" / "availableMarkets" listából, pl. 1X + 1.5 gól felett, vagy Hazai győzelem + 7.5 szöglet felett) JOBB és biztonságosabb odds érhető el a ${minOdds.toFixed(2)} – ${maxOdds.toFixed(2)} sávban, bátran rakj össze meccsen belüli Fogadáskészítő kombit!
+   - A kombi is PONTOSAN 1 tippnek számít a szelvényen!
+   - Ilyenkor állítsd "isBetBuilder": true-ra, a "subSelections" tömbbe tedd bele a 2 (vagy max 3) pontos TippmixPro piacot { "marketName", "outcomeName", "odds" } formában, és a becsült eredő kombi oddsot add meg az "odds" mezőben (kb. a lábak szorzata × 0.94).
+4. Minden kiválasztott tipp (akár sima, akár kombi) oddsa legyen ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között.
+5. Minden tippnél adj alapos, magyar nyelvű szakmai indoklást ("reasoning") ÉS külön emeld ki a lehetséges buktatókat / kockázatokat ("riskExplanation"), valamint 2-3 rövid kulcstényezőt ("keyFactors").
+6. Adj valósághű becsült találati valószínűséget ("estimatedProbability", pl. 55-82%) és 1–10-es kockázati pontszámot ("riskScore": 1-3 Alacsony, 4-6 Közepes, 7-10 Magas).
 
 FRISS HÁTTÉRKUTATÁS (ESPN STATISZTIKÁK, SÉRÜLTEK, HÍREK):
 ${researchText || 'Nincs extra háttéradat.'}
@@ -4192,8 +4326,10 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
       "competitionName": "Bajnokság neve",
       "eventName": "Hazai - Vendég",
       "eventDate": "ISO dátum",
-      "marketName": "Pontos piac neve az availableMarkets-ből",
-      "outcomeName": "Pontos kimenetel neve az availableMarkets-ből",
+      "isBetBuilder": false,
+      "marketName": "Pontos piac neve (vagy 'Fogadáskészítő (Kombi)')",
+      "outcomeName": "Pontos kimenetel neve",
+      "subSelections": [],
       "odds": 1.55,
       "estimatedProbability": 72,
       "riskScore": 3,
@@ -4209,29 +4345,16 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
     let parsed = parseJsonFromAiResponse(aiRes.text);
     let rawTips = Array.isArray(parsed?.tips) ? parsed.tips : [];
 
-    // Hivatalos TippmixPro piacokra pattintás és duplikátum-szűrés (meccsenként max 1 tipp)
-    let snapped = snapTipsToOfficialMarkets(rawTips, researchSlice);
+    // Hivatalos TippmixPro piacokra pattintás (sima ÉS Fogadáskészítő kombi támogatással) + duplikátum-szűrés
     const seenEventIds = new Set();
     let finalTips = [];
 
-    for (const t of snapped) {
-      const evId = String(t.eventId || '');
-      if (!evId || seenEventIds.has(evId)) continue;
-      const numOdds = Number(t.odds);
-      if (isNaN(numOdds) || numOdds < minOdds - 0.02 || numOdds > maxOdds + 0.02) continue;
-      seenEventIds.add(evId);
-      const rScore = Math.max(1, Math.min(10, Math.round(Number(t.riskScore) || 4)));
-      finalTips.push({
-        ...t,
-        eventId: evId,
-        odds: Number(numOdds.toFixed(2)),
-        riskScore: rScore,
-        riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
-        estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(t.estimatedProbability) || Math.round((1 / numOdds) * 100)))),
-        reasoning: t.reasoning || 'Stabil statisztikai alapokon nyugvó TippmixPro választás.',
-        riskExplanation: t.riskExplanation || 'A sportfogadás természetes varianciája és váratlan meccsesemények.',
-        keyFactors: Array.isArray(t.keyFactors) ? t.keyFactors.slice(0, 4) : []
-      });
+    for (const rawT of rawTips) {
+      const validated = validateAndSnapBuilderTip(rawT, researchSlice, minOdds, maxOdds);
+      if (!validated) continue;
+      if (seenEventIds.has(validated.eventId)) continue;
+      seenEventIds.add(validated.eventId);
+      finalTips.push(validated);
       if (finalTips.length >= tipCount) break;
     }
 
@@ -4335,8 +4458,14 @@ app.post('/api/builder/replace', async (req, res) => {
       return new Date(a.eventDate).getTime() - new Date(b.eventDate).getTime();
     });
 
-    const enriched = await enrichCandidateEvents(remainingCandidates.slice(0, 10), minOdds, maxOdds, false, 14);
-    const validEvents = enriched.filter(ev => Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0);
+    const enriched = attachComboBuildingMarkets(
+      await enrichCandidateEvents(remainingCandidates.slice(0, 10), minOdds, maxOdds, false, 14),
+      maxOdds
+    );
+    const validEvents = enriched.filter(ev =>
+      (Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0) ||
+      (Array.isArray(ev.comboBuildingMarkets) && ev.comboBuildingMarkets.length >= 2)
+    );
 
     if (validEvents.length === 0) {
       return res.json({
@@ -4356,7 +4485,12 @@ app.post('/api/builder/replace', async (req, res) => {
       competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
       eventName: ev.eventName,
       eventDate: ev.eventDate,
-      availableMarkets: ev.targetOddsMarkets.slice(0, 12).map(m => ({
+      availableMarkets: (ev.targetOddsMarkets || []).slice(0, 12).map(m => ({
+        marketName: m.marketName,
+        outcomeName: m.outcomeName,
+        odds: m.odds
+      })),
+      comboBuildingMarkets: (ev.comboBuildingMarkets || []).slice(0, 10).map(m => ({
         marketName: m.marketName,
         outcomeName: m.outcomeName,
         odds: m.odds
@@ -4369,7 +4503,7 @@ LECSERÉLENDŐ TIPP: ${replaceItem.eventName || ''} | ${replaceItem.marketName |
 
 FELADAT:
 Válassz ki PONTOSAN 1 darab új tippet az alábbi szabad mérkőzések közül, amelynek oddsa ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között van, a lehető legjobb biztonság/érték aránnyal!
-KIZÁRÓLAG az alábbi "SZABAD MÉRKŐZÉSEK" listájából választhatsz pontos eventId, marketName, outcomeName és odds adatokkal.
+- Használhatsz sima 1-piacos tippet ("availableMarkets") VAGY meccsen belüli Fogadáskészítő kombit ("isBetBuilder": true, 2 összeegyeztethető piac a "comboBuildingMarkets"-ből a "subSelections" tömbben), ha úgy jobb/biztonságosabb az odds a megadott sávban. Ez is 1 tippnek számít!
 
 FRISS HÁTTÉRKUTATÁS:
 ${researchText || 'Nincs extra háttéradat.'}
@@ -4386,8 +4520,10 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
     "competitionName": "Bajnokság neve",
     "eventName": "Hazai - Vendég",
     "eventDate": "ISO dátum",
-    "marketName": "Pontos piac neve",
+    "isBetBuilder": false,
+    "marketName": "Pontos piac neve (vagy 'Fogadáskészítő (Kombi)')",
     "outcomeName": "Pontos kimenetel neve",
+    "subSelections": [],
     "odds": 1.55,
     "estimatedProbability": 72,
     "riskScore": 3,
@@ -4400,13 +4536,13 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
 
     const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: sources });
     const parsed = parseJsonFromAiResponse(aiRes.text);
-    const candidateTip = parsed?.replacementTip ? [parsed.replacementTip] : [];
-    const snapped = snapTipsToOfficialMarkets(candidateTip, topPool);
+    let newTip = parsed?.replacementTip
+      ? validateAndSnapBuilderTip(parsed.replacementTip, topPool, minOdds, maxOdds)
+      : null;
 
-    let newTip = snapped[0] || null;
     if (!newTip || excludedEventIds.has(String(newTip.eventId || ''))) {
-      const fbEv = topPool[0];
-      const fbM = fbEv.targetOddsMarkets[0];
+      const fbEv = topPool.find(e => Array.isArray(e.targetOddsMarkets) && e.targetOddsMarkets.length > 0) || topPool[0];
+      const fbM = (fbEv.targetOddsMarkets && fbEv.targetOddsMarkets[0]) || (fbEv.comboBuildingMarkets && fbEv.comboBuildingMarkets[0]);
       const implied = Math.max(25, Math.min(85, Math.round((1 / Number(fbM.odds)) * 96)));
       const rScore = fbM.odds <= 1.45 ? 3 : (fbM.odds <= 1.85 ? 5 : 7);
       newTip = {
@@ -4416,6 +4552,8 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
         competitionName: fbEv.competitionGroupName ? `${fbEv.competitionGroupName} - ${fbEv.competitionName}` : fbEv.competitionName,
         eventName: fbEv.eventName,
         eventDate: fbEv.eventDate,
+        isBetBuilder: false,
+        subSelections: [],
         marketName: fbM.marketName,
         outcomeName: fbM.outcomeName,
         odds: Number(Number(fbM.odds).toFixed(2)),
@@ -4425,19 +4563,6 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
         reasoning: 'Alternatív TippmixPro választás a megadott odds sávon belül.',
         riskExplanation: 'Ellenőrizd a kezdőcsapatokat és a friss sérülésjelentéseket.',
         keyFactors: [`TippmixPro odds: ${Number(fbM.odds).toFixed(2)}`]
-      };
-    } else {
-      const rScore = Math.max(1, Math.min(10, Math.round(Number(newTip.riskScore) || 4)));
-      newTip = {
-        ...newTip,
-        eventId: String(newTip.eventId),
-        odds: Number(Number(newTip.odds).toFixed(2)),
-        riskScore: rScore,
-        riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
-        estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(newTip.estimatedProbability) || Math.round((1 / Number(newTip.odds)) * 100)))),
-        reasoning: newTip.reasoning || 'Stabil statisztikai alapokon nyugvó alternatív tipp.',
-        riskExplanation: newTip.riskExplanation || 'A sportfogadás természetes varianciája.',
-        keyFactors: Array.isArray(newTip.keyFactors) ? newTip.keyFactors.slice(0, 4) : []
       };
     }
 

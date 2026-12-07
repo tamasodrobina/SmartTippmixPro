@@ -246,6 +246,7 @@ export const dom = {
   builderCompSearchInput: document.getElementById('builderCompSearchInput'),
   builderCompListContainer: document.getElementById('builderCompListContainer'),
   builderTimeframeSelect: document.getElementById('builderTimeframeSelect'),
+  builderTimeframeMatchesBadge: document.getElementById('builderTimeframeMatchesBadge'),
   builderTimeframeTodayOpt: document.getElementById('builderTimeframeTodayOpt'),
   builderMinOddsInput: document.getElementById('builderMinOddsInput'),
   builderMaxOddsInput: document.getElementById('builderMaxOddsInput'),

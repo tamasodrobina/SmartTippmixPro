@@ -113,11 +113,23 @@ function getTimeframeDisplayLabel(tf) {
   return `Következő ${getRemainingTodayHoursBudapest()} óra`;
 }
 
-function updateAvailableMatchesBadge() {
+function updateAvailableMatchesBadge(isLoading = false) {
   if (!dom.builderAvailableMatchesBadge) return;
   if (state.builderSelectedSports.size === 0) {
     dom.builderAvailableMatchesBadge.className = 'px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold text-slate-400';
     dom.builderAvailableMatchesBadge.textContent = 'Válassz sportágat a kínálathoz';
+    if (dom.builderTimeframeMatchesBadge) {
+      dom.builderTimeframeMatchesBadge.textContent = '';
+    }
+    return;
+  }
+  if (isLoading) {
+    dom.builderAvailableMatchesBadge.className = 'px-3 py-1.5 rounded-xl bg-slate-900 border border-cyan-500/30 text-xs font-bold text-cyan-300';
+    dom.builderAvailableMatchesBadge.textContent = '⏳ Meccsszám frissítése...';
+    if (dom.builderTimeframeMatchesBadge) {
+      dom.builderTimeframeMatchesBadge.className = 'text-[10px] font-bold normal-case tracking-normal text-cyan-300';
+      dom.builderTimeframeMatchesBadge.textContent = 'Frissítés...';
+    }
     return;
   }
   const count = getSelectedMatchesCount();
@@ -125,10 +137,18 @@ function updateAvailableMatchesBadge() {
 
   if (count > 0) {
     dom.builderAvailableMatchesBadge.className = 'px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-300';
-    dom.builderAvailableMatchesBadge.textContent = `📅 ${count} elérhető meccs (${tfText})`;
+    dom.builderAvailableMatchesBadge.textContent = `📅 ${count} meccsből válogat (${tfText})`;
+    if (dom.builderTimeframeMatchesBadge) {
+      dom.builderTimeframeMatchesBadge.className = 'text-[10px] font-black normal-case tracking-normal text-emerald-400';
+      dom.builderTimeframeMatchesBadge.textContent = `${count} meccsből válogat`;
+    }
   } else {
     dom.builderAvailableMatchesBadge.className = 'px-3 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-xs font-bold text-amber-300';
     dom.builderAvailableMatchesBadge.textContent = `⚠️ 0 meccs (${tfText})`;
+    if (dom.builderTimeframeMatchesBadge) {
+      dom.builderTimeframeMatchesBadge.className = 'text-[10px] font-black normal-case tracking-normal text-amber-400';
+      dom.builderTimeframeMatchesBadge.textContent = '0 meccs';
+    }
   }
 }
 
@@ -259,6 +279,7 @@ async function fetchBuilderCompetitions() {
 
   if (dom.builderCompetitionWrapper) dom.builderCompetitionWrapper.classList.remove('hidden');
   if (dom.builderCompDropdownLabel) dom.builderCompDropdownLabel.textContent = 'Bajnokságok betöltése...';
+  updateAvailableMatchesBadge(true);
 
   try {
     const url = `/api/builder/competitions?sports=${encodeURIComponent(selectedSports.join(','))}&timeframe=${encodeURIComponent(state.builderTimeframe)}`;
@@ -453,13 +474,15 @@ function renderBuilderResults() {
     const riskCls = getRiskBadgeClasses(tip.riskScore);
     const histBadge = renderTipHistoricalBadgeHtml(tip);
     const factors = Array.isArray(tip.keyFactors) ? tip.keyFactors : [];
+    const isKombi = Boolean(tip.isBetBuilder && Array.isArray(tip.subSelections) && tip.subSelections.length > 1);
 
     return `
-      <div class="glass-card rounded-2xl p-4 border border-slate-800 hover:border-cyan-500/30 transition space-y-3" data-builder-idx="${idx}">
+      <div class="glass-card rounded-2xl p-4 border ${isKombi ? 'border-purple-500/40' : 'border-slate-800'} hover:border-cyan-500/30 transition space-y-3" data-builder-idx="${idx}">
         <div class="flex flex-wrap items-start justify-between gap-3">
           <div class="space-y-1 min-w-0 flex-1">
             <div class="flex flex-wrap items-center gap-1.5 text-[11px] text-slate-400">
               <span class="px-1.5 py-0.5 rounded bg-slate-800 text-white font-black">#${idx + 1}</span>
+              ${isKombi ? '<span class="px-2 py-0.5 rounded bg-purple-500/20 border border-purple-500/40 text-purple-300 text-[10px] font-black uppercase">🧩 FOGADÁSKÉSZÍTŐ KOMBI (1 tipp)</span>' : ''}
               <span>${icon}</span>
               <span class="font-semibold text-slate-300">${escapeHtml(tip.competitionName || tip.sportName || '')}</span>
               ${histBadge}
@@ -467,9 +490,15 @@ function renderBuilderResults() {
             </div>
             <h4 class="text-sm sm:text-base font-black text-white">${escapeHtml(tip.eventName || '')}</h4>
             <div class="flex flex-wrap items-center gap-2 pt-0.5">
-              <span class="px-2.5 py-1 rounded-lg bg-cyan-500/15 border border-cyan-500/30 text-xs font-black text-cyan-300">
-                ${escapeHtml(tip.marketName || '')}: <span class="text-white">${escapeHtml(tip.outcomeName || '')}</span>
-              </span>
+              ${isKombi ? `
+                <span class="px-2.5 py-1 rounded-lg bg-purple-500/15 border border-purple-500/30 text-xs font-black text-purple-200">
+                  Kombi (${tip.subSelections.length} láb ezen a meccsen)
+                </span>
+              ` : `
+                <span class="px-2.5 py-1 rounded-lg bg-cyan-500/15 border border-cyan-500/30 text-xs font-black text-cyan-300">
+                  ${escapeHtml(tip.marketName || '')}: <span class="text-white">${escapeHtml(tip.outcomeName || '')}</span>
+                </span>
+              `}
               <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 border border-emerald-500/40 text-xs font-black text-emerald-300">
                 ${Number(tip.odds).toFixed(2)}x
               </span>
@@ -480,6 +509,16 @@ function renderBuilderResults() {
                 Esély: ~${tip.estimatedProbability}%
               </span>
             </div>
+            ${isKombi ? `
+              <div class="mt-2 p-2.5 rounded-xl bg-purple-950/30 border border-purple-500/25 space-y-1">
+                ${tip.subSelections.map((sub, sIdx) => `
+                  <div class="flex items-center justify-between gap-2 text-xs">
+                    <span class="text-slate-200"><strong class="text-purple-300">${sIdx + 1}. láb:</strong> ${escapeHtml(sub.marketName)} — <span class="text-white font-bold">${escapeHtml(sub.outcomeName)}</span></span>
+                    ${sub.odds ? `<span class="text-purple-300 font-bold shrink-0">${Number(sub.odds).toFixed(2)}x</span>` : ''}
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
           </div>
 
           <!-- SOR VÉGI CSERE GOMB -->

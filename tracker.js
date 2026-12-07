@@ -2748,6 +2748,13 @@ export async function recordBuilderTicket({
       riskLevel: it.riskLevel
     });
 
+    const subs = Array.isArray(it.subSelections) ? it.subSelections.map((s, sIdx) => ({
+      marketName: s.marketName || '',
+      outcomeName: s.outcomeName || '',
+      odds: Number(s.odds) || null,
+      status: prev?.subSelections?.[sIdx]?.status || 'pending'
+    })) : [];
+
     return {
       itemIndex: idx + 1,
       sportId,
@@ -2756,10 +2763,11 @@ export async function recordBuilderTicket({
       eventId: it.eventId ? String(it.eventId) : (prev?.eventId || null),
       eventName: it.eventName || '',
       eventDate: it.eventDate || prev?.eventDate || null,
-      isBetBuilder: false,
+      isBetBuilder: Boolean(it.isBetBuilder || subs.length > 1),
       marketName: it.marketName || '',
       outcomeName: it.outcomeName || '',
       odds: Number(it.odds) || 1.5,
+      subSelections: subs,
       riskCategory: rInfo.category,
       riskScore: rInfo.score,
       riskLevel: rInfo.label,

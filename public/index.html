@@ -1034,8 +1034,9 @@
         <div class="grid grid-cols-2 lg:grid-cols-12 gap-3 sm:gap-4 items-end pt-1">
           <!-- Időablak (1 – 24 óra) -->
           <div class="col-span-2 lg:col-span-3">
-            <label for="builderTimeframeSelect" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
-              Időablak (1 – 24 óra)
+            <label for="builderTimeframeSelect" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5 flex items-center justify-between gap-1.5">
+              <span>Időablak (1 – 24 óra)</span>
+              <span id="builderTimeframeMatchesBadge" class="text-[10px] font-black normal-case tracking-normal text-emerald-400"></span>
             </label>
             <select id="builderTimeframeSelect"
               class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 px-3 text-sm text-white font-bold focus:outline-none focus:ring-2 focus:ring-cyan-500 cursor-pointer">
