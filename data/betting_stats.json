@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:03:53.175Z",
+  "updatedAt": "2026-12-07T01:04:08.470Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14258,11 +14258,11 @@
           "riskScore": 3,
           "riskLevel": "Alacsony",
           "estimatedProbability": 79,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "30-17",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T01:04:08.470Z",
           "replacement": null
         },
         {
@@ -14288,11 +14288,11 @@
           "riskScore": 2,
           "riskLevel": "Alacsony",
           "estimatedProbability": 82,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "26-24",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T01:04:08.470Z",
           "replacement": null
         }
       ]
