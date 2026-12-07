@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T19:59:54.196Z",
+  "updatedAt": "2026-12-07T21:49:23.701Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 436,
-      "won": 260,
+      "totalChecked": 437,
+      "won": 261,
       "lost": 176,
       "winRate": 60,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 210,
-          "won": 126,
+          "totalChecked": 211,
+          "won": 127,
           "lost": 84,
           "winRate": 60
         },
@@ -171,28 +171,6 @@
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     },
     {
-      "id": "1_fiorentinacagliari_2026-12-07_1x2_fiorentina",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5622982",
-      "eventName": "Fiorentina - Cagliari",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-12-07T20:45:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Fiorentina",
-      "odds": 1.59,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
-    },
-    {
       "id": "1_alvercamoreirense_2026-12-07_1x2_alverca",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -216,6 +194,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_fiorentinacagliari_2026-12-07_1x2_fiorentina",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Fiorentina - Cagliari",
+      "eventDate": "2026-12-07T20:45:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
+      "marketName": "1X2",
+      "outcomeName": "Fiorentina",
+      "odds": 1.59,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": "3-1",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T21:49:23.701Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
     {
       "id": "1_wislaplockslaskwroclaw_2026-12-07_1x2_wislaplock",
       "sportId": 1,
