@@ -50,13 +50,11 @@ function computeSummaryFromTips(tips = [], verdict = '') {
   };
 }
 
-function updateTodayOptionLabel() {
-  if (!dom.builderTimeframeTodayOpt) return;
-  if (state.builderRemainingToday?.label) {
-    dom.builderTimeframeTodayOpt.textContent = state.builderRemainingToday.label;
-    return;
+function getRemainingTodayHoursBudapest() {
+  if (state.builderRemainingToday) {
+    const totalMin = (Number(state.builderRemainingToday.hours) || 0) * 60 + (Number(state.builderRemainingToday.minutes) || 0);
+    return Math.max(1, Math.min(24, Math.ceil(totalMin / 60)));
   }
-  // Helyi becslés Budapest idő szerint, mielőtt a szerver válaszol
   try {
     const now = new Date();
     const fmt = new Intl.DateTimeFormat('en-GB', {
@@ -68,14 +66,31 @@ function updateTodayOptionLabel() {
     const parts = fmt.formatToParts(now);
     const h = Number(parts.find(p => p.type === 'hour')?.value || 0);
     const m = Number(parts.find(p => p.type === 'minute')?.value || 0);
-    const remMin = Math.max(0, 24 * 60 - (h * 60 + m));
-    const remH = Math.floor(remMin / 60);
-    dom.builderTimeframeTodayOpt.textContent = remH >= 1
-      ? `Mai nap (még ${remH} óra)`
-      : `Mai nap (még ${remMin} perc)`;
+    const remMin = Math.max(1, 24 * 60 - (h * 60 + m));
+    return Math.max(1, Math.min(24, Math.ceil(remMin / 60)));
   } catch (_) {
-    dom.builderTimeframeTodayOpt.textContent = 'Mai nap';
+    return 12;
   }
+}
+
+function populateBuilderHoursSelect(preserveSelection = false) {
+  if (!dom.builderTimeframeSelect) return;
+  const remHours = getRemainingTodayHoursBudapest();
+  const desiredVal = preserveSelection && state.builderTimeframe && /^\d+h$/.test(state.builderTimeframe)
+    ? state.builderTimeframe
+    : `${remHours}h`;
+
+  dom.builderTimeframeSelect.innerHTML = '';
+  for (let h = 1; h <= 24; h++) {
+    const opt = document.createElement('option');
+    opt.value = `${h}h`;
+    opt.textContent = h === remHours
+      ? `Következő ${h} órában (mai nap)`
+      : `Következő ${h} órában (${h} óra)`;
+    if (opt.value === desiredVal) opt.selected = true;
+    dom.builderTimeframeSelect.appendChild(opt);
+  }
+  state.builderTimeframe = dom.builderTimeframeSelect.value || `${remHours}h`;
 }
 
 function updateSportDropdownLabel() {
@@ -93,11 +108,9 @@ function updateSportDropdownLabel() {
 }
 
 function getTimeframeDisplayLabel(tf) {
-  if (tf === 'today') return state.builderRemainingToday?.label || 'Mai nap';
-  if (tf === '3h') return 'Következő 3 óra';
-  if (tf === '6h') return 'Következő 6 óra';
-  if (tf === '12h') return 'Következő 12 óra';
-  return 'Következő 24 óra';
+  const m = String(tf || '').match(/^(\d{1,2})h?$/i);
+  if (m) return `Következő ${m[1]} óra`;
+  return `Következő ${getRemainingTodayHoursBudapest()} óra`;
 }
 
 function updateAvailableMatchesBadge() {
@@ -254,7 +267,7 @@ async function fetchBuilderCompetitions() {
     if (!data.ok) throw new Error(data.error || 'Nem sikerült betölteni a bajnokságokat.');
 
     state.builderRemainingToday = data.remainingToday || null;
-    updateTodayOptionLabel();
+    populateBuilderHoursSelect(true);
 
     state.builderCompetitions = Array.isArray(data.competitions) ? data.competitions : [];
     // Alapértelmezetten mindent kijelölünk, amikor frissül a lista
@@ -789,12 +802,12 @@ function renderBuilderStats(data) {
 // ============================================================================
 
 export function onBuilderViewActivated() {
-  updateTodayOptionLabel();
+  populateBuilderHoursSelect(competitionsLoadedOnce);
   loadBuilderStats(false);
 }
 
 export function initTicketBuilderControls() {
-  updateTodayOptionLabel();
+  populateBuilderHoursSelect(false);
 
   // Sportág dropdown nyitás / zárás
   if (dom.builderSportDropdownBtn && dom.builderSportDropdownMenu) {

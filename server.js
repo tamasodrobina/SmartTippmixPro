@@ -3965,7 +3965,18 @@ function getRemainingTodayBudapestInfo() {
   };
 }
 
-const ALLOWED_BUILDER_TIMEFRAMES = new Set(['today', '3h', '6h', '12h', '24h']);
+function parseBuilderTimeframeHours(rawTimeframe) {
+  if (rawTimeframe === 'today' || !rawTimeframe) {
+    const rem = getRemainingTodayBudapestInfo();
+    return Math.max(1, Math.min(24, Math.ceil((rem.hours * 60 + rem.minutes) / 60)));
+  }
+  const m = String(rawTimeframe).trim().match(/^(\d{1,2})h?$/i);
+  if (m) {
+    const h = parseInt(m[1], 10);
+    if (h >= 1 && h <= 24) return h;
+  }
+  return 24;
+}
 
 function isWithinBuilderTimeframe(dateInput, timeframe = 'today') {
   if (!dateInput) return false;
@@ -3974,11 +3985,7 @@ function isWithinBuilderTimeframe(dateInput, timeframe = 'today') {
   const now = Date.now();
   if (t < now) return false;
 
-  if (timeframe === 'today') {
-    return isTodayInHungary(dateInput);
-  }
-  const hoursMap = { '3h': 3, '6h': 6, '12h': 12, '24h': 24 };
-  const maxHours = hoursMap[timeframe] || 24;
+  const maxHours = parseBuilderTimeframeHours(timeframe);
   return t <= now + maxHours * 60 * 60 * 1000;
 }
 
@@ -4018,7 +4025,8 @@ app.get('/api/builder/competitions', async (req, res) => {
     const rawParam = req.query.sports || req.query.sportId || '1,5,16';
     const rawSports = rawParam.toString().split(',').map(s => Number(s.trim())).filter(id => ALLOWED_SPORT_IDS.has(id));
     const filterSports = rawSports.length > 0 ? rawSports : [1, 5, 16];
-    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.query.timeframe) ? req.query.timeframe : 'today';
+    const hours = parseBuilderTimeframeHours(req.query.timeframe);
+    const timeframe = `${hours}h`;
     const remainingToday = getRemainingTodayBudapestInfo();
 
     const compMap = new Map();
@@ -4084,7 +4092,8 @@ app.post('/api/builder/generate', async (req, res) => {
     }
 
     const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
-    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.body.timeframe) ? req.body.timeframe : 'today';
+    const hours = parseBuilderTimeframeHours(req.body.timeframe);
+    const timeframe = `${hours}h`;
     const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
     const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
     const tipCount = Math.max(1, Math.min(15, parseInt(req.body.tipCount, 10) || 4));
@@ -4286,7 +4295,8 @@ app.post('/api/builder/replace', async (req, res) => {
       .map(Number)
       .filter(id => ALLOWED_SPORT_IDS.has(id));
     const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
-    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.body.timeframe) ? req.body.timeframe : 'today';
+    const hours = parseBuilderTimeframeHours(req.body.timeframe);
+    const timeframe = `${hours}h`;
     const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
     const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
     const replaceItem = req.body.replaceItem || {};
