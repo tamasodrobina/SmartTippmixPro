@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:59:27.496Z",
+  "updatedAt": "2026-12-07T21:59:42.994Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16358,7 +16358,7 @@
               "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
               "outcomeName": "Több, mint 1,5",
               "odds": 1.51,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -16392,11 +16392,11 @@
           "estimatedProbability": 76,
           "reasoning": "A Sevilla a Ramon Sanchez-Pizjuanban hagyományosan rendkívül erős, jelenleg a tabella 5. helyét foglalják el 22 ponttal. A Malaga újoncként a fiatal keretére támaszkodik, de az utolsó 4 tétmeccsét mind elveszítette a spanyol élvonalbeli/kupa ellenfelekkel szemben (Betis, Racing Santander, Osasuna, Athletic Club). A Sevilla kerete minőségben és tapasztalatban is messze felülmúlja a vendégekét.",
           "riskExplanation": "A Malaga csatára, Adrián Niño jó formában termeli a gólokat (7 gól a szezonban), így egy esetleges sevillai védelmi megingást kihasználva meglepetésgólt szerezhetnek.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "6-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T21:59:42.896Z"
         },
         {
           "itemIndex": 3,
@@ -16491,7 +16491,7 @@
               "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
               "outcomeName": "Több, mint 1,5",
               "odds": 1.51,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -16525,11 +16525,11 @@
           "estimatedProbability": 76,
           "reasoning": "A Sevilla a Ramon Sanchez-Pizjuanban hagyományosan rendkívül erős, jelenleg a tabella 5. helyét foglalják el 22 ponttal. A Malaga újoncként a fiatal keretére támaszkodik, de az utolsó 4 tétmeccsét mind elveszítette a spanyol élvonalbeli/kupa ellenfelekkel szemben (Betis, Racing Santander, Osasuna, Athletic Club). A Sevilla kerete minőségben és tapasztalatban is messze felülmúlja a vendégekét.",
           "riskExplanation": "A Malaga csatára, Adrián Niño jó formában termeli a gólokat (7 gól a szezonban), így egy esetleges sevillai védelmi megingást kihasználva meglepetésgólt szerezhetnek.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "6-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T21:59:42.994Z"
         },
         {
           "itemIndex": 3,
