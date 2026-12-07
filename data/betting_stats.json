@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:49:23.701Z",
+  "updatedAt": "2026-12-07T21:49:47.292Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16416,11 +16416,11 @@
           "estimatedProbability": 75,
           "reasoning": "Az Angol FA Kupában a magasabb osztályban szereplő Notts County látogat az alacsonyabb ligás Guiseley együtteséhez. A statisztikák alapján a Notts County támadójátéka rendkívül aktív (meccsenként közel 19 lövés és 6+ kaput találó kísérlet), míg a hazaiak ellenfélként jóval szerényebb mutatókkal bírnak. A vendégek győzelme stabil és értékálló alternatíva a törölt tipp helyett.",
           "riskExplanation": "Az FA Kupa mérkőzések gyakran rejtenek meglepetéseket a nagy motivációval küzdő alacsonyabb osztályú csapatok miatt, de a minőségi különbség és a Notts County jobb formája dominálhat.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-4",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T21:49:47.188Z"
         },
         {
           "itemIndex": 4,
@@ -16549,11 +16549,11 @@
           "estimatedProbability": 69,
           "reasoning": "A Fiorentina az utolsó meccsein rendkívül meggyőző támadójátékot mutatott (4-2 a Sassuolo ellen, 2-2 az Atalanta és a Juventus ellen), meccsenkénti 21 lövéses átlaggal. Franco Mastantuono és Mateo Pellegrino remekül bontják az ellenfelek védelmét. Ezzel szemben a Cagliari az utolsó 5 meccséből 4-et elveszített, és idegenben rendkívül sebezhető.",
           "riskExplanation": "David de Gea vádlisérülése miatt kérdéses a kapuban, emellett a Cagliari kontrái M'Bala Nzola révén veszélyesek lehetnek, ha a Fiorentina védelme kinyílik.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T21:49:47.292Z"
         },
         {
           "itemIndex": 4,
