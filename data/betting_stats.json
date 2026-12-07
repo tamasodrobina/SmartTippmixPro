@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T15:49:01.597Z",
+  "updatedAt": "2026-12-07T17:19:14.696Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 433,
-      "won": 257,
+      "totalChecked": 434,
+      "won": 258,
       "lost": 176,
       "winRate": 59,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 59
         },
         "medium": {
-          "totalChecked": 208,
-          "won": 124,
+          "totalChecked": 209,
+          "won": 125,
           "lost": 84,
           "winRate": 60
         },
@@ -215,28 +215,6 @@
       "categorySubName": "Román bajnokság"
     },
     {
-      "id": "1_burgoscadiz_2026-12-07_1x2_burgos",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5615829",
-      "eventName": "Burgos - Cadiz",
-      "competitionName": "Spanyolország - Spanyol 2.",
-      "eventDate": "2026-12-07T16:15:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Burgos",
-      "odds": 1.92,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_2",
-      "categoryGroupName": "Top 5 Bajnokság (2. osztály)",
-      "categorySubKey": "esp_2",
-      "categorySubName": "🇪🇸 La Liga 2 (Spanyol 2.)"
-    },
-    {
       "id": "1_wislaplockslaskwroclaw_2026-12-07_1x2_wislaplock",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -282,6 +260,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_burgoscadiz_2026-12-07_1x2_burgos",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Burgos - Cadiz",
+      "eventDate": "2026-12-07T16:15:00+01:00",
+      "competitionName": "Spanyolország - Spanyol 2.",
+      "marketName": "1X2",
+      "outcomeName": "Burgos",
+      "odds": 1.92,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": "4-3",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T17:19:14.696Z",
+      "status": "won",
+      "categoryGroupKey": "top5_2",
+      "categoryGroupName": "Top 5 Bajnokság (2. osztály)",
+      "categorySubKey": "esp_2",
+      "categorySubName": "🇪🇸 La Liga 2 (Spanyol 2.)"
+    },
     {
       "id": "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor",
       "sportId": 1,
