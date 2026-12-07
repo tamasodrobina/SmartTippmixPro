@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:33:57.389Z",
+  "updatedAt": "2026-12-07T12:59:38.573Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16345,11 +16345,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Levy Bereg Kijev kerete és aktuális formája alapján esélyesebb a győzelemre, a DNB (Draw No Bet) opció pedig minimalizálja a kockázatot egy esetleges döntetlen esetén.",
           "riskExplanation": "Az ukrán bajnokság kiszámíthatatlansága és a hazai pálya előnye a Veresz Rivne számára jelenthet veszélyt.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "3-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T12:59:38.573Z"
         },
         {
           "itemIndex": 2,
