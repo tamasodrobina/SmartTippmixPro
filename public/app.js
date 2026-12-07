@@ -70,8 +70,19 @@ async function init() {
     console.warn('Státusz hiba:', err);
   }
 
-  // Alapértelmezetten a Főoldal ("ÖSSZES") nézet jelenik meg
-  switchNav('all');
+  // Előzőleg nyitott nézet visszaállítása (URL hash vagy localStorage alapján)
+  const validNavs = new Set(['all', '1', '5', '16', 'ticket', 'builder']);
+  let initialNav = 'all';
+  try {
+    const hashNav = (window.location.hash || '').replace('#', '').trim();
+    const savedNav = localStorage.getItem('smart_tippmix_active_nav') || '';
+    if (validNavs.has(hashNav)) {
+      initialNav = hashNav;
+    } else if (validNavs.has(savedNav)) {
+      initialNav = savedNav;
+    }
+  } catch (_) {}
+  switchNav(initialNav);
 }
 
 init();

@@ -12,6 +12,14 @@ import { onBuilderViewActivated } from './ticketBuilder.js';
 export function switchNav(navKey) {
   state.activeNav = navKey;
 
+  try {
+    localStorage.setItem('smart_tippmix_active_nav', navKey);
+    const targetHash = navKey === 'all' ? '' : `#${navKey}`;
+    if (window.location.hash !== targetHash) {
+      window.history.replaceState(null, '', targetHash || window.location.pathname + window.location.search);
+    }
+  } catch (_) {}
+
   const tabs = [
     { key: 'all', btn: dom.navBtnAll },
     { key: '1', btn: dom.navBtn1 },
