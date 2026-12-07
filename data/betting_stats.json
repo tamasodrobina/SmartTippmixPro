@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T12:59:38.573Z",
+  "updatedAt": "2026-12-07T13:00:08.260Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 429,
+      "totalChecked": 430,
       "won": 256,
-      "lost": 173,
+      "lost": 174,
       "winRate": 60,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 59
         },
         "medium": {
-          "totalChecked": 204,
+          "totalChecked": 205,
           "won": 123,
-          "lost": 81,
+          "lost": 82,
           "winRate": 60
         },
         "high": {
@@ -281,28 +281,6 @@
       "categorySubName": "Szaúdi bajnokság"
     },
     {
-      "id": "1_vereszrivnelevyberegkijev_2026-12-07_1x2_levyberegkijev",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5613733",
-      "eventName": "Veresz Rivne - Levy Bereg Kijev",
-      "competitionName": "Ukrajna - Ukrán bajnokság",
-      "eventDate": "2026-12-07T12:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Levy Bereg Kijev",
-      "odds": 2.05,
-      "riskCategory": "medium",
-      "riskScore": 6,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_ukrán_bajnokság",
-      "categorySubName": "Ukrán bajnokság"
-    },
-    {
       "id": "1_alvercamoreirense_2026-12-07_1x2_alverca",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -370,6 +348,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_vereszrivnelevyberegkijev_2026-12-07_1x2_levyberegkijev",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Veresz Rivne - Levy Bereg Kijev",
+      "eventDate": "2026-12-07T12:00:00+01:00",
+      "competitionName": "Ukrajna - Ukrán bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Levy Bereg Kijev",
+      "odds": 2.05,
+      "riskCategory": "medium",
+      "riskScore": 6,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "3-2",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-07T13:00:08.260Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_ukrán_bajnokság",
+      "categorySubName": "Ukrán bajnokság"
+    },
     {
       "id": "16_newenglandbuffalo_2026-12-06_shakirkhalilelkapottreceivingyardjainakszma385_tbbmint385",
       "sportId": 16,
