@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:59:35.690Z",
+  "updatedAt": "2026-12-07T19:59:54.196Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16440,11 +16440,11 @@
           "estimatedProbability": 72,
           "reasoning": "Mindkét csapat mérkőzéseit a magas gólszám és a nyílt sisakos játék jellemzi. A Viborg utolsó 5 meccséből 4 alkalommal volt 2.5 gól feletti az eredmény (pl. 4-2 a Lyngby, 2-1 az OB ellen), és meccsenként 15.7 lövést enged el. A Sönderjyske védelme rendkívül sebezhető (legutóbb 5-1-re kaptak ki a Horsenstől), de elöl Mohamed Haidara és De Rosario révén szinte minden meccsen betalálnak.",
           "riskExplanation": "Ha a Viborg korán kétgólos előnybe kerül és elkezdi kontrollálni a meccs ritmusát, a Sönderjyske némileg feladhatja a támadásépítést, meghiúsítva a mindkét csapat gólszerzését.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T19:59:54.092Z"
         }
       ]
     },
@@ -16573,11 +16573,11 @@
           "estimatedProbability": 72,
           "reasoning": "Mindkét csapat mérkőzéseit a magas gólszám és a nyílt sisakos játék jellemzi. A Viborg utolsó 5 meccséből 4 alkalommal volt 2.5 gól feletti az eredmény (pl. 4-2 a Lyngby, 2-1 az OB ellen), és meccsenként 15.7 lövést enged el. A Sönderjyske védelme rendkívül sebezhető (legutóbb 5-1-re kaptak ki a Horsenstől), de elöl Mohamed Haidara és De Rosario révén szinte minden meccsen betalálnak.",
           "riskExplanation": "Ha a Viborg korán kétgólos előnybe kerül és elkezdi kontrollálni a meccs ritmusát, a Sönderjyske némileg feladhatja a támadásépítést, meghiúsítva a mindkét csapat gólszerzését.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-07T19:59:54.196Z"
         }
       ]
     },
