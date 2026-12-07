@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-07T15:39:10.493Z",
+  "updatedAt": "2026-12-07T15:49:01.597Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 432,
-      "won": 256,
+      "totalChecked": 433,
+      "won": 257,
       "lost": 176,
       "winRate": 59,
       "byRisk": {
@@ -15,10 +15,10 @@
           "winRate": 59
         },
         "medium": {
-          "totalChecked": 207,
-          "won": 123,
+          "totalChecked": 208,
+          "won": 124,
           "lost": 84,
-          "winRate": 59
+          "winRate": 60
         },
         "high": {
           "totalChecked": 13,
@@ -279,31 +279,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_portugál_bajnokság",
       "categorySubName": "Portugál bajnokság"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5622761",
       "eventName": "Pakhtakor - Tractor Tabriz",
-      "competitionName": "Nemzetközi klubcsapatok - Ázsiai BL, Nyugati csoport",
       "eventDate": "2026-12-07T14:45:00+01:00",
+      "competitionName": "Nemzetközi klubcsapatok - Ázsiai BL, Nyugati csoport",
       "marketName": "1X2",
       "outcomeName": "Pakhtakor",
       "odds": 2.02,
       "riskCategory": "medium",
       "riskScore": 6,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-07T08:32:55.951Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "3-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-07T15:49:01.597Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_ázsiai_bl_nyugati_csoport",
       "categorySubName": "Ázsiai BL, Nyugati csoport"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_abhaalkholood_2026-12-07_1x2_alkholood",
       "sportId": 1,
