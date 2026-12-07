@@ -7,6 +7,7 @@ import { escapeHtml, formatHungarianDate, getSportIcon, parseJsonResponse, saveQ
 import { getFilterSettings, buildEmptyStateDiagnosticHtml, bindQuickFixButtons } from './filters.js';
 import { loadBettingStats } from './statsPanel.js';
 import { loadTicketStats } from './ticketAnalysis.js';
+import { onBuilderViewActivated } from './ticketBuilder.js';
 
 export function switchNav(navKey) {
   state.activeNav = navKey;
@@ -16,7 +17,8 @@ export function switchNav(navKey) {
     { key: '1', btn: dom.navBtn1 },
     { key: '5', btn: dom.navBtn5 },
     { key: '16', btn: dom.navBtn16 },
-    { key: 'ticket', btn: dom.navBtnTicket }
+    { key: 'ticket', btn: dom.navBtnTicket },
+    { key: 'builder', btn: dom.navBtnBuilder }
   ];
 
   tabs.forEach(({ key, btn }) => {
@@ -26,12 +28,16 @@ export function switchNav(navKey) {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-rose-600 text-white shadow-sm';
       } else if (key === 'ticket') {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20';
+      } else if (key === 'builder') {
+        btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-cyan-500 text-slate-950 shadow-md shadow-cyan-500/20';
       } else {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20';
       }
     } else {
       if (key === 'ticket') {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-amber-300 hover:text-white hover:bg-slate-800 border border-amber-500/30';
+      } else if (key === 'builder') {
+        btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-cyan-300 hover:text-white hover:bg-slate-800 border border-cyan-500/30';
       } else {
         btn.className = 'nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-slate-300 hover:text-white hover:bg-slate-800';
       }
@@ -42,13 +48,25 @@ export function switchNav(navKey) {
     if (dom.globalFilterSection) dom.globalFilterSection.classList.add('hidden');
     dom.mainHomeView.classList.add('hidden');
     dom.sportLeagueView.classList.add('hidden');
+    if (dom.ticketBuilderView) dom.ticketBuilderView.classList.add('hidden');
     if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.remove('hidden');
     loadTicketStats(false);
     return;
   }
 
+  if (state.activeNav === 'builder') {
+    if (dom.globalFilterSection) dom.globalFilterSection.classList.add('hidden');
+    dom.mainHomeView.classList.add('hidden');
+    dom.sportLeagueView.classList.add('hidden');
+    if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.add('hidden');
+    if (dom.ticketBuilderView) dom.ticketBuilderView.classList.remove('hidden');
+    onBuilderViewActivated();
+    return;
+  }
+
   if (dom.globalFilterSection) dom.globalFilterSection.classList.remove('hidden');
   if (dom.ticketAnalysisView) dom.ticketAnalysisView.classList.add('hidden');
+  if (dom.ticketBuilderView) dom.ticketBuilderView.classList.add('hidden');
 
   if (state.activeNav === 'all') {
     dom.mainHomeView.classList.remove('hidden');
@@ -563,6 +581,9 @@ export function initLeagueAndModalControls() {
   dom.navBtn16.addEventListener('click', () => switchNav('16'));
   if (dom.navBtnTicket) {
     dom.navBtnTicket.addEventListener('click', () => switchNav('ticket'));
+  }
+  if (dom.navBtnBuilder) {
+    dom.navBtnBuilder.addEventListener('click', () => switchNav('builder'));
   }
 
   dom.countryGroupSelect.addEventListener('change', () => {

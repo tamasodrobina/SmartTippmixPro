@@ -18,6 +18,7 @@ import { initLeagueAndModalControls, switchNav, loadLeagueMatches, openDetailedM
 import { initStatsAccordions, loadBettingStats } from './js/statsPanel.js';
 import { initTipHistoryModal } from './js/historyModal.js';
 import { initTicketAnalysisControls } from './js/ticketAnalysis.js';
+import { initTicketBuilderControls } from './js/ticketBuilder.js';
 
 async function init() {
   // Összekötjük a szűrő gyorsjavító gombokat az elemző és bajnokság-töltő függvényekkel
@@ -34,6 +35,7 @@ async function init() {
   initStatsAccordions();
   initTipHistoryModal();
   initTicketAnalysisControls();
+  initTicketBuilderControls();
   loadBettingStats();
 
   try {

@@ -39,7 +39,8 @@ let state = {
   history: [],
   seenTipIds: [],
   replacedTipIds: [],
-  ticketHistory: []
+  ticketHistory: [],
+  builderTickets: []
 };
 
 function normalizeMatchKey(name = '') {
@@ -64,7 +65,8 @@ export async function initTracker() {
         history: Array.isArray(parsed.history) ? parsed.history : [],
         seenTipIds: Array.isArray(parsed.seenTipIds) ? parsed.seenTipIds : [],
         replacedTipIds: Array.isArray(parsed.replacedTipIds) ? parsed.replacedTipIds : [],
-        ticketHistory: Array.isArray(parsed.ticketHistory) ? parsed.ticketHistory : []
+        ticketHistory: Array.isArray(parsed.ticketHistory) ? parsed.ticketHistory : [],
+        builderTickets: Array.isArray(parsed.builderTickets) ? parsed.builderTickets : []
       };
       console.log(`📊 Tracker betöltve: Foci ${state.stats.football.winRate}%, Tenisz ${state.stats.tennis.winRate}%, NFL ${state.stats.nfl.winRate}%, Függőben: ${state.pendingTips.length}, Előzmények: ${state.history.length}, Szelvények: ${state.ticketHistory.length}`);
     }
@@ -2405,18 +2407,29 @@ async function evaluateTicketBetObject(betObj) {
 }
 
 export async function evaluatePendingTickets() {
-  if (!Array.isArray(state.ticketHistory) || state.ticketHistory.length === 0) return false;
   let changed = false;
 
-  for (const ticket of state.ticketHistory) {
-    if (!ticket || !Array.isArray(ticket.items)) continue;
-    for (const item of ticket.items) {
-      const itemChanged = await evaluateTicketBetObject(item);
-      if (itemChanged) changed = true;
+  if (Array.isArray(state.ticketHistory)) {
+    for (const ticket of state.ticketHistory) {
+      if (!ticket || !Array.isArray(ticket.items)) continue;
+      for (const item of ticket.items) {
+        const itemChanged = await evaluateTicketBetObject(item);
+        if (itemChanged) changed = true;
 
-      if (item.replacement) {
-        const repChanged = await evaluateTicketBetObject(item.replacement);
-        if (repChanged) changed = true;
+        if (item.replacement) {
+          const repChanged = await evaluateTicketBetObject(item.replacement);
+          if (repChanged) changed = true;
+        }
+      }
+    }
+  }
+
+  if (Array.isArray(state.builderTickets)) {
+    for (const bTicket of state.builderTickets) {
+      if (!bTicket || !Array.isArray(bTicket.items)) continue;
+      for (const item of bTicket.items) {
+        const itemChanged = await evaluateTicketBetObject(item);
+        if (itemChanged) changed = true;
       }
     }
   }
@@ -2711,6 +2724,178 @@ export function getTicketStats() {
   };
 }
 
+// 6/B. SZELVÉNYKÉSZÍTŐ MENTETT SZELVÉNYEK & STATISZTIKA
+export async function recordBuilderTicket({
+  items = [],
+  summary = {},
+  settings = {}
+} = {}) {
+  if (!Array.isArray(items) || items.length === 0) return null;
+  if (!Array.isArray(state.builderTickets)) state.builderTickets = [];
+
+  const fp = computeTicketFingerprintId(items);
+  const ticketId = `bld_${fp}`;
+  const nowIso = new Date().toISOString();
+  const existingIdx = state.builderTickets.findIndex(t => t && t.ticketId === ticketId);
+  const existing = existingIdx >= 0 ? state.builderTickets[existingIdx] : null;
+
+  const builtItems = items.map((it, idx) => {
+    const prev = existing?.items?.[idx] || null;
+    const sportId = normalizeSportId(it.sportId || it.sportName, it.competitionName) || 1;
+    const rInfo = determineRiskCategory({
+      odds: it.odds,
+      riskScore: it.riskScore,
+      riskLevel: it.riskLevel
+    });
+
+    return {
+      itemIndex: idx + 1,
+      sportId,
+      sportName: sportId === 16 ? 'Amerikai futball (NFL)' : (sportId === 5 ? 'Tenisz' : 'Labdarúgás (Foci)'),
+      competitionName: it.competitionName || '',
+      eventId: it.eventId ? String(it.eventId) : (prev?.eventId || null),
+      eventName: it.eventName || '',
+      eventDate: it.eventDate || prev?.eventDate || null,
+      isBetBuilder: false,
+      marketName: it.marketName || '',
+      outcomeName: it.outcomeName || '',
+      odds: Number(it.odds) || 1.5,
+      riskCategory: rInfo.category,
+      riskScore: rInfo.score,
+      riskLevel: rInfo.label,
+      estimatedProbability: Number(it.estimatedProbability) || 60,
+      reasoning: it.reasoning || '',
+      riskExplanation: it.riskExplanation || '',
+      status: prev?.status || 'pending',
+      won: prev?.won ?? null,
+      finalScore: prev?.finalScore || null,
+      verificationMethod: prev?.verificationMethod || null,
+      evaluatedAt: prev?.evaluatedAt || null
+    };
+  });
+
+  const combinedOdds = Number(summary.combinedOdds) || Number(builtItems.reduce((a, b) => a * (Number(b.odds) || 1), 1).toFixed(2));
+  const avgRiskScore = Number(summary.avgRiskScore) || Number((builtItems.reduce((a, b) => a + (Number(b.riskScore) || 5), 0) / builtItems.length).toFixed(1));
+  const combinedProbability = Number(summary.combinedProbability) || Number(Math.max(0.5, Math.min(95, builtItems.reduce((a, b) => a * ((Number(b.estimatedProbability) || 60) / 100), 1) * 100)).toFixed(1));
+
+  const entry = {
+    ticketId,
+    createdAt: existing?.createdAt || nowIso,
+    updatedAt: nowIso,
+    totalItemsCount: builtItems.length,
+    combinedOdds,
+    combinedProbability,
+    avgRiskScore,
+    overallRiskLevel: summary.overallRiskLevel || (avgRiskScore <= 3.5 ? 'Alacsony' : (avgRiskScore <= 6.5 ? 'Közepes' : 'Magas')),
+    settings: {
+      timeframe: settings.timeframe || 'today',
+      minOdds: Number(settings.minOdds) || 1.30,
+      maxOdds: Number(settings.maxOdds) || 2.00,
+      sportIds: Array.isArray(settings.sportIds) ? settings.sportIds : []
+    },
+    items: builtItems
+  };
+
+  if (existingIdx >= 0) {
+    state.builderTickets[existingIdx] = entry;
+  } else {
+    state.builderTickets.unshift(entry);
+    if (state.builderTickets.length > 200) {
+      state.builderTickets = state.builderTickets.slice(0, 200);
+    }
+  }
+
+  saveState();
+  await evaluatePendingTickets().catch(() => {});
+  return entry;
+}
+
+export function getBuilderTicketStats() {
+  const tickets = Array.isArray(state.builderTickets) ? state.builderTickets : [];
+
+  const summary = {
+    totalTickets: tickets.length,
+    evaluatedTickets: 0,
+    wonTickets: 0,
+    lostTickets: 0,
+    pendingTickets: 0,
+    ticketWinRate: 0,
+    avgWinningCombinedOdds: 0,
+    totalLegs: 0,
+    evaluatedLegs: 0,
+    wonLegs: 0,
+    lostLegs: 0,
+    pendingLegs: 0,
+    legWinRate: 0
+  };
+
+  let winningOddsSum = 0;
+
+  const enrichedTickets = tickets.slice(0, 50).map(t => {
+    const items = Array.isArray(t.items) ? t.items : [];
+    let wonCount = 0;
+    let lostCount = 0;
+    let pendingCount = 0;
+
+    for (const it of items) {
+      summary.totalLegs++;
+      if (it.status === 'won' || it.won === true) {
+        wonCount++;
+        summary.wonLegs++;
+        summary.evaluatedLegs++;
+      } else if (it.status === 'lost' || it.won === false) {
+        lostCount++;
+        summary.lostLegs++;
+        summary.evaluatedLegs++;
+      } else {
+        pendingCount++;
+        summary.pendingLegs++;
+      }
+    }
+
+    let ticketStatus = 'pending';
+    if (items.length > 0) {
+      if (lostCount > 0) {
+        ticketStatus = 'lost';
+        summary.lostTickets++;
+        summary.evaluatedTickets++;
+      } else if (wonCount === items.length) {
+        ticketStatus = 'won';
+        summary.wonTickets++;
+        summary.evaluatedTickets++;
+        winningOddsSum += Number(t.combinedOdds) || 1;
+      } else {
+        ticketStatus = 'pending';
+        summary.pendingTickets++;
+      }
+    }
+
+    return {
+      ...t,
+      ticketStatus,
+      wonLegs: wonCount,
+      lostLegs: lostCount,
+      pendingLegs: pendingCount
+    };
+  });
+
+  summary.ticketWinRate = summary.evaluatedTickets > 0
+    ? Math.round((summary.wonTickets / summary.evaluatedTickets) * 100)
+    : 0;
+  summary.legWinRate = summary.evaluatedLegs > 0
+    ? Math.round((summary.wonLegs / summary.evaluatedLegs) * 100)
+    : 0;
+  summary.avgWinningCombinedOdds = summary.wonTickets > 0
+    ? Number((winningOddsSum / summary.wonTickets).toFixed(2))
+    : 0;
+
+  return {
+    ok: true,
+    summary,
+    tickets: enrichedTickets
+  };
+}
+
 // 7. GITHUB SZINKRONIZÁCIÓ
 async function pullFromGitHub() {
   try {
@@ -2848,6 +3033,24 @@ async function pullFromGitHub() {
           }
         }
         state.ticketHistory = Array.from(tktMap.values())
+          .sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0))
+          .slice(0, 200);
+      }
+
+      // SZELVÉNYKÉSZÍTŐ MENTETT SZELVÉNYEK (builderTickets) UNIÓJA
+      if (Array.isArray(remoteState.builderTickets)) {
+        const bldMap = new Map();
+        for (const t of state.builderTickets || []) {
+          if (t && t.ticketId) bldMap.set(t.ticketId, t);
+        }
+        for (const rt of remoteState.builderTickets) {
+          if (!rt || !rt.ticketId) continue;
+          const loc = bldMap.get(rt.ticketId);
+          if (!loc || new Date(rt.updatedAt || 0) > new Date(loc.updatedAt || 0)) {
+            bldMap.set(rt.ticketId, rt);
+          }
+        }
+        state.builderTickets = Array.from(bldMap.values())
           .sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0))
           .slice(0, 200);
       }

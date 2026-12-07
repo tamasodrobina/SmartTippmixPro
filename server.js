@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips, recordAnalyzedTicket, recordTicketReplacements, evaluatePendingTickets, getTicketStats } from './tracker.js';
+import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips, recordAnalyzedTicket, recordTicketReplacements, evaluatePendingTickets, getTicketStats, recordBuilderTicket, getBuilderTicketStats } from './tracker.js';
 
 dotenv.config();
 
@@ -3921,6 +3921,561 @@ KIZÁRÓLAG érvényes JSON formátumban válaszolj az alábbi sémával:
     });
   } catch (err) {
     console.error('Szelvény csere hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+// ============================================================================
+// 9. SZELVÉNYKÉSZÍTŐ (TICKET BUILDER) VÉGPONTOK
+// ============================================================================
+
+function getRemainingTodayBudapestInfo() {
+  const now = new Date();
+  const fmt = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Budapest',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false
+  });
+  const parts = fmt.formatToParts(now);
+  const hour = Number(parts.find(p => p.type === 'hour')?.value || 0);
+  const minute = Number(parts.find(p => p.type === 'minute')?.value || 0);
+  const second = Number(parts.find(p => p.type === 'second')?.value || 0);
+
+  const elapsedSecondsToday = hour * 3600 + minute * 60 + second;
+  const remainingSeconds = Math.max(0, 24 * 3600 - elapsedSecondsToday);
+  const remainingHours = Math.floor(remainingSeconds / 3600);
+  const remainingMinutes = Math.floor((remainingSeconds % 3600) / 60);
+
+  let label = 'Mai nap';
+  if (remainingHours >= 1) {
+    label = `Mai nap (még ${remainingHours} óra)`;
+  } else if (remainingMinutes > 0) {
+    label = `Mai nap (még ${remainingMinutes} perc)`;
+  } else {
+    label = 'Mai nap (<1 perc)';
+  }
+
+  return {
+    hours: remainingHours,
+    minutes: remainingMinutes,
+    remainingMs: remainingSeconds * 1000,
+    label
+  };
+}
+
+function isWithinBuilderTimeframe(dateInput, timeframe = 'today') {
+  if (!dateInput) return false;
+  const t = new Date(dateInput).getTime();
+  if (isNaN(t)) return false;
+  const now = Date.now();
+  if (t < now) return false;
+
+  if (timeframe === 'today') {
+    return isTodayInHungary(dateInput);
+  }
+  if (timeframe === '24h') {
+    return t <= now + 24 * 60 * 60 * 1000;
+  }
+  if (timeframe === '48h') {
+    return t <= now + 48 * 60 * 60 * 1000;
+  }
+  return true; // 'all' -> teljes heti kínálat
+}
+
+function getBuilderCompetitionKey(ev) {
+  const groupName = ev.competitionGroupName || '';
+  const compName = ev.competitionName || '';
+  return `${ev.sportId}:${groupName} - ${compName}`;
+}
+
+function computeBuilderTicketSummary(tips = [], ticketVerdict = '') {
+  const safeTips = Array.isArray(tips) ? tips : [];
+  const combinedOdds = safeTips.length > 0
+    ? Number(safeTips.reduce((acc, t) => acc * (Number(t.odds) || 1), 1).toFixed(2))
+    : 1.00;
+  const combinedProbability = safeTips.length > 0
+    ? Number(Math.max(0.5, Math.min(95, safeTips.reduce((acc, t) => acc * ((Number(t.estimatedProbability) || 60) / 100), 1) * 100)).toFixed(1))
+    : 0;
+  const avgRiskScore = safeTips.length > 0
+    ? Number((safeTips.reduce((acc, t) => acc + (Number(t.riskScore) || 5), 0) / safeTips.length).toFixed(1))
+    : 5;
+  const overallRiskLevel = avgRiskScore <= 3.5 ? 'Alacsony' : (avgRiskScore <= 6.5 ? 'Közepes' : 'Magas');
+
+  return {
+    totalTips: safeTips.length,
+    combinedOdds,
+    combinedProbability,
+    avgRiskScore,
+    overallRiskLevel,
+    ticketVerdict: ticketVerdict || `${safeTips.length} kötéses AI szelvény (${combinedOdds.toFixed(2)}x eredő odds, átlagos kockázat: ${avgRiskScore}/10).`
+  };
+}
+
+// 9.1 SZELVÉNYKÉSZÍTŐ BAJNOKSÁGOK & ELÉRHETŐ MECCSSZÁMOK
+app.get('/api/builder/competitions', async (req, res) => {
+  try {
+    const catalog = await fetchTippmixCatalog();
+    const rawParam = req.query.sports || req.query.sportId || '1,5,16';
+    const rawSports = rawParam.toString().split(',').map(s => Number(s.trim())).filter(id => ALLOWED_SPORT_IDS.has(id));
+    const filterSports = rawSports.length > 0 ? rawSports : [1, 5, 16];
+    const timeframe = ['today', '24h', '48h', 'all'].includes(req.query.timeframe) ? req.query.timeframe : 'today';
+    const remainingToday = getRemainingTodayBudapestInfo();
+
+    const compMap = new Map();
+    let totalMatchingMatches = 0;
+
+    for (const ev of catalog.events) {
+      if (!filterSports.includes(Number(ev.sportId))) continue;
+      if (!isWithinBuilderTimeframe(ev.eventDate, timeframe)) continue;
+
+      totalMatchingMatches++;
+      const groupName = ev.competitionGroupName || '';
+      const compName = ev.competitionName || '';
+      const compKey = getBuilderCompetitionKey(ev);
+
+      if (!compMap.has(compKey)) {
+        const prestige = getCompetitionPrestigeScore(ev.sportId, groupName, compName);
+        compMap.set(compKey, {
+          key: compKey,
+          sportId: Number(ev.sportId),
+          sportName: ev.sportName,
+          competitionGroupName: groupName,
+          competitionName: compName,
+          displayName: groupName ? `${groupName} - ${compName}` : compName,
+          prestigeScore: prestige,
+          matchingMatches: 0
+        });
+      }
+      compMap.get(compKey).matchingMatches++;
+    }
+
+    const competitions = Array.from(compMap.values()).sort((a, b) => {
+      if (b.prestigeScore !== a.prestigeScore) return b.prestigeScore - a.prestigeScore;
+      if (b.matchingMatches !== a.matchingMatches) return b.matchingMatches - a.matchingMatches;
+      return a.displayName.localeCompare(b.displayName, 'hu');
+    });
+
+    res.json({
+      ok: true,
+      timeframe,
+      remainingToday,
+      totalMatchingMatches,
+      competitions
+    });
+  } catch (err) {
+    console.error('Builder competitions hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+// 9.2 SZELVÉNY GENERÁLÁSA
+app.post('/api/builder/generate', async (req, res) => {
+  try {
+    const apiKey = process.env.GEMINI_API_KEY;
+    if (!apiKey) {
+      return res.status(500).json({ ok: false, error: 'A szerveren nincs beállítva a GEMINI_API_KEY!' });
+    }
+
+    const sportIds = (Array.isArray(req.body.sportIds) ? req.body.sportIds : [1, 5, 16])
+      .map(Number)
+      .filter(id => ALLOWED_SPORT_IDS.has(id));
+    if (sportIds.length === 0) {
+      return res.status(400).json({ ok: false, error: 'Válassz ki legalább egy sportágat!' });
+    }
+
+    const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
+    const timeframe = ['today', '24h', '48h', 'all'].includes(req.body.timeframe) ? req.body.timeframe : 'today';
+    const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
+    const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
+    const tipCount = Math.max(1, Math.min(15, parseInt(req.body.tipCount, 10) || 4));
+    const remainingToday = getRemainingTodayBudapestInfo();
+
+    const catalog = await fetchTippmixCatalog();
+    const compKeySet = new Set(competitionKeys);
+
+    let candidateEvents = catalog.events.filter(ev => {
+      if (!sportIds.includes(Number(ev.sportId))) return false;
+      if (!isWithinBuilderTimeframe(ev.eventDate, timeframe)) return false;
+      if (compKeySet.size > 0 && !compKeySet.has(getBuilderCompetitionKey(ev))) return false;
+      return true;
+    });
+
+    if (candidateEvents.length < tipCount) {
+      return res.json({
+        ok: false,
+        code: 'NOT_ENOUGH_MATCHES',
+        availableMatches: candidateEvents.length,
+        requestedCount: tipCount,
+        timeframe,
+        remainingToday,
+        error: `A kiválasztott szűrőkkel jelenleg csak ${candidateEvents.length} mérkőzés érhető el (${timeframe === 'today' ? remainingToday.label : timeframe}), így nem tudunk ${tipCount} különböző tippet összeállítani.`
+      });
+    }
+
+    // Presztízs és kezdési időpont szerinti sorrend
+    candidateEvents.sort((a, b) => {
+      const pA = getCompetitionPrestigeScore(a.sportId, a.competitionGroupName, a.competitionName);
+      const pB = getCompetitionPrestigeScore(b.sportId, b.competitionGroupName, b.competitionName);
+      if (pB !== pA) return pB - pA;
+      return new Date(a.eventDate).getTime() - new Date(b.eventDate).getTime();
+    });
+
+    // Dúsítjuk a legígéretesebb meccseket valós TippmixPro piacokkal
+    const poolSize = Math.min(candidateEvents.length, Math.max(tipCount * 3, 18));
+    const enriched = await enrichCandidateEvents(candidateEvents.slice(0, poolSize), minOdds, maxOdds, false, 18);
+    const validEvents = enriched.filter(ev => Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0);
+
+    if (validEvents.length < tipCount) {
+      return res.json({
+        ok: false,
+        code: 'NOT_ENOUGH_MATCHES_IN_ODDS',
+        availableMatches: validEvents.length,
+        totalTimeframeMatches: candidateEvents.length,
+        requestedCount: tipCount,
+        timeframe,
+        remainingToday,
+        error: `A ${minOdds.toFixed(2)} – ${maxOdds.toFixed(2)} odds sávban csak ${validEvents.length} mérkőzéshez találtunk megfelelő piacot (a ${tipCount} kért tipp helyett). Tágítsd az odds tartományt vagy válassz több bajnokságot / hosszabb időablakot!`
+      });
+    }
+
+    // ESPN + RSS háttérkutatás a legjobb jelöltekhez
+    const researchSlice = validEvents.slice(0, Math.min(validEvents.length, Math.max(tipCount + 4, 12)));
+    const { researchText, sources } = await gatherWebResearchForMatches(researchSlice);
+
+    const eventsPayload = researchSlice.map(ev => ({
+      eventId: String(ev.eventId),
+      sportId: ev.sportId,
+      sportName: ev.sportName,
+      competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
+      eventName: ev.eventName,
+      eventDate: ev.eventDate,
+      availableMarkets: ev.targetOddsMarkets.slice(0, 14).map(m => ({
+        marketName: m.marketName,
+        outcomeName: m.outcomeName,
+        odds: m.odds
+      }))
+    }));
+
+    const prompt = `Te egy profi sportfogadási szelvénykészítő és kockázatelemző AI vagy (SmartTippmixPro).
+A feladatod egy pontosan ${tipCount} kötéses, valódi TippmixPro piacokra épülő, a lehető legmagasabb találati biztonságú szelvény összeállítása.
+
+SZIGORÚ SZABÁLYOK:
+1. PONTOSAN ${tipCount} darab tippet válassz ki, és MINDEN tipp KÜLÖNBÖZŐ mérkőzésről (különböző eventId) származzon! Egy meccsről legfeljebb 1 tipp lehet.
+2. KIZÁRÓLAG az alábbi "ELÉRHETŐ MÉRKŐZÉSEK ÉS PIACOK" listában szereplő pontos eventId, marketName, outcomeName és odds értékeket használd!
+3. Minden kiválasztott tipp oddsa legyen ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között.
+4. Minden tippnél adj alapos, magyar nyelvű szakmai indoklást ("reasoning": forma, statisztika, sérülések, speciális mutatók alapján) ÉS külön emeld ki a lehetséges buktatókat / kockázatokat ("riskExplanation"), valamint 2-3 rövid kulcstényezőt ("keyFactors").
+5. Adj valósághű becsült találati valószínűséget ("estimatedProbability", pl. 55-82%) és 1–10-es kockázati pontszámot ("riskScore": 1-3 Alacsony, 4-6 Közepes, 7-10 Magas).
+
+FRISS HÁTTÉRKUTATÁS (ESPN STATISZTIKÁK, SÉRÜLTEK, HÍREK):
+${researchText || 'Nincs extra háttéradat.'}
+
+ELÉRHETŐ MÉRKŐZÉSEK ÉS PIACOK:
+${JSON.stringify(eventsPayload, null, 2)}
+
+Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
+{
+  "ticketVerdict": "2-3 mondatos összefoglaló a teljes összeállított szelvény erősségéről és kockázati profiljáról.",
+  "tips": [
+    {
+      "eventId": "pontos eventId string",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "competitionName": "Bajnokság neve",
+      "eventName": "Hazai - Vendég",
+      "eventDate": "ISO dátum",
+      "marketName": "Pontos piac neve az availableMarkets-ből",
+      "outcomeName": "Pontos kimenetel neve az availableMarkets-ből",
+      "odds": 1.55,
+      "estimatedProbability": 72,
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "reasoning": "Részletes szakmai indoklás...",
+      "riskExplanation": "Mi lehet a fő kockázat vagy buktató...",
+      "keyFactors": ["Kulcstényező 1", "Kulcstényező 2"]
+    }
+  ]
+}`;
+
+    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: sources });
+    let parsed = parseJsonFromAiResponse(aiRes.text);
+    let rawTips = Array.isArray(parsed?.tips) ? parsed.tips : [];
+
+    // Hivatalos TippmixPro piacokra pattintás és duplikátum-szűrés (meccsenként max 1 tipp)
+    let snapped = snapTipsToOfficialMarkets(rawTips, researchSlice);
+    const seenEventIds = new Set();
+    let finalTips = [];
+
+    for (const t of snapped) {
+      const evId = String(t.eventId || '');
+      if (!evId || seenEventIds.has(evId)) continue;
+      const numOdds = Number(t.odds);
+      if (isNaN(numOdds) || numOdds < minOdds - 0.02 || numOdds > maxOdds + 0.02) continue;
+      seenEventIds.add(evId);
+      const rScore = Math.max(1, Math.min(10, Math.round(Number(t.riskScore) || 4)));
+      finalTips.push({
+        ...t,
+        eventId: evId,
+        odds: Number(numOdds.toFixed(2)),
+        riskScore: rScore,
+        riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+        estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(t.estimatedProbability) || Math.round((1 / numOdds) * 100)))),
+        reasoning: t.reasoning || 'Stabil statisztikai alapokon nyugvó TippmixPro választás.',
+        riskExplanation: t.riskExplanation || 'A sportfogadás természetes varianciája és váratlan meccsesemények.',
+        keyFactors: Array.isArray(t.keyFactors) ? t.keyFactors.slice(0, 4) : []
+      });
+      if (finalTips.length >= tipCount) break;
+    }
+
+    // Ha az AI kevesebb érvényes egyedi meccset adott vissza, fallbackkel kiegészítjük a maradék validEvents-ből
+    if (finalTips.length < tipCount) {
+      for (const ev of validEvents) {
+        const evId = String(ev.eventId);
+        if (seenEventIds.has(evId)) continue;
+        const bestM = ev.targetOddsMarkets[0];
+        if (!bestM) continue;
+        seenEventIds.add(evId);
+        const implied = Math.max(25, Math.min(85, Math.round((1 / Number(bestM.odds)) * 96)));
+        const rScore = bestM.odds <= 1.45 ? 3 : (bestM.odds <= 1.85 ? 5 : 7);
+        finalTips.push({
+          eventId: evId,
+          sportId: ev.sportId,
+          sportName: ev.sportName,
+          competitionName: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
+          eventName: ev.eventName,
+          eventDate: ev.eventDate,
+          marketName: bestM.marketName,
+          outcomeName: bestM.outcomeName,
+          odds: Number(Number(bestM.odds).toFixed(2)),
+          estimatedProbability: implied,
+          riskScore: rScore,
+          riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+          reasoning: `Hivatalos TippmixPro kínálatból kiválasztott, a megadott ${minOdds.toFixed(2)}–${maxOdds.toFixed(2)} sávba eső prioritásos opció.`,
+          riskExplanation: 'Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.',
+          keyFactors: [`TippmixPro odds: ${Number(bestM.odds).toFixed(2)}`]
+        });
+        if (finalTips.length >= tipCount) break;
+      }
+    }
+
+    finalTips = attachHistoricalAccuracyToTips(finalTips);
+    const summary = computeBuilderTicketSummary(finalTips, parsed?.ticketVerdict || '');
+
+    res.json({
+      ok: true,
+      tips: finalTips,
+      summary,
+      availableMatchesCount: validEvents.length,
+      totalTimeframeMatches: candidateEvents.length,
+      remainingToday
+    });
+  } catch (err) {
+    console.error('Builder generate hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+// 9.3 EGYETLEN TIPP CSERÉJE A SZELVÉNYKÉSZÍTŐBEN
+app.post('/api/builder/replace', async (req, res) => {
+  try {
+    const apiKey = process.env.GEMINI_API_KEY;
+    if (!apiKey) {
+      return res.status(500).json({ ok: false, error: 'A szerveren nincs beállítva a GEMINI_API_KEY!' });
+    }
+
+    const sportIds = (Array.isArray(req.body.sportIds) ? req.body.sportIds : [1, 5, 16])
+      .map(Number)
+      .filter(id => ALLOWED_SPORT_IDS.has(id));
+    const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
+    const timeframe = ['today', '24h', '48h', 'all'].includes(req.body.timeframe) ? req.body.timeframe : 'today';
+    const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
+    const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
+    const replaceItem = req.body.replaceItem || {};
+    const currentItems = Array.isArray(req.body.currentItems) ? req.body.currentItems : [];
+    const excludedEventIds = new Set(
+      [
+        ...(Array.isArray(req.body.excludedEventIds) ? req.body.excludedEventIds : []),
+        ...currentItems.map(i => i?.eventId),
+        replaceItem?.eventId
+      ].filter(Boolean).map(String)
+    );
+
+    const catalog = await fetchTippmixCatalog();
+    const compKeySet = new Set(competitionKeys);
+
+    let remainingCandidates = catalog.events.filter(ev => {
+      if (!sportIds.includes(Number(ev.sportId))) return false;
+      if (!isWithinBuilderTimeframe(ev.eventDate, timeframe)) return false;
+      if (compKeySet.size > 0 && !compKeySet.has(getBuilderCompetitionKey(ev))) return false;
+      if (excludedEventIds.has(String(ev.eventId))) return false;
+      return true;
+    });
+
+    if (remainingCandidates.length === 0) {
+      return res.json({
+        ok: false,
+        code: 'NO_MORE_ALTERNATIVES',
+        error: 'Nincs több szabad, még nem használt mérkőzés a kiválasztott szűrőkkel. Tágítsd a bajnokságokat vagy az időablakot!'
+      });
+    }
+
+    remainingCandidates.sort((a, b) => {
+      const pA = getCompetitionPrestigeScore(a.sportId, a.competitionGroupName, a.competitionName);
+      const pB = getCompetitionPrestigeScore(b.sportId, b.competitionGroupName, b.competitionName);
+      if (pB !== pA) return pB - pA;
+      return new Date(a.eventDate).getTime() - new Date(b.eventDate).getTime();
+    });
+
+    const enriched = await enrichCandidateEvents(remainingCandidates.slice(0, 10), minOdds, maxOdds, false, 14);
+    const validEvents = enriched.filter(ev => Array.isArray(ev.targetOddsMarkets) && ev.targetOddsMarkets.length > 0);
+
+    if (validEvents.length === 0) {
+      return res.json({
+        ok: false,
+        code: 'NO_MORE_ALTERNATIVES',
+        error: `A fennmaradó szabad meccsek között nem találtunk piacot a ${minOdds.toFixed(2)} – ${maxOdds.toFixed(2)} odds sávban.`
+      });
+    }
+
+    const topPool = validEvents.slice(0, 6);
+    const { researchText, sources } = await gatherWebResearchForMatches(topPool);
+
+    const eventsPayload = topPool.map(ev => ({
+      eventId: String(ev.eventId),
+      sportId: ev.sportId,
+      sportName: ev.sportName,
+      competition: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
+      eventName: ev.eventName,
+      eventDate: ev.eventDate,
+      availableMarkets: ev.targetOddsMarkets.slice(0, 12).map(m => ({
+        marketName: m.marketName,
+        outcomeName: m.outcomeName,
+        odds: m.odds
+      }))
+    }));
+
+    const prompt = `Te egy profi sportfogadási szelvénykészítő AI vagy (SmartTippmixPro).
+A felhasználó lecseréli az alábbi tippet egy ÚJ, megbízhatóbb alternatívára:
+LECSERÉLENDŐ TIPP: ${replaceItem.eventName || ''} | ${replaceItem.marketName || ''} -> ${replaceItem.outcomeName || ''} (${replaceItem.odds || ''}x)
+
+FELADAT:
+Válassz ki PONTOSAN 1 darab új tippet az alábbi szabad mérkőzések közül, amelynek oddsa ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között van, a lehető legjobb biztonság/érték aránnyal!
+KIZÁRÓLAG az alábbi "SZABAD MÉRKŐZÉSEK" listájából választhatsz pontos eventId, marketName, outcomeName és odds adatokkal.
+
+FRISS HÁTTÉRKUTATÁS:
+${researchText || 'Nincs extra háttéradat.'}
+
+SZABAD MÉRKŐZÉSEK:
+${JSON.stringify(eventsPayload, null, 2)}
+
+Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
+{
+  "replacementTip": {
+    "eventId": "pontos eventId string",
+    "sportId": 1,
+    "sportName": "Labdarúgás (Foci)",
+    "competitionName": "Bajnokság neve",
+    "eventName": "Hazai - Vendég",
+    "eventDate": "ISO dátum",
+    "marketName": "Pontos piac neve",
+    "outcomeName": "Pontos kimenetel neve",
+    "odds": 1.55,
+    "estimatedProbability": 72,
+    "riskScore": 3,
+    "riskLevel": "Alacsony",
+    "reasoning": "Részletes magyar szakmai indoklás...",
+    "riskExplanation": "Mi lehet a fő kockázat vagy buktató...",
+    "keyFactors": ["Kulcstényező 1", "Kulcstényező 2"]
+  }
+}`;
+
+    const aiRes = await callGeminiWithSearch({ apiKey, prompt, precollectedSources: sources });
+    const parsed = parseJsonFromAiResponse(aiRes.text);
+    const candidateTip = parsed?.replacementTip ? [parsed.replacementTip] : [];
+    const snapped = snapTipsToOfficialMarkets(candidateTip, topPool);
+
+    let newTip = snapped[0] || null;
+    if (!newTip || excludedEventIds.has(String(newTip.eventId || ''))) {
+      const fbEv = topPool[0];
+      const fbM = fbEv.targetOddsMarkets[0];
+      const implied = Math.max(25, Math.min(85, Math.round((1 / Number(fbM.odds)) * 96)));
+      const rScore = fbM.odds <= 1.45 ? 3 : (fbM.odds <= 1.85 ? 5 : 7);
+      newTip = {
+        eventId: String(fbEv.eventId),
+        sportId: fbEv.sportId,
+        sportName: fbEv.sportName,
+        competitionName: fbEv.competitionGroupName ? `${fbEv.competitionGroupName} - ${fbEv.competitionName}` : fbEv.competitionName,
+        eventName: fbEv.eventName,
+        eventDate: fbEv.eventDate,
+        marketName: fbM.marketName,
+        outcomeName: fbM.outcomeName,
+        odds: Number(Number(fbM.odds).toFixed(2)),
+        estimatedProbability: implied,
+        riskScore: rScore,
+        riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+        reasoning: 'Alternatív TippmixPro választás a megadott odds sávon belül.',
+        riskExplanation: 'Ellenőrizd a kezdőcsapatokat és a friss sérülésjelentéseket.',
+        keyFactors: [`TippmixPro odds: ${Number(fbM.odds).toFixed(2)}`]
+      };
+    } else {
+      const rScore = Math.max(1, Math.min(10, Math.round(Number(newTip.riskScore) || 4)));
+      newTip = {
+        ...newTip,
+        eventId: String(newTip.eventId),
+        odds: Number(Number(newTip.odds).toFixed(2)),
+        riskScore: rScore,
+        riskLevel: rScore <= 3 ? 'Alacsony' : (rScore <= 6 ? 'Közepes' : 'Magas'),
+        estimatedProbability: Math.max(20, Math.min(92, Math.round(Number(newTip.estimatedProbability) || Math.round((1 / Number(newTip.odds)) * 100)))),
+        reasoning: newTip.reasoning || 'Stabil statisztikai alapokon nyugvó alternatív tipp.',
+        riskExplanation: newTip.riskExplanation || 'A sportfogadás természetes varianciája.',
+        keyFactors: Array.isArray(newTip.keyFactors) ? newTip.keyFactors.slice(0, 4) : []
+      };
+    }
+
+    const enrichedArr = attachHistoricalAccuracyToTips([newTip]);
+    res.json({
+      ok: true,
+      replacementTip: enrichedArr[0],
+      remainingAlternativesCount: Math.max(0, validEvents.length - 1)
+    });
+  } catch (err) {
+    console.error('Builder replace hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+// 9.4 SZELVÉNY MENTÉSE & STATISZTIKA
+app.post('/api/builder/save', async (req, res) => {
+  try {
+    const items = Array.isArray(req.body.items) ? req.body.items : [];
+    if (items.length === 0) {
+      return res.status(400).json({ ok: false, error: 'Nincs menthető tipp a szelvényen!' });
+    }
+    const summary = computeBuilderTicketSummary(items, req.body.summary?.ticketVerdict || '');
+    const saved = await recordBuilderTicket({
+      items,
+      summary,
+      settings: req.body.settings || {}
+    });
+    res.json({
+      ok: true,
+      ticket: saved,
+      builderStats: getBuilderTicketStats()
+    });
+  } catch (err) {
+    console.error('Builder save hiba:', err);
+    res.status(500).json({ ok: false, error: err.message });
+  }
+});
+
+app.get('/api/builder/stats', async (req, res) => {
+  try {
+    if (req.query.refresh === '1') {
+      await evaluatePendingTickets().catch(() => {});
+    }
+    res.json(getBuilderTicketStats());
+  } catch (err) {
     res.status(500).json({ ok: false, error: err.message });
   }
 });

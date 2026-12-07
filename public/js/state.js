@@ -43,7 +43,19 @@ export const state = {
   // Szelvény elemzés állapota
   ticketImages: [], // [{ mimeType, dataUrl, name }]
   lastTicketAnalysis: null, // { ticketId, ticketSummary, analyzedItems }
-  ticketHistoryOpen: false
+  ticketHistoryOpen: false,
+
+  // Szelvénykészítő (Builder) állapota
+  builderSelectedSports: new Set(), // '1', '5', '16'
+  builderCompetitions: [],
+  builderSelectedCompKeys: new Set(),
+  builderTimeframe: 'today',
+  builderRemainingToday: null,
+  builderGeneratedTips: [],
+  builderSummary: null,
+  builderExcludedEventIds: new Set(),
+  builderLastSavedSignature: null,
+  builderHistoryOpen: false
 };
 
 export const dom = {
@@ -53,6 +65,7 @@ export const dom = {
   navBtn5: document.getElementById('navBtn5'),
   navBtn16: document.getElementById('navBtn16'),
   navBtnTicket: document.getElementById('navBtnTicket'),
+  navBtnBuilder: document.getElementById('navBtnBuilder'),
   sportCount1: document.getElementById('sportCount1'),
   sportCount5: document.getElementById('sportCount5'),
   sportCount16: document.getElementById('sportCount16'),
@@ -86,6 +99,7 @@ export const dom = {
   mainHomeView: document.getElementById('mainHomeView'),
   sportLeagueView: document.getElementById('sportLeagueView'),
   ticketAnalysisView: document.getElementById('ticketAnalysisView'),
+  ticketBuilderView: document.getElementById('ticketBuilderView'),
 
   // Szelvény elemzés DOM elemek
   ticketStatsDashboard: document.getElementById('ticketStatsDashboard'),
@@ -208,5 +222,47 @@ export const dom = {
   histCountWon: document.getElementById('histCountWon'),
   histCountLost: document.getElementById('histCountLost'),
   histCountPending: document.getElementById('histCountPending'),
-  historyStatusTabs: document.querySelectorAll('.history-status-tab')
+  historyStatusTabs: document.querySelectorAll('.history-status-tab'),
+
+  // Szelvénykészítő (Builder) DOM elemek
+  builderStatsDashboard: document.getElementById('builderStatsDashboard'),
+  refreshBuilderStatsBtn: document.getElementById('refreshBuilderStatsBtn'),
+  toggleBuilderHistoryBtn: document.getElementById('toggleBuilderHistoryBtn'),
+  builderHistoryBtnLabel: document.getElementById('builderHistoryBtnLabel'),
+  builderHistoryChevron: document.getElementById('builderHistoryChevron'),
+  builderStatsCardsContainer: document.getElementById('builderStatsCardsContainer'),
+  builderHistoryLogPanel: document.getElementById('builderHistoryLogPanel'),
+  builderAvailableMatchesBadge: document.getElementById('builderAvailableMatchesBadge'),
+  builderSportDropdownBtn: document.getElementById('builderSportDropdownBtn'),
+  builderSportDropdownLabel: document.getElementById('builderSportDropdownLabel'),
+  builderSportDropdownMenu: document.getElementById('builderSportDropdownMenu'),
+  builderCompetitionWrapper: document.getElementById('builderCompetitionWrapper'),
+  builderCompSelectedCount: document.getElementById('builderCompSelectedCount'),
+  builderCompDropdownBtn: document.getElementById('builderCompDropdownBtn'),
+  builderCompDropdownLabel: document.getElementById('builderCompDropdownLabel'),
+  builderCompDropdownMenu: document.getElementById('builderCompDropdownMenu'),
+  builderSelectAllCompCb: document.getElementById('builderSelectAllCompCb'),
+  builderCompSearchWrapper: document.getElementById('builderCompSearchWrapper'),
+  builderCompSearchInput: document.getElementById('builderCompSearchInput'),
+  builderCompListContainer: document.getElementById('builderCompListContainer'),
+  builderTimeframeSelect: document.getElementById('builderTimeframeSelect'),
+  builderTimeframeTodayOpt: document.getElementById('builderTimeframeTodayOpt'),
+  builderMinOddsInput: document.getElementById('builderMinOddsInput'),
+  builderMaxOddsInput: document.getElementById('builderMaxOddsInput'),
+  builderTipCountInput: document.getElementById('builderTipCountInput'),
+  builderGenerateBtn: document.getElementById('builderGenerateBtn'),
+  builderLoadingSection: document.getElementById('builderLoadingSection'),
+  builderLoadingTitle: document.getElementById('builderLoadingTitle'),
+  builderLoadingStep: document.getElementById('builderLoadingStep'),
+  builderErrorSection: document.getElementById('builderErrorSection'),
+  builderErrorText: document.getElementById('builderErrorText'),
+  builderResultsSection: document.getElementById('builderResultsSection'),
+  builderSummaryContainer: document.getElementById('builderSummaryContainer'),
+  builderItemsCountBadge: document.getElementById('builderItemsCountBadge'),
+  builderItemsContainer: document.getElementById('builderItemsContainer'),
+  builderAlertModal: document.getElementById('builderAlertModal'),
+  builderAlertTitle: document.getElementById('builderAlertTitle'),
+  builderAlertMessage: document.getElementById('builderAlertMessage'),
+  builderAlertActions: document.getElementById('builderAlertActions'),
+  builderAlertCloseBtn: document.getElementById('builderAlertCloseBtn')
 };

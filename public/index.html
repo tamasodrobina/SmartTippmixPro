@@ -131,11 +131,18 @@
             <span id="sportCount16" class="px-1.5 py-0.5 rounded text-[10px] bg-slate-800 text-emerald-400 font-bold">...</span>
           </button>
 
-          <!-- SZELVÉNY ELEMZÉS GOMB (ÚJ MENÜPONT) -->
+          <!-- SZELVÉNY ELEMZÉS GOMB -->
           <button type="button" data-nav="ticket" id="navBtnTicket"
             class="nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-amber-300 hover:text-white hover:bg-slate-800 border border-amber-500/30">
             <span>🧾</span>
             <span>SZELVÉNY ELEMZÉS</span>
+          </button>
+
+          <!-- SZELVÉNYKÉSZÍTŐ GOMB (ÚJ MENÜPONT) -->
+          <button type="button" data-nav="builder" id="navBtnBuilder"
+            class="nav-tab-btn shrink-0 h-8 sm:h-8.5 px-3 rounded-lg text-xs font-bold uppercase tracking-wider flex items-center gap-1.5 transition cursor-pointer text-cyan-300 hover:text-white hover:bg-slate-800 border border-cyan-500/30">
+            <span>🧩</span>
+            <span>SZELVÉNYKÉSZÍTŐ</span>
           </button>
 
         </div>
@@ -911,7 +918,226 @@
 
     </div>
 
+    <!-- ==================================================================== -->
+    <!-- 2/C. SZELVÉNYKÉSZÍTŐ NÉZET (TICKET BUILDER) -->
+    <!-- ==================================================================== -->
+    <div id="ticketBuilderView" class="hidden space-y-5">
+
+      <!-- SZELVÉNYKÉSZÍTŐ MÉRLEG & MENTETT SZELVÉNYEK STATISZTIKA -->
+      <section id="builderStatsDashboard" class="glass-card rounded-2xl p-3.5 sm:p-5 border border-slate-800 shadow-lg bg-slate-900/75 space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="text-base sm:text-lg">📊</span>
+            <h2 class="text-xs sm:text-sm font-black text-white uppercase tracking-wider">
+              Szelvénykészítő Mérleg &amp; Mentett Szelvények
+            </h2>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="refreshBuilderStatsBtn"
+              class="h-7 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[11px] font-bold text-slate-300 hover:text-white flex items-center gap-1.5 transition cursor-pointer">
+              <span>🔄</span>
+              <span>Kiértékelés frissítése</span>
+            </button>
+            <button type="button" id="toggleBuilderHistoryBtn"
+              class="h-7 px-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-[11px] font-bold text-cyan-300 flex items-center gap-1.5 transition cursor-pointer">
+              <span id="builderHistoryBtnLabel">Mentett szelvények</span>
+              <span id="builderHistoryChevron" class="text-[10px]">▼</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="builderStatsCardsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div class="p-3 rounded-xl bg-slate-950/70 border border-slate-800 text-xs text-slate-400">
+            Statisztikák betöltése...
+          </div>
+        </div>
+
+        <div id="builderHistoryLogPanel" class="hidden pt-3 border-t border-slate-800 space-y-2.5 max-h-[420px] overflow-y-auto pr-1"></div>
+      </section>
+
+      <!-- SZELVÉNYKÉSZÍTŐ VEZÉRLŐPULT -->
+      <section class="glass-card rounded-2xl p-4 sm:p-6 border border-cyan-500/30 shadow-xl space-y-5">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-black text-white flex items-center gap-2">
+              <span>🧩</span>
+              <span>AI Szelvénykészítő</span>
+            </h2>
+            <p class="text-xs text-slate-400 mt-1">
+              Válaszd ki a sportágakat, bajnokságokat, időablakot, tippenkénti odds tartományt és a tippek számát — a nem tetsző tippeket egy kattintással lecserélheted, a végleges szelvényt pedig elmentheted követésre.
+            </p>
+          </div>
+          <div id="builderAvailableMatchesBadge" class="px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-bold text-slate-300">
+            Válassz sportágat a kínálathoz
+          </div>
+        </div>
+
+        <!-- 1. SOR: SPORTÁG MULTISELECT + BAJNOKSÁG MULTISELECT -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Sportágak Multiselect Dropdown -->
+          <div class="relative">
+            <label class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-cyan-400 mb-1.5">
+              1. Sportágak (Több is választható)
+            </label>
+            <button type="button" id="builderSportDropdownBtn"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 hover:border-cyan-500/60 px-3.5 text-sm text-white font-bold flex items-center justify-between gap-2 transition cursor-pointer">
+              <span id="builderSportDropdownLabel" class="truncate text-left">Válassz sportágat (Foci, Tenisz, NFL)...</span>
+              <span class="text-slate-400 text-xs shrink-0">▼</span>
+            </button>
+            <div id="builderSportDropdownMenu"
+              class="hidden absolute left-0 right-0 mt-1.5 z-30 rounded-xl bg-slate-900 border border-slate-700 shadow-2xl p-2 space-y-1">
+              <label class="flex items-center gap-2.5 px-3 py-2 rounded-lg hover:bg-slate-800 cursor-pointer text-sm text-white font-semibold">
+                <input type="checkbox" class="builder-sport-cb w-4 h-4 rounded accent-cyan-500" value="1">
+                <span>⚽ Labdarúgás (Foci)</span>
+              </label>
+              <label class="flex items-center gap-2.5 px-3 py-2 rounded-lg hover:bg-slate-800 cursor-pointer text-sm text-white font-semibold">
+                <input type="checkbox" class="builder-sport-cb w-4 h-4 rounded accent-cyan-500" value="5">
+                <span>🎾 Tenisz</span>
+              </label>
+              <label class="flex items-center gap-2.5 px-3 py-2 rounded-lg hover:bg-slate-800 cursor-pointer text-sm text-white font-semibold">
+                <input type="checkbox" class="builder-sport-cb w-4 h-4 rounded accent-cyan-500" value="16">
+                <span>🏈 Amerikai futball (NFL)</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Bajnokságok / Sorozatok Multiselect Dropdown (Csak ha van kijelölt sportág) -->
+          <div id="builderCompetitionWrapper" class="hidden relative">
+            <label class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1.5 flex items-center justify-between gap-2">
+              <span>2. Osztályok / Sorozatok</span>
+              <span id="builderCompSelectedCount" class="text-[10px] text-slate-400 font-semibold"></span>
+            </label>
+            <button type="button" id="builderCompDropdownBtn"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 hover:border-emerald-500/60 px-3.5 text-sm text-white font-bold flex items-center justify-between gap-2 transition cursor-pointer">
+              <span id="builderCompDropdownLabel" class="truncate text-left">Bajnokságok betöltése...</span>
+              <span class="text-slate-400 text-xs shrink-0">▼</span>
+            </button>
+            <div id="builderCompDropdownMenu"
+              class="hidden absolute left-0 right-0 mt-1.5 z-30 rounded-xl bg-slate-900 border border-slate-700 shadow-2xl overflow-hidden">
+              <!-- Mindent kijelöl fejléc -->
+              <div class="p-2.5 bg-slate-950/90 border-b border-slate-800 space-y-2">
+                <label class="flex items-center gap-2.5 px-2 py-1.5 rounded-lg hover:bg-slate-800 cursor-pointer text-xs font-black text-emerald-400 uppercase tracking-wider">
+                  <input type="checkbox" id="builderSelectAllCompCb" class="w-4 h-4 rounded accent-emerald-500" checked>
+                  <span>Mindent kijelöl / Kijelölés törlése</span>
+                </label>
+                <!-- Keresőmező: CSAK több sportág kijelölése esetén látszik -->
+                <div id="builderCompSearchWrapper" class="hidden">
+                  <input type="text" id="builderCompSearchInput" placeholder="Keresés bajnokságra vagy országra..."
+                    class="h-8 w-full rounded-lg bg-slate-900 border border-slate-700 px-2.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:ring-1 focus:ring-emerald-500">
+                </div>
+              </div>
+              <!-- Bajnokság lista -->
+              <div id="builderCompListContainer" class="max-h-72 overflow-y-auto p-2 space-y-1">
+                <div class="text-xs text-slate-400 px-2 py-3 text-center">Betöltés...</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. SOR: IDŐABLAK, ODDS TÓL-IG, TIPPEK SZÁMA, GENERÁLÁS GOMB -->
+        <div class="grid grid-cols-2 lg:grid-cols-12 gap-3 sm:gap-4 items-end pt-1">
+          <!-- Időablak -->
+          <div class="col-span-2 lg:col-span-3">
+            <label for="builderTimeframeSelect" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Időablak
+            </label>
+            <select id="builderTimeframeSelect"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 px-3 text-sm text-white font-bold focus:outline-none focus:ring-2 focus:ring-cyan-500 cursor-pointer">
+              <option value="today" id="builderTimeframeTodayOpt" selected>Mai nap</option>
+              <option value="24h">Következő 24 óra</option>
+              <option value="48h">Következő 48 óra</option>
+              <option value="all">Teljes heti kínálat</option>
+            </select>
+          </div>
+
+          <!-- Min Odds (tippenként) -->
+          <div class="col-span-1 lg:col-span-2">
+            <label for="builderMinOddsInput" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Min. Odds / tipp
+            </label>
+            <input type="number" id="builderMinOddsInput" value="1.30" min="1.01" max="20" step="0.05"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 px-3 text-sm text-white font-bold focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          </div>
+
+          <!-- Max Odds (tippenként) -->
+          <div class="col-span-1 lg:col-span-2">
+            <label for="builderMaxOddsInput" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Max. Odds / tipp
+            </label>
+            <input type="number" id="builderMaxOddsInput" value="2.00" min="1.05" max="50" step="0.05"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 px-3 text-sm text-white font-bold focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          </div>
+
+          <!-- Tippek száma -->
+          <div class="col-span-2 sm:col-span-1 lg:col-span-2">
+            <label for="builderTipCountInput" class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+              Tippek száma
+            </label>
+            <input type="number" id="builderTipCountInput" value="4" min="1" max="15" step="1"
+              class="h-11 w-full rounded-xl bg-slate-900 border border-slate-700 px-3 text-sm text-white font-bold focus:outline-none focus:ring-2 focus:ring-cyan-500">
+          </div>
+
+          <!-- Generálás gomb -->
+          <div class="col-span-2 sm:col-span-1 lg:col-span-3">
+            <button type="button" id="builderGenerateBtn"
+              class="h-11 w-full rounded-xl bg-gradient-to-r from-cyan-500 to-emerald-500 hover:from-cyan-400 hover:to-emerald-400 text-slate-950 font-black text-xs sm:text-sm uppercase tracking-wider shadow-lg shadow-cyan-500/20 flex items-center justify-center gap-2 transition cursor-pointer">
+              <span>⚡</span>
+              <span>Szelvény Generálása</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- BETÖLTÉS ÁLLAPOT -->
+      <section id="builderLoadingSection" class="hidden glass-card rounded-2xl p-6 sm:p-8 border border-cyan-500/30 text-center space-y-3">
+        <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-cyan-500/15 border border-cyan-500/30">
+          <div class="w-6 h-6 border-2 border-cyan-400 border-t-transparent rounded-full animate-spin"></div>
+        </div>
+        <h3 id="builderLoadingTitle" class="text-sm sm:text-base font-black text-white">AI Szelvény összeállítása folyamatban...</h3>
+        <p id="builderLoadingStep" class="text-xs text-slate-400">TippmixPro élő piacok, ESPN statisztikák és kockázati profil elemzése...</p>
+      </section>
+
+      <!-- HIBA ÜZENET -->
+      <section id="builderErrorSection" class="hidden rounded-2xl p-4 bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs sm:text-sm font-semibold">
+        <span id="builderErrorText"></span>
+      </section>
+
+      <!-- GENERÁLT SZELVÉNY EREDMÉNYEK -->
+      <div id="builderResultsSection" class="hidden space-y-5">
+        <!-- ÖSSZESÍTŐ + MENTÉS SÁV -->
+        <section id="builderSummaryContainer" class="glass-card rounded-2xl p-4 sm:p-5 border border-emerald-500/30 shadow-xl space-y-4"></section>
+
+        <!-- TIPPEK LISTÁJA (SOR VÉGÉN CSERE GOMBBAL) -->
+        <section class="space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+            <h3 class="text-sm sm:text-base font-black text-white flex items-center gap-2">
+              <span>📋</span>
+              <span>Összeállított Szelvény Tételenként</span>
+            </h3>
+            <span id="builderItemsCountBadge" class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs font-bold text-cyan-300"></span>
+          </div>
+          <div id="builderItemsContainer" class="space-y-3"></div>
+        </section>
+      </div>
+
+    </div>
+
   </main>
+
+  <!-- SZELVÉNYKÉSZÍTŐ FIGYELMEZTETŐ POPUP (TÚL MAGAS TIPPSZÁM) -->
+  <div id="builderAlertModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm">
+    <div class="w-full max-w-md glass-card rounded-2xl border border-amber-500/40 shadow-2xl p-5 space-y-4 bg-slate-900">
+      <div class="flex items-start justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">⚠️</span>
+          <h3 id="builderAlertTitle" class="text-base font-black text-white">Nincs ennyi meccs a kínálatban</h3>
+        </div>
+        <button type="button" id="builderAlertCloseBtn" class="text-slate-400 hover:text-white text-lg font-bold cursor-pointer">✕</button>
+      </div>
+      <p id="builderAlertMessage" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+      <div id="builderAlertActions" class="flex flex-wrap items-center justify-end gap-2 pt-2 border-t border-slate-800"></div>
+    </div>
+  </div>
 
   <!-- ==================================================================== -->
   <!-- 3. RÉSZLETES AI ELEMZÉS MODAL (TOP 3 TIPP + JÁTÉKVEZETŐ + SÁRGA LAPOK & SZÖGLETEK) -->
