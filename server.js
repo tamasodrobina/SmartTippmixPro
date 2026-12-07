@@ -3965,6 +3965,8 @@ function getRemainingTodayBudapestInfo() {
   };
 }
 
+const ALLOWED_BUILDER_TIMEFRAMES = new Set(['today', '3h', '6h', '12h', '24h']);
+
 function isWithinBuilderTimeframe(dateInput, timeframe = 'today') {
   if (!dateInput) return false;
   const t = new Date(dateInput).getTime();
@@ -3975,13 +3977,9 @@ function isWithinBuilderTimeframe(dateInput, timeframe = 'today') {
   if (timeframe === 'today') {
     return isTodayInHungary(dateInput);
   }
-  if (timeframe === '24h') {
-    return t <= now + 24 * 60 * 60 * 1000;
-  }
-  if (timeframe === '48h') {
-    return t <= now + 48 * 60 * 60 * 1000;
-  }
-  return true; // 'all' -> teljes heti kínálat
+  const hoursMap = { '3h': 3, '6h': 6, '12h': 12, '24h': 24 };
+  const maxHours = hoursMap[timeframe] || 24;
+  return t <= now + maxHours * 60 * 60 * 1000;
 }
 
 function getBuilderCompetitionKey(ev) {
@@ -4020,7 +4018,7 @@ app.get('/api/builder/competitions', async (req, res) => {
     const rawParam = req.query.sports || req.query.sportId || '1,5,16';
     const rawSports = rawParam.toString().split(',').map(s => Number(s.trim())).filter(id => ALLOWED_SPORT_IDS.has(id));
     const filterSports = rawSports.length > 0 ? rawSports : [1, 5, 16];
-    const timeframe = ['today', '24h', '48h', 'all'].includes(req.query.timeframe) ? req.query.timeframe : 'today';
+    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.query.timeframe) ? req.query.timeframe : 'today';
     const remainingToday = getRemainingTodayBudapestInfo();
 
     const compMap = new Map();
@@ -4086,7 +4084,7 @@ app.post('/api/builder/generate', async (req, res) => {
     }
 
     const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
-    const timeframe = ['today', '24h', '48h', 'all'].includes(req.body.timeframe) ? req.body.timeframe : 'today';
+    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.body.timeframe) ? req.body.timeframe : 'today';
     const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
     const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
     const tipCount = Math.max(1, Math.min(15, parseInt(req.body.tipCount, 10) || 4));
@@ -4288,7 +4286,7 @@ app.post('/api/builder/replace', async (req, res) => {
       .map(Number)
       .filter(id => ALLOWED_SPORT_IDS.has(id));
     const competitionKeys = Array.isArray(req.body.competitionKeys) ? req.body.competitionKeys.filter(Boolean) : [];
-    const timeframe = ['today', '24h', '48h', 'all'].includes(req.body.timeframe) ? req.body.timeframe : 'today';
+    const timeframe = ALLOWED_BUILDER_TIMEFRAMES.has(req.body.timeframe) ? req.body.timeframe : 'today';
     const minOdds = Math.max(1.01, Number(req.body.minOdds) || 1.30);
     const maxOdds = Math.max(minOdds, Number(req.body.maxOdds) || 2.00);
     const replaceItem = req.body.replaceItem || {};

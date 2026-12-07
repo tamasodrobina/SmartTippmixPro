@@ -92,6 +92,14 @@ function updateSportDropdownLabel() {
   }
 }
 
+function getTimeframeDisplayLabel(tf) {
+  if (tf === 'today') return state.builderRemainingToday?.label || 'Mai nap';
+  if (tf === '3h') return 'Következő 3 óra';
+  if (tf === '6h') return 'Következő 6 óra';
+  if (tf === '12h') return 'Következő 12 óra';
+  return 'Következő 24 óra';
+}
+
 function updateAvailableMatchesBadge() {
   if (!dom.builderAvailableMatchesBadge) return;
   if (state.builderSelectedSports.size === 0) {
@@ -100,9 +108,7 @@ function updateAvailableMatchesBadge() {
     return;
   }
   const count = getSelectedMatchesCount();
-  const tfText = state.builderTimeframe === 'today'
-    ? (state.builderRemainingToday?.label || 'Mai nap')
-    : (state.builderTimeframe === '24h' ? 'Következő 24 óra' : (state.builderTimeframe === '48h' ? 'Következő 48 óra' : 'Teljes kínálat'));
+  const tfText = getTimeframeDisplayLabel(state.builderTimeframe);
 
   if (count > 0) {
     dom.builderAvailableMatchesBadge.className = 'px-3 py-1.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-xs font-bold text-emerald-300';
@@ -289,15 +295,11 @@ function showBuilderAlertModal({ title, message, availableMatches = 0, allowTime
         </button>
       `;
     }
-    if (allowTimeframeSwitch && state.builderTimeframe === 'today') {
+    if (allowTimeframeSwitch && state.builderTimeframe !== '24h') {
       btnsHtml += `
         <button type="button" id="builderAlertSwitch24hBtn"
           class="h-9 px-3.5 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 font-bold text-xs transition cursor-pointer">
           Váltás 24 órára
-        </button>
-        <button type="button" id="builderAlertSwitch48hBtn"
-          class="h-9 px-3.5 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 border border-indigo-500/40 text-indigo-300 font-bold text-xs transition cursor-pointer">
-          Váltás 48 órára
         </button>
       `;
     }
@@ -325,15 +327,6 @@ function showBuilderAlertModal({ title, message, availableMatches = 0, allowTime
         await fetchBuilderCompetitions();
       });
     }
-    const switch48Btn = document.getElementById('builderAlertSwitch48hBtn');
-    if (switch48Btn) {
-      switch48Btn.addEventListener('click', async () => {
-        state.builderTimeframe = '48h';
-        if (dom.builderTimeframeSelect) dom.builderTimeframeSelect.value = '48h';
-        closeBuilderAlertModal();
-        await fetchBuilderCompetitions();
-      });
-    }
     const okBtn = document.getElementById('builderAlertOkBtn');
     if (okBtn) okBtn.addEventListener('click', closeBuilderAlertModal);
   }
@@ -348,13 +341,11 @@ function validateTipCountAgainstAvailable(showPopup = true) {
 
   if (requested > available) {
     if (showPopup) {
-      const tfLabel = state.builderTimeframe === 'today'
-        ? (state.builderRemainingToday?.label || 'a mai napra')
-        : (state.builderTimeframe === '24h' ? 'a következő 24 órára' : (state.builderTimeframe === '48h' ? 'a következő 48 órára' : 'a teljes kínálatban'));
+      const tfLabel = getTimeframeDisplayLabel(state.builderTimeframe);
       showBuilderAlertModal({
         title: 'Nincs ennyi meccs a kínálatban',
         message: available === 0
-          ? `A kiválasztott sportágakban és bajnokságokban jelenleg nincs elérhető mérkőzés (${tfLabel}). Válassz hosszabb időablakot vagy több bajnokságot!`
+          ? `A kiválasztott sportágakban és bajnokságokban jelenleg nincs elérhető mérkőzés (${tfLabel}). Válassz több bajnokságot vagy a 24 órás időablakot!`
           : `Jelenleg csak ${available} elérhető mérkőzés van (${tfLabel}) a kijelölt bajnokságokban, így nem tudunk ${requested} különböző tippet rakni a szelvényre.`,
         availableMatches: available,
         allowTimeframeSwitch: true
