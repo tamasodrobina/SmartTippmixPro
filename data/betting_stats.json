@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:49:48.460Z",
+  "updatedAt": "2026-12-08T15:04:09.390Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "1_astonvillaparissg_2026-12-08_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623174",
+      "eventName": "Aston Villa - Paris SG",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T21:00:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.37,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:04:09.390Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_astonvillaparissg_2026-12-08_dntetlennlattvisszajr_parissg",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623174",
+      "eventName": "Aston Villa - Paris SG",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T21:00:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Paris SG",
+      "odds": 1.43,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:04:09.390Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_astonvillaparissg_2026-12-08_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623174",
+      "eventName": "Aston Villa - Paris SG",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T21:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.38,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:04:09.390Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    }
+  ],
   "history": [
     {
       "id": "16_seattledallas_2026-12-08_leszpasszoltpassingtouchdownja_darnoldsam2",
@@ -14160,7 +14227,10 @@
     "1_vereszrivnelevyberegkijev_2026-12-07_1x2_levyberegkijev",
     "1_alvercamoreirense_2026-12-07_1x2_alverca",
     "1_radnickinisimtnovibelgrd_2026-12-07_1x2_imtnovibelgrd",
-    "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor"
+    "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor",
+    "1_astonvillaparissg_2026-12-08_mindktcsapatszerezglt_igen",
+    "1_astonvillaparissg_2026-12-08_dntetlennlattvisszajr_parissg",
+    "1_astonvillaparissg_2026-12-08_glszm2525_tbbmint25"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
