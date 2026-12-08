@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:53:29.499Z",
+  "updatedAt": "2026-12-08T15:53:38.296Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -281,21 +281,21 @@
       "categorySubName": "🌟 Bajnokok Ligája (BL)"
     },
     {
-      "id": "1_manchesterutdrbleipzig_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+      "id": "1_manchesterutdrbleipzig_2026-12-08_glszm3535_tbbmint35",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
       "eventId": "5623173",
       "eventName": "Manchester Utd. - RB Leipzig",
       "competitionName": "Nemzetközi klubcsapatok - BL",
       "eventDate": "2026-12-08T21:00:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
-      "outcomeName": "Igen és több, mint 2,5",
-      "odds": 1.33,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
+      "marketName": "Gólszám 3,5 (3.5)",
+      "outcomeName": "Több, mint 3,5",
+      "odds": 1.63,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:53:29.499Z",
+      "addedAt": "2026-12-08T15:53:38.296Z",
       "status": "pending",
       "categoryGroupKey": "ucl",
       "categoryGroupName": "Bajnokok Ligája (BL)",
@@ -314,10 +314,10 @@
       "outcomeName": "Több, mint 1,5",
       "odds": 1.73,
       "riskCategory": "medium",
-      "riskScore": 4,
+      "riskScore": 5,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:53:29.499Z",
+      "addedAt": "2026-12-08T15:53:38.296Z",
       "status": "pending",
       "categoryGroupKey": "ucl",
       "categoryGroupName": "Bajnokok Ligája (BL)",
@@ -336,10 +336,10 @@
       "outcomeName": "Több, mint 2,5",
       "odds": 1.35,
       "riskCategory": "low",
-      "riskScore": 3,
+      "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:53:29.499Z",
+      "addedAt": "2026-12-08T15:53:38.296Z",
       "status": "pending",
       "categoryGroupKey": "ucl",
       "categoryGroupName": "Bajnokok Ligája (BL)",
@@ -14435,7 +14435,7 @@
     "1_bayernmnchenslaviapraha_2026-12-08_1x2glszm2525_hazaistbb",
     "1_bayernmnchenslaviapraha_2026-12-08_mindktcsapatszerezglt_igen",
     "1_bayernmnchenslaviapraha_2026-12-08_szgletszm9595_tbbmint95",
-    "1_manchesterutdrbleipzig_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+    "1_manchesterutdrbleipzig_2026-12-08_glszm3535_tbbmint35",
     "1_manchesterutdrbleipzig_2026-12-08_vendgcsapatglszm1515_tbbmint15",
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25"
   ],
@@ -14648,7 +14648,8 @@
     "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart",
     "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
     "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem",
-    "1_bayernmnchenslaviapraha_2026-12-08_glszmok_24"
+    "1_bayernmnchenslaviapraha_2026-12-08_glszmok_24",
+    "1_manchesterutdrbleipzig_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25"
   ],
   "ticketHistory": [
     {
