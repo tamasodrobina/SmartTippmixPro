@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:20:35.606Z",
+  "updatedAt": "2026-12-08T17:16:48.791Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14800,6 +14800,115 @@
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_2009264808_3",
+      "createdAt": "2026-12-08T17:16:48.791Z",
+      "updatedAt": "2026-12-08T17:16:48.791Z",
+      "totalItemsCount": 3,
+      "betBuilderCount": 1,
+      "combinedOdds": 3.59,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Közepes",
+      "overallRiskScore": 5,
+      "overallVerdictTitle": "Klasszikus BL-támadó szelvény magas gól- és korrelációs potenciállal",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623178",
+          "eventName": "Barcelona - Manchester City",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+          "outcomeName": "Igen és Több, mint 2,5",
+          "odds": 1.47,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+              "outcomeName": "Igen és Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 65,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623172",
+          "eventName": "Bayern München - Slavia Praha",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (2 feltétel egy meccsen)",
+          "outcomeName": "Bayern München és Több, mint 2,5 + Több, mint 7,5",
+          "odds": 1.72,
+          "subSelections": [
+            {
+              "marketName": "1X2 + Gólszám 2,5 - Rendes játékidő",
+              "outcomeName": "Bayern München és Több, mint 2,5",
+              "status": "pending"
+            },
+            {
+              "marketName": "Szögletszám 7,5 - Rendes játékidő",
+              "outcomeName": "Több, mint 7,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623173",
+          "eventName": "Manchester Utd. - RB Leipzig",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+          "outcomeName": "Igen és Több, mint 2,5",
+          "odds": 1.42,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+              "outcomeName": "Igen és Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1088768809_9",
       "createdAt": "2026-12-08T15:09:52.201Z",
