@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:50:36.188Z",
+  "updatedAt": "2026-12-08T21:55:36.536Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14869,7 +14869,7 @@
             {
               "marketName": "Szögletszám 7,5 - Rendes játékidő",
               "outcomeName": "Több, mint 7,5",
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -14906,11 +14906,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:51:20.889Z",
           "replacement": null
         }
       ]
@@ -14943,23 +14943,23 @@
             {
               "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
               "outcomeName": "Igen",
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Gólszám 2,5 - Rendes játékidő",
               "outcomeName": "Több, mint 2,5",
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-3",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:51:20.899Z",
           "replacement": null
         },
         {
@@ -15008,23 +15008,23 @@
             {
               "marketName": "Gólszám 2,5 - Rendes játékidő",
               "outcomeName": "Több, mint 2,5",
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
               "outcomeName": "Igen",
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 66,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:51:33.897Z",
           "replacement": null
         },
         {
@@ -15050,11 +15050,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 64,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:51:48.891Z",
           "replacement": null
         },
         {
@@ -15080,11 +15080,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:52:34.596Z",
           "replacement": null
         },
         {
@@ -15110,11 +15110,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:53:26.799Z",
           "replacement": null
         },
         {
@@ -15140,11 +15140,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 48,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T21:53:26.991Z",
           "replacement": null
         },
         {
@@ -15200,11 +15200,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 57,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T21:55:27.503Z",
           "replacement": null
         }
       ]
@@ -15602,11 +15602,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T21:55:27.866Z",
           "replacement": null
         },
         {
@@ -17220,11 +17220,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Swansea otthon stabilabb teljesítményt nyújt, és a támadószekciójuk (Zan Vipotnik és Joseph Opoku vezetésével) folyamatosan gólveszélyt jelent. A Bolton idegenben sebezhetővé vált az utóbbi fordulókban.",
           "riskExplanation": "A Bolton kerete harcos, és ha korán gólt szereznek, nehézzé tehetik a mérkőzést a Swansea számára.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T21:55:28.435Z"
         },
         {
           "itemIndex": 3,
@@ -17353,11 +17353,11 @@
           "estimatedProbability": 73,
           "reasoning": "A Barcelona az utolsó 3 tétmérkőzésén lenyűgöző, meccsenkénti 26.0 kapura lövési és 11.7 kaput eltaláló lövési átlagot produkált. A Manchester City ugyanebben az időszakban meccsenként átlagosan 5.0 kaput eltaláló kísérletig jutott.",
           "riskExplanation": "Ha a Manchester City meglepően magas labdabirtoklással passzivitásba kényszeríti a Barcelonát, a kaput eltaláló lövések száma kiegyenlítődhet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T21:55:36.183Z"
         },
         {
           "itemIndex": 3,
@@ -17376,13 +17376,13 @@
               "marketName": "Döntetlennél a tét visszajár",
               "outcomeName": "Manchester Utd.",
               "odds": 1.51,
-              "status": "pending"
+              "status": "void"
             },
             {
               "marketName": "Lesz kiállítás?",
               "outcomeName": "Nem",
               "odds": 1.1,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -17391,11 +17391,11 @@
           "estimatedProbability": 71,
           "reasoning": "Mauricio Pochettino irányítása alatt az Old Traffordon a Manchester United javuló tendenciát mutat, míg a döntetlennél a tét visszajár (DNB) opció megfelelő biztonsági hálót nyújt. A piros lap elmaradása pedig stabilizálja a szorzót.",
           "riskExplanation": "Az United védelemben meglévő sérüléshulláma lehetőséget adhat az RB Leipzig gyors kontráira (Nusa, Nkunku).",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T21:55:36.536Z"
         }
       ]
     },
