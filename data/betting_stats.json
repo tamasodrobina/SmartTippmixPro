@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:09:52.202Z",
+  "updatedAt": "2026-12-08T15:15:16.689Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -147,6 +147,72 @@
       "categoryGroupName": "Bajnokok Ligája (BL)",
       "categorySubKey": "ucl",
       "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_wrexhamcharlton_2026-12-08_1x2_wrexham",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623163",
+      "eventName": "Wrexham - Charlton",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-08T20:45:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Wrexham",
+      "odds": 1.59,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:15:16.689Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
+    },
+    {
+      "id": "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623163",
+      "eventName": "Wrexham - Charlton",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-08T20:45:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.77,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:15:16.689Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
+    },
+    {
+      "id": "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623163",
+      "eventName": "Wrexham - Charlton",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-08T20:45:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.77,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T15:15:16.689Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
     }
   ],
   "history": [
@@ -14230,7 +14296,10 @@
     "1_pakhtakortractortabriz_2026-12-07_1x2_pakhtakor",
     "1_astonvillaparissg_2026-12-08_mindktcsapatszerezglt_igen",
     "1_astonvillaparissg_2026-12-08_dntetlennlattvisszajr_parissg",
-    "1_astonvillaparissg_2026-12-08_glszm2525_tbbmint25"
+    "1_astonvillaparissg_2026-12-08_glszm2525_tbbmint25",
+    "1_wrexhamcharlton_2026-12-08_1x2_wrexham",
+    "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
+    "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
