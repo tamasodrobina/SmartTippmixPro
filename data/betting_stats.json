@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:49:07.302Z",
+  "updatedAt": "2026-12-08T14:49:48.460Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -16320,6 +16320,127 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_118524953_3",
+      "createdAt": "2026-12-08T14:49:48.460Z",
+      "updatedAt": "2026-12-08T14:49:48.460Z",
+      "totalItemsCount": 3,
+      "combinedOdds": 3.65,
+      "combinedProbability": 39.4,
+      "avgRiskScore": 2.7,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "7h",
+        "minOdds": 1.3,
+        "maxOdds": 2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623171",
+          "eventName": "Villarreal - Sabah Masazir",
+          "eventDate": "2026-12-08T18:45:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Hazai csapat - Gólszám 2,5 (2.5): Több, mint 2,5 + Lesz kiállítás?: Nem",
+          "odds": 1.51,
+          "subSelections": [
+            {
+              "marketName": "Hazai csapat - Gólszám 2,5 (2.5)",
+              "outcomeName": "Több, mint 2,5",
+              "odds": 1.49,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz kiállítás?",
+              "outcomeName": "Nem",
+              "odds": 1.08,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 76,
+          "reasoning": "A Villarreal hazai pályán kimondottan hatékony támadójátékot mutat (utolsó 5 meccsükből 4-et megnyertek), míg a Sabah FK védelme nemzetközi szinten nagyon sebezhető, az utolsó BL-meccsein a Manchester Unitedtől és a Barcelonától is 4-4 gólt kapott.",
+          "riskExplanation": "Ha a Villarreal korán nagy előnyre tesz szert és a második félidőben visszavesz az intenzitásból, a 3. hazai találat elmaradhat.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623178",
+          "eventName": "Barcelona - Manchester City",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Melyik csapatnak lesz több kaput eltaláló gólszerzési kísérlete?",
+          "outcomeName": "Barcelona",
+          "odds": 1.55,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 73,
+          "reasoning": "A Barcelona az utolsó 3 tétmérkőzésén lenyűgöző, meccsenkénti 26.0 kapura lövési és 11.7 kaput eltaláló lövési átlagot produkált. A Manchester City ugyanebben az időszakban meccsenként átlagosan 5.0 kaput eltaláló kísérletig jutott.",
+          "riskExplanation": "Ha a Manchester City meglepően magas labdabirtoklással passzivitásba kényszeríti a Barcelonát, a kaput eltaláló lövések száma kiegyenlítődhet.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623173",
+          "eventName": "Manchester Utd. - RB Leipzig",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Döntetlennél a tét visszajár: Manchester Utd. + Lesz kiállítás?: Nem",
+          "odds": 1.56,
+          "subSelections": [
+            {
+              "marketName": "Döntetlennél a tét visszajár",
+              "outcomeName": "Manchester Utd.",
+              "odds": 1.51,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz kiállítás?",
+              "outcomeName": "Nem",
+              "odds": 1.1,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 71,
+          "reasoning": "Mauricio Pochettino irányítása alatt az Old Traffordon a Manchester United javuló tendenciát mutat, míg a döntetlennél a tét visszajár (DNB) opció megfelelő biztonsági hálót nyújt. A piros lap elmaradása pedig stabilizálja a szorzót.",
+          "riskExplanation": "Az United védelemben meglévő sérüléshulláma lehetőséget adhat az RB Leipzig gyors kontráira (Nusa, Nkunku).",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_621568974_4",
       "createdAt": "2026-12-07T13:44:58.032Z",
