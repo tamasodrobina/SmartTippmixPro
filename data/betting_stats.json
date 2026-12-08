@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:04:09.390Z",
+  "updatedAt": "2026-12-08T15:09:52.202Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14441,6 +14441,300 @@
     "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1088768809_9",
+      "createdAt": "2026-12-08T15:09:52.201Z",
+      "updatedAt": "2026-12-08T15:09:52.201Z",
+      "totalItemsCount": 9,
+      "betBuilderCount": 2,
+      "combinedOdds": 86.68,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Extrém magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas szorzójú, 9-es kötésű gólkiélezett akkumulátor komoly statisztikai alapokkal és 2-3 sebezhető láncszemmel",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623178",
+          "eventName": "Barcelona - Manchester City",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (2 feltétel egy meccsen)",
+          "outcomeName": "Igen + Több, mint 2,5",
+          "odds": 1.53,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            },
+            {
+              "marketName": "Gólszám 2,5 - Rendes játékidő",
+              "outcomeName": "Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623174",
+          "eventName": "Aston Villa - Paris SG",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2 - Szuper odds - Rendes játékidő",
+          "outcomeName": "Paris SG",
+          "odds": 2.04,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Szuper odds - Rendes játékidő",
+              "outcomeName": "Paris SG",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 48,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623173",
+          "eventName": "Manchester Utd. - RB Leipzig",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (2 feltétel egy meccsen)",
+          "outcomeName": "Több, mint 2,5 + Igen",
+          "odds": 1.5,
+          "subSelections": [
+            {
+              "marketName": "Gólszám 2,5 - Rendes játékidő",
+              "outcomeName": "Több, mint 2,5",
+              "status": "pending"
+            },
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 66,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623176",
+          "eventName": "Roma - Sporting CP",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.49,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 64,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - BL",
+          "eventId": "5623170",
+          "eventName": "AEK Athén - Galatasaray",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.51,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 6,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "5623153",
+          "eventName": "Blackburn - Norwich",
+          "eventDate": "2026-12-08T20:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.7,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 55,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 7,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "5623163",
+          "eventName": "Wrexham - Charlton",
+          "eventDate": "2026-12-08T20:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.88,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 48,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 8,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "5623158",
+          "eventName": "West Ham - Middlesbrough",
+          "eventDate": "2026-12-08T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.57,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 60,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 9,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "5623150",
+          "eventName": "QPR - Wolverhampton",
+          "eventDate": "2026-12-08T20:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.64,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 57,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1308103188_6",
       "createdAt": "2026-12-06T11:14:39.645Z",
