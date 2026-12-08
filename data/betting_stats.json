@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:15:16.689Z",
+  "updatedAt": "2026-12-08T15:16:35.993Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -163,7 +163,7 @@
       "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:15:16.689Z",
+      "addedAt": "2026-12-08T15:16:35.993Z",
       "status": "pending",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
@@ -171,21 +171,21 @@
       "categorySubName": "Angol Liga bajnokság"
     },
     {
-      "id": "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
+      "id": "1_wrexhamcharlton_2026-12-08_melyikcsapatszerziaz1glt1_wrexham",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
       "eventId": "5623163",
       "eventName": "Wrexham - Charlton",
       "competitionName": "Anglia - Angol Liga bajnokság",
       "eventDate": "2026-12-08T20:45:00+01:00",
-      "marketName": "Gólszám 2,5 (2.5)",
-      "outcomeName": "Kevesebb, mint 2,5",
-      "odds": 1.77,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
+      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
+      "outcomeName": "Wrexham",
+      "odds": 1.54,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:15:16.689Z",
+      "addedAt": "2026-12-08T15:16:35.993Z",
       "status": "pending",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
@@ -193,7 +193,7 @@
       "categorySubName": "Angol Liga bajnokság"
     },
     {
-      "id": "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem",
+      "id": "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
       "eventId": "5623163",
@@ -201,13 +201,13 @@
       "competitionName": "Anglia - Angol Liga bajnokság",
       "eventDate": "2026-12-08T20:45:00+01:00",
       "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Nem",
-      "odds": 1.77,
+      "outcomeName": "Igen",
+      "odds": 1.84,
       "riskCategory": "medium",
       "riskScore": 5,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-08T15:15:16.689Z",
+      "addedAt": "2026-12-08T15:16:35.993Z",
       "status": "pending",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
@@ -14298,8 +14298,8 @@
     "1_astonvillaparissg_2026-12-08_dntetlennlattvisszajr_parissg",
     "1_astonvillaparissg_2026-12-08_glszm2525_tbbmint25",
     "1_wrexhamcharlton_2026-12-08_1x2_wrexham",
-    "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
-    "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem"
+    "1_wrexhamcharlton_2026-12-08_melyikcsapatszerziaz1glt1_wrexham",
+    "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_igen"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -14507,7 +14507,9 @@
     "1_newcastlesunderland_2026-12-06_glszm2525_kevesebbmint25",
     "1_newcastlesunderland_2026-12-06_1x2_newcastle",
     "1_elversbergvfbstuttgart_2026-12-06_vendgcsapatglszm1515_tbbmint15",
-    "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart"
+    "1_elversbergvfbstuttgart_2026-12-06_1x2_vfbstuttgart",
+    "1_wrexhamcharlton_2026-12-08_glszm2525_kevesebbmint25",
+    "1_wrexhamcharlton_2026-12-08_mindktcsapatszerezglt_nem"
   ],
   "ticketHistory": [
     {
