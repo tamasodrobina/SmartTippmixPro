@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:04:46.799Z",
+  "updatedAt": "2026-12-08T22:16:51.450Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15181,11 +15181,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T22:12:07.247Z",
           "replacement": null
         },
         {
@@ -15615,9 +15615,9 @@
           "estimatedProbability": 60,
           "status": "won",
           "won": true,
-          "finalScore": null,
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-08T21:55:27.866Z",
+          "finalScore": "1-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T22:12:45.052Z",
           "replacement": null
         },
         {
@@ -17206,11 +17206,11 @@
           "estimatedProbability": 75,
           "reasoning": "A Roma hazai pályán a Stadio Olimpico gyepén kifejezetten magabiztos formát mutat, ráadásul Donyell Malen remek góllövő formában van (5 meccsen 5 gól). Gasperini együttese a továbbjutásért harcol, és a legutóbbi tétmeccsein domináns játékkal gyűjtötte be a győzelmeket.",
           "riskExplanation": "A Sporting CP kontratámadásai veszélyesek lehetnek, és Luis Suárez személyében hatékony góllövővel rendelkeznek, ami meglepetést okozhat, ha a Roma védelme kihagy.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-08T22:14:33.100Z"
         },
         {
           "itemIndex": 2,
@@ -17256,11 +17256,11 @@
           "estimatedProbability": 62,
           "reasoning": "A Napoli nehéz sorozatban van, de Massimiliano Allegri együttese számára ez a mérkőzés a kötelező győzelem kategóriájába tartozik a BL-ben. Kevin De Bruyne visszatérése a kezdőcsapatba jelentős minőségi javulást hoz a középpályán.",
           "riskExplanation": "Az FC Bruges formája hullámzó, de Nicolo Tresoldi révén képesek veszélyes ellentámadásokat vezetni, ami nyomást gyakorolhat a hazai védelemre.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-08T22:14:51.954Z"
         },
         {
           "itemIndex": 4,
@@ -17738,11 +17738,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Pathum Utd. történelmileg domináns a Prachuap ellen, az utolsó 11 találkozójukon veretlenek maradtak, ami statisztikailag rendkívül erős alapot ad a vendég pontszerzésnek.",
           "riskExplanation": "A thaiföldi bajnokságban gyakoriak a meglepetés eredmények, a hazai pálya és a klimatikus viszonyok nehezíthetik a vendégek dolgát.",
-          "status": "won",
-          "won": true,
+          "status": "pending",
+          "won": null,
           "finalScore": null,
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-07T13:59:17.889Z"
+          "verificationMethod": null,
+          "evaluatedAt": null
         }
       ]
     }
