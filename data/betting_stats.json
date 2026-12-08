@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:57:37.191Z",
+  "updatedAt": "2026-12-08T16:03:36.840Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -406,6 +406,72 @@
       "riskLevel": "Közepes",
       "source": "homepage_custom",
       "addedAt": "2026-12-08T15:57:37.191Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_villarrealsabahmasazir_2026-12-08_1x2glszm2525_hazaistbb",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623171",
+      "eventName": "Villarreal - Sabah Masazir",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T18:45:00+01:00",
+      "marketName": "1X2 + Gólszám 2,5 (2.5)",
+      "outcomeName": "Hazai és több",
+      "odds": 1.31,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T16:03:36.840Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_villarrealsabahmasazir_2026-12-08_lesz11es_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623171",
+      "eventName": "Villarreal - Sabah Masazir",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T18:45:00+01:00",
+      "marketName": "Lesz 11-es?",
+      "outcomeName": "Nem",
+      "odds": 1.45,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T16:03:36.840Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_villarrealsabahmasazir_2026-12-08_bntetlapszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5623171",
+      "eventName": "Villarreal - Sabah Masazir",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-08T18:45:00+01:00",
+      "marketName": "Büntetőlap-szám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.3,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-08T16:03:36.840Z",
       "status": "pending",
       "categoryGroupKey": "ucl",
       "categoryGroupName": "Bajnokok Ligája (BL)",
@@ -14506,7 +14572,10 @@
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25",
     "1_barcelonamanchestercity_2026-12-08_1x2_barcelona",
     "1_barcelonamanchestercity_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25",
-    "1_barcelonamanchestercity_2026-12-08_bntetlapszm3535_tbbmint35"
+    "1_barcelonamanchestercity_2026-12-08_bntetlapszm3535_tbbmint35",
+    "1_villarrealsabahmasazir_2026-12-08_1x2glszm2525_hazaistbb",
+    "1_villarrealsabahmasazir_2026-12-08_lesz11es_nem",
+    "1_villarrealsabahmasazir_2026-12-08_bntetlapszm2525_tbbmint25"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -14720,7 +14789,8 @@
     "1_bayernmnchenslaviapraha_2026-12-08_glszmok_24",
     "1_manchesterutdrbleipzig_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25",
     "1_barcelonamanchestercity_2026-12-08_lesz11es_nem",
-    "1_barcelonamanchestercity_2026-12-08_bntetlapszm2525_tbbmint25"
+    "1_barcelonamanchestercity_2026-12-08_bntetlapszm2525_tbbmint25",
+    "1_villarrealsabahmasazir_2026-12-08_lesszm3535_kevesebbmint35"
   ],
   "ticketHistory": [
     {
