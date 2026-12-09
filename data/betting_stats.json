@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:16:51.450Z",
+  "updatedAt": "2026-12-09T14:24:22.000Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -17281,11 +17281,11 @@
           "estimatedProbability": 65,
           "reasoning": "A Barcelona és a Manchester City rangadója igazi gólzáporos összecsapásnak ígérkezik a Camp Nouban. A hazaiaknál Raphinha és Lamine Yamal remekel, míg a City oldalán Erling Haaland bármikor képes eldönteni egy meccset. A kétesély kombinálása a gólzáporral rendkívül biztonságos fedezetet nyújt.",
           "riskExplanation": "A Manchester City idegenbeli döntetlen-sorozata és a Barcelona kirobbanó formája miatt a kimenetel nyitott lehet, így a tiszta hazai győzelem kockázatosabb lenne.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_score_combo",
+          "evaluatedAt": "2026-12-09T14:23:59.193Z"
         }
       ]
     },
