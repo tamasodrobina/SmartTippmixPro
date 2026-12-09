@@ -1758,30 +1758,43 @@ export async function fetchTippmixOfficialResults(sportId = 1, dateStr) {
   }
 
   try {
-    const res = await fetch(TIPPMIX_RESULTS_URL, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'Origin': 'https://www.tippmix.hu',
-        'Referer': 'https://www.tippmix.hu/eredmenyek',
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-      },
-      body: JSON.stringify({
-        sportId: Number(sportId) || 1,
-        pageSize: 100,
-        page: 1,
-        date: dateKey
-      })
-    });
+    const allEvents = [];
+    const seenIds = new Set();
+    const MAX_PAGES = 6;
 
-    if (!res.ok) {
-      return [];
+    for (let page = 1; page <= MAX_PAGES; page++) {
+      const res = await fetch(TIPPMIX_RESULTS_URL, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Origin': 'https://www.tippmix.hu',
+          'Referer': 'https://www.tippmix.hu/eredmenyek',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+        },
+        body: JSON.stringify({
+          sportId: Number(sportId) || 1,
+          pageSize: 100,
+          page,
+          date: dateKey
+        })
+      });
+
+      if (!res.ok) break;
+
+      const json = await res.json();
+      const events = Array.isArray(json?.events) ? json.events : [];
+      for (const ev of events) {
+        const idKey = ev?.id != null ? String(ev.id) : null;
+        if (idKey && seenIds.has(idKey)) continue;
+        if (idKey) seenIds.add(idKey);
+        allEvents.push(ev);
+      }
+
+      if (events.length < 100) break;
     }
 
-    const json = await res.json();
-    const events = Array.isArray(json?.events) ? json.events : [];
-    resultsCache.set(cacheKey, { data: events, ts: now });
-    return events;
+    resultsCache.set(cacheKey, { data: allEvents, ts: now });
+    return allEvents;
   } catch (err) {
     console.warn(`⚠️ Tippmix results lekérési hiba (${sportId}, ${dateKey}):`, err.message);
     return [];
