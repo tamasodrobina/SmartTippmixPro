@@ -2321,6 +2321,54 @@ async function findOfficialSettledMatchForBet(betObj) {
   return candidates;
 }
 
+function evaluateOutcomePhraseFromScore(phrase = '', eventName = '', p1, p2) {
+  if (typeof p1 !== 'number' || typeof p2 !== 'number' || isNaN(p1) || isNaN(p2)) return null;
+  const raw = String(phrase || '').trim();
+  const low = raw.toLowerCase();
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const teams = String(eventName || '').split(/\s*-\s*/).map(t => t.trim()).filter(Boolean);
+  const homeNorm = teams[0] ? norm(teams[0]) : '';
+  const awayNorm = teams[1] ? norm(teams[1]) : '';
+  const phraseNorm = norm(raw);
+  const totalGoals = p1 + p2;
+
+  // 1. Gólszám (pl. "Több mint 1.5 gól", "Több, mint 2,5", "Kevesebb mint 3.5 gól")
+  const overMatch = low.match(/több[,\s]+mint\s*(\d+(?:[.,]\d+)?)/i);
+  if (overMatch && (!low.includes('szöglet') && !low.includes('lap') && !low.includes('lövés') && !low.includes('hazai') && !low.includes('vendég'))) {
+    const line = parseFloat(overMatch[1].replace(',', '.'));
+    if (!isNaN(line)) return totalGoals > line;
+  }
+  const underMatch = low.match(/kevesebb[,\s]+mint\s*(\d+(?:[.,]\d+)?)/i);
+  if (underMatch && (!low.includes('szöglet') && !low.includes('lap') && !low.includes('lövés') && !low.includes('hazai') && !low.includes('vendég'))) {
+    const line = parseFloat(underMatch[1].replace(',', '.'));
+    if (!isNaN(line)) return totalGoals < line;
+  }
+
+  // 2. Mindkét csapat szerez gólt (BTTS)
+  if (/mindkét\s+csapat\s+szerez\s+gólt|btts/i.test(low)) {
+    if (/\bnem\b/i.test(low)) return !(p1 > 0 && p2 > 0);
+    return p1 > 0 && p2 > 0;
+  }
+
+  // 3. Kétesély (1X, X2, 12, "Csapat győzelem vagy Döntetlen")
+  if (/\bvagy\s+döntetlen\b|\b1x\b|\bx2\b/i.test(low)) {
+    if (/\b1x\b/i.test(low) || (homeNorm && phraseNorm.includes(homeNorm))) return p1 >= p2;
+    if (/\bx2\b/i.test(low) || (awayNorm && phraseNorm.includes(awayNorm))) return p2 >= p1;
+  }
+  if (/\b12\b/i.test(low)) return p1 !== p2;
+
+  // 4. Sima 1X2 ("Döntetlen", "Barcelona győzelem", stb.)
+  if (/^döntetlen$/i.test(low)) return p1 === p2;
+  if (homeNorm && (phraseNorm === homeNorm || (phraseNorm.includes(homeNorm) && /győzel|nyer/.test(low)))) {
+    return p1 > p2;
+  }
+  if (awayNorm && (phraseNorm === awayNorm || (phraseNorm.includes(awayNorm) && /győzel|nyer/.test(low)))) {
+    return p2 > p1;
+  }
+
+  return null;
+}
+
 async function evaluateTicketBetObject(betObj) {
   if (!betObj || betObj.status === 'won' || betObj.status === 'lost' || betObj.status === 'void') {
     return false;
@@ -2388,6 +2436,49 @@ async function evaluateTicketBetObject(betObj) {
     }
 
     return false;
+  }
+
+  // Fallback szöveges Fogadáskészítő (Kombi) esetén, ha üres maradt a subSelections (pl. "A + B")
+  if (!isBB && (/fogadáskészítő|kombi/i.test(String(betObj.marketName || '')) || String(betObj.outcomeName || '').includes(' + '))) {
+    const parts = String(betObj.outcomeName || '').split(/\s*\+\s*/).map(p => p.trim()).filter(Boolean);
+    const ft = candidates.find(c => c?.ev?.fulltimeScore && typeof c.ev.fulltimeScore.participant1Score === 'number')?.ev?.fulltimeScore;
+    if (parts.length >= 2 && ft) {
+      const p1 = Number(ft.participant1Score);
+      const p2 = Number(ft.participant2Score);
+      const scoreStr = `${p1}-${p2}`;
+      const legResults = parts.map(part => {
+        const scoreEval = evaluateOutcomePhraseFromScore(part, betObj.eventName, p1, p2);
+        if (scoreEval !== null) return scoreEval;
+        // Ha "Piac: Kimenetel" formájú, próbáljuk hivatalos piacon is
+        const colonIdx = part.indexOf(':');
+        if (colonIdx > 0) {
+          const mPart = part.slice(0, colonIdx).trim();
+          const oPart = part.slice(colonIdx + 1).trim();
+          for (const cand of candidates) {
+            const r = tryMatchOfficialSingleMarket(cand.ev, mPart, oPart);
+            if (r) return r.won;
+          }
+        }
+        return null;
+      });
+
+      if (legResults.some(r => r === false)) {
+        betObj.status = 'lost';
+        betObj.won = false;
+        betObj.finalScore = scoreStr;
+        betObj.verificationMethod = 'tippmixpro_score_combo';
+        betObj.evaluatedAt = new Date().toISOString();
+        return true;
+      }
+      if (legResults.every(r => r === true)) {
+        betObj.status = 'won';
+        betObj.won = true;
+        betObj.finalScore = scoreStr;
+        betObj.verificationMethod = 'tippmixpro_score_combo';
+        betObj.evaluatedAt = new Date().toISOString();
+        return true;
+      }
+    }
   }
 
   // Egyszeres (sima) fogadás kiértékelése

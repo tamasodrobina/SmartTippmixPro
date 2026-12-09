@@ -959,9 +959,31 @@ export function initTicketBuilderControls() {
   // Statisztika frissítés & napló lenyitás
   if (dom.refreshBuilderStatsBtn) {
     dom.refreshBuilderStatsBtn.addEventListener('click', async () => {
-      dom.refreshBuilderStatsBtn.disabled = true;
-      await loadBuilderStats(true);
-      dom.refreshBuilderStatsBtn.disabled = false;
+      const btn = dom.refreshBuilderStatsBtn;
+      const originalHtml = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = `<span class="inline-block w-3 h-3 border-2 border-cyan-300 border-t-transparent rounded-full animate-spin"></span><span>Kiértékelés...</span>`;
+      try {
+        const res = await fetch('/api/builder/stats?refresh=1');
+        const data = await parseJsonResponse(res);
+        if (data.ok) {
+          renderBuilderStats(data);
+          const pendingLegs = Number(data.summary?.pendingLegs) || 0;
+          btn.classList.add('border-emerald-500/50', 'text-emerald-300');
+          btn.innerHTML = `<span>✅</span><span>Frissítve${pendingLegs > 0 ? ` (${pendingLegs} függő)` : ''}</span>`;
+        } else {
+          throw new Error(data.error || 'Sikertelen frissítés');
+        }
+      } catch (err) {
+        btn.classList.add('border-rose-500/50', 'text-rose-300');
+        btn.innerHTML = `<span>⚠️</span><span>Hiba a frissítéskor</span>`;
+      } finally {
+        setTimeout(() => {
+          btn.disabled = false;
+          btn.classList.remove('border-emerald-500/50', 'text-emerald-300', 'border-rose-500/50', 'text-rose-300');
+          btn.innerHTML = originalHtml;
+        }, 2500);
+      }
     });
   }
   if (dom.toggleBuilderHistoryBtn && dom.builderHistoryLogPanel) {

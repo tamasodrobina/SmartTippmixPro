@@ -4173,6 +4173,17 @@ function validateAndSnapBuilderTip(rawTip, eventPool = [], minOdds = 1.30, maxOd
     }
   }
 
+  // Ha az AI Fogadáskészítő (Kombi) tippet próbált összerakni, CSAK akkor fogadjuk el,
+  // ha ténylegesen legalább 2 valós TippmixPro lábra illeszkedett (ne maradjon üres subSelections!)
+  const looksLikeKombi = Boolean(
+    rawTip.isBetBuilder ||
+    /fogadáskészítő|kombi|bet\s*builder/i.test(String(rawTip.marketName || '')) ||
+    (Array.isArray(rawTip.subSelections) && rawTip.subSelections.length > 0)
+  );
+  if (looksLikeKombi) {
+    return null;
+  }
+
   // Sima 1-piacos tipp hivatalos piacokra pattintása (helyben módosít!)
   const tipCopy = { ...rawTip };
   snapTipsToOfficialMarkets([tipCopy], [ev]);
