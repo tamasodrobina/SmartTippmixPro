@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:25:49.898Z",
+  "updatedAt": "2026-12-09T15:06:50.191Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "1_southamptonburnley_2026-12-09_1x2_southampton",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624052",
+      "eventName": "Southampton - Burnley",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "1X2",
+      "outcomeName": "Southampton",
+      "odds": 1.49,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:06:50.190Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
+    },
+    {
+      "id": "1_southamptonburnley_2026-12-09_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624052",
+      "eventName": "Southampton - Burnley",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.47,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:06:50.191Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
+    },
+    {
+      "id": "1_southamptonburnley_2026-12-09_1flidhazaicsapatglszm055_tbbmint05",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624052",
+      "eventName": "Southampton - Burnley",
+      "competitionName": "Anglia - Angol Liga bajnokság",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "1. félidő - Hazai csapat - Gólszám 0,5 (.5)",
+      "outcomeName": "Több, mint 0,5",
+      "odds": 1.53,
+      "riskCategory": "medium",
+      "riskScore": 6,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:06:50.191Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_bajnokság",
+      "categorySubName": "Angol Liga bajnokság"
+    }
+  ],
   "history": [
     {
       "id": "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm4545_kevesebbmint45",
@@ -14592,7 +14659,10 @@
     "1_bayernmnchenslaviapraha_2026-12-08_szgletszm8585_tbbmint85",
     "1_manchesterutdrbleipzig_2026-12-08_mindktcsapatszerezgltglszm2525_igenstbbmint25",
     "1_manchesterutdrbleipzig_2026-12-08_szgletszm7575_tbbmint75",
-    "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm4545_kevesebbmint45"
+    "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm4545_kevesebbmint45",
+    "1_southamptonburnley_2026-12-09_1x2_southampton",
+    "1_southamptonburnley_2026-12-09_glszm2525_tbbmint25",
+    "1_southamptonburnley_2026-12-09_1flidhazaicsapatglszm055_tbbmint05"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
