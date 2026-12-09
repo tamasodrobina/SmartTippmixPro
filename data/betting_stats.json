@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:11:08.278Z",
+  "updatedAt": "2026-12-09T22:30:38.654Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -14996,11 +14996,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 58,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-4",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:28:58.409Z",
           "replacement": null
         },
         {
@@ -15026,11 +15026,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 65,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:29:49.033Z",
           "replacement": null
         },
         {
@@ -15056,11 +15056,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:00.914Z",
           "replacement": null
         },
         {
@@ -15086,11 +15086,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 52,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:02.425Z",
           "replacement": null
         },
         {
@@ -15116,11 +15116,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:02.747Z",
           "replacement": null
         }
       ]
@@ -15160,11 +15160,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 63,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-4",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:03.083Z",
           "replacement": null
         },
         {
@@ -15190,11 +15190,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:05.990Z",
           "replacement": null
         },
         {
@@ -15220,11 +15220,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:06.327Z",
           "replacement": null
         },
         {
@@ -15250,11 +15250,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T22:30:06.657Z",
           "replacement": null
         }
       ]
@@ -18184,7 +18184,7 @@
           "won": true,
           "finalScore": "1-1",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-09T15:28:43.276Z"
+          "evaluatedAt": "2026-12-09T22:30:38.654Z"
         }
       ]
     }
