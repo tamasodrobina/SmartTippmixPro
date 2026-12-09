@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:06:50.191Z",
+  "updatedAt": "2026-12-09T15:15:06.877Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -147,6 +147,72 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_angol_liga_bajnokság",
       "categorySubName": "Angol Liga bajnokság"
+    },
+    {
+      "id": "1_vfbstuttgartlille_2026-12-09_dntetlennlattvisszajr_vfbstuttgart",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624059",
+      "eventName": "VfB Stuttgart - Lille",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "VfB Stuttgart",
+      "odds": 1.49,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:15:06.877Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_vfbstuttgartlille_2026-12-09_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624059",
+      "eventName": "VfB Stuttgart - Lille",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.38,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:15:06.877Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5624059",
+      "eventName": "VfB Stuttgart - Lille",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "marketName": "Melyik csapat végzi el több szögletet?",
+      "outcomeName": "VfB Stuttgart",
+      "odds": 1.43,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-09T15:15:06.877Z",
+      "status": "pending",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
     }
   ],
   "history": [
@@ -14662,7 +14728,10 @@
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm4545_kevesebbmint45",
     "1_southamptonburnley_2026-12-09_1x2_southampton",
     "1_southamptonburnley_2026-12-09_glszm2525_tbbmint25",
-    "1_southamptonburnley_2026-12-09_1flidhazaicsapatglszm055_tbbmint05"
+    "1_southamptonburnley_2026-12-09_1flidhazaicsapatglszm055_tbbmint05",
+    "1_vfbstuttgartlille_2026-12-09_dntetlennlattvisszajr_vfbstuttgart",
+    "1_vfbstuttgartlille_2026-12-09_glszm2525_tbbmint25",
+    "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
