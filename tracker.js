@@ -2267,12 +2267,36 @@ async function findOfficialSettledMatchForBet(betObj) {
     addDate(new Date(nowMs - daysAgo * 24 * 3600 * 1000).toISOString().slice(0, 10));
   }
 
+  const STOP_TOKENS = new Set(['fc', 'sc', 'cf', 'ac', 'fk', 'sk', 'bk', 'utd', 'united', 'city', 'club', 'sport', 'athletic', 'atletico', 'real', 'inter', 'dinamo', 'dynamo', 'lokomotiv', 'spartak', 'pt', 'bg', 'as', 'us', 'ss', 'cd', 'ud', 'rc', 'sv', 'bv', 'vfb', 'vfl', 'tsg', 'fsv', 'rb', 'afc', 'cfc']);
+  const teamCoreTokens = (teamStr) => {
+    const words = String(teamStr || '')
+      .toLowerCase()
+      .replace(/\butd\.?\b/g, 'united')
+      .replace(/[^a-z0-9\u00C0-\u017F\s]/g, ' ')
+      .split(/\s+/)
+      .filter(w => w.length >= 3);
+    const core = words.filter(w => !STOP_TOKENS.has(w) && w.length >= 4);
+    return core.length > 0 ? core : words;
+  };
+
   const matchesTeamNames = (candidateName) => {
     const cNorm = norm(candidateName);
     if (!cNorm || !targetEventNorm) return false;
     if (cNorm === targetEventNorm || cNorm.includes(targetEventNorm) || targetEventNorm.includes(cNorm)) return true;
-    const parts = String(betObj.eventName || '').split(/\s*-\s*/).map(p => norm(p)).filter(p => p.length >= 3);
+
+    const rawTeams = String(betObj.eventName || '').split(/\s*-\s*/).map(t => t.trim()).filter(Boolean);
+    const parts = rawTeams.map(p => norm(p)).filter(p => p.length >= 3);
     if (parts.length >= 2 && parts.every(p => cNorm.includes(p))) return true;
+
+    // Kulcsszó alapú csapatnév-egyeztetés (pl. "Prachuap - Pathum Utd." vs. "PT Prachuap FC - BG Pathum United")
+    if (rawTeams.length >= 2) {
+      const cExpanded = norm(String(candidateName || '').toLowerCase().replace(/\butd\.?\b/g, 'united'));
+      const t1Tokens = teamCoreTokens(rawTeams[0]);
+      const t2Tokens = teamCoreTokens(rawTeams[1]);
+      const t1Match = t1Tokens.length > 0 && t1Tokens.some(tok => cExpanded.includes(norm(tok)));
+      const t2Match = t2Tokens.length > 0 && t2Tokens.some(tok => cExpanded.includes(norm(tok)));
+      if (t1Match && t2Match) return true;
+    }
     return false;
   };
 
