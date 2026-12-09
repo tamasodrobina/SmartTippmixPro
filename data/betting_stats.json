@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:27:59.525Z",
+  "updatedAt": "2026-12-09T15:28:43.277Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18011,11 +18011,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Pathum Utd. történelmileg domináns a Prachuap ellen, az utolsó 11 találkozójukon veretlenek maradtak, ami statisztikailag rendkívül erős alapot ad a vendég pontszerzésnek.",
           "riskExplanation": "A thaiföldi bajnokságban gyakoriak a meglepetés eredmények, a hazai pálya és a klimatikus viszonyok nehezíthetik a vendégek dolgát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-09T15:28:43.276Z"
         }
       ]
     }
