@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-10T11:55:00.688Z",
+  "updatedAt": "2026-12-10T12:07:16.412Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 461,
-      "won": 273,
+      "totalChecked": 462,
+      "won": 274,
       "lost": 188,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 230,
-          "won": 137,
+          "totalChecked": 231,
+          "won": 138,
           "lost": 93,
           "winRate": 60
         },
@@ -83,28 +83,6 @@
   },
   "pendingTips": [
     {
-      "id": "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5624059",
-      "eventName": "VfB Stuttgart - Lille",
-      "competitionName": "Nemzetközi klubcsapatok - BL",
-      "eventDate": "2026-12-09T21:00:00+01:00",
-      "marketName": "Melyik csapat végzi el több szögletet?",
-      "outcomeName": "VfB Stuttgart",
-      "odds": 1.43,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-09T15:15:06.877Z",
-      "status": "pending",
-      "categoryGroupKey": "ucl",
-      "categoryGroupName": "Bajnokok Ligája (BL)",
-      "categorySubKey": "ucl",
-      "categorySubName": "🌟 Bajnokok Ligája (BL)"
-    },
-    {
       "id": "16_newenglandminnesota_2026-12-11_amrkzsgyztese_minnesota",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -172,6 +150,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "VfB Stuttgart - Lille",
+      "eventDate": "2026-12-09T21:00:00+01:00",
+      "competitionName": "Nemzetközi klubcsapatok - BL",
+      "marketName": "Melyik csapat végzi el több szögletet?",
+      "outcomeName": "VfB Stuttgart",
+      "odds": 1.43,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "0-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-10T12:07:11.727Z",
+      "status": "won",
+      "categoryGroupKey": "ucl",
+      "categoryGroupName": "Bajnokok Ligája (BL)",
+      "categorySubKey": "ucl",
+      "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
     {
       "id": "1_vfbstuttgartlille_2026-12-09_glszm2525_tbbmint25",
       "sportId": 1,
@@ -17680,6 +17681,139 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_2016347261_4",
+      "createdAt": "2026-12-10T12:07:16.412Z",
+      "updatedAt": "2026-12-10T12:07:16.412Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 8.08,
+      "combinedProbability": 20.8,
+      "avgRiskScore": 2.8,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "11h",
+        "minOdds": 1.5,
+        "maxOdds": 2.3,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633058",
+          "eventName": "Hapoel Beer Sheva - Juventus",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Juventus + Szögletszám 8,5 (8.5): Több, mint 8,5",
+          "odds": 1.62,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Juventus",
+              "odds": 1.19,
+              "status": "pending"
+            },
+            {
+              "marketName": "Szögletszám 8,5 (8.5)",
+              "outcomeName": "Több, mint 8,5",
+              "odds": 1.51,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A torinói óriás kerete lényegesen erősebb, Nick Woltemade és Randal Kolo Muani vezetésével folyamatosan uralják a mérkőzéseiket, míg a hazaiak védelme sebezhető a pontrúgások és a szélsőjáték terén, ami garantálja a szögleteket is.",
+          "riskExplanation": "A Juventus rotálhat a sűrű menetrend miatt, ami átmenetileg tompíthatja a támadójátékuk élét.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633046",
+          "eventName": "Jagiellonia Bialystok - Crystal Palace",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Crystal Palace",
+          "odds": 1.59,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 68,
+          "reasoning": "A Crystal Palace az Európa Ligában stabilabb formát mutat, és a keret minősége (többek között Yéremy Pino és Jørgen Strand Larsen révén) jelentősen felülmúlja a lengyel Jagiellonia Bialystok együttesét, amelynek utolsó mérkőzésein a támadójáték és a kapura lövési hatékonyság is elmarad a nemzetközi szinttől.",
+          "riskExplanation": "Az idegenbeli környezet és a lengyel csapat védekezési fegyelmezettsége okozhat nehézségeket a mérkőzés elején.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633045",
+          "eventName": "Omonia Nicosia - Celtic",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Celtic",
+          "odds": 1.96,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 60,
+          "reasoning": "A Celtic az utolsó öt tétmérkőzéséből négyet megnyert, remek formában van, míg az Omonia Nicosia az Európa Ligában zsinórban három vereséget szenvedett el, miután gyengébben teljesít a csoportkör sűrűjében. A skót csapat kerete minőségibb, a támadószekciót vezérlő Camilo Durán (5 meccsen 4 gól) kiemelkedő formát mutat, így idegenben is esélyesek a győzelemre.",
+          "riskExplanation": "Az Omonia Nicosia hazai pályán korábban megverte a Celta Vigót és a Celjét, ami figyelmeztető jel lehet, ráadásul a ciprusi klíma és a helyi környezet nehezítheti a skótok dolgát.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633054",
+          "eventName": "Levszki Szófia - Lilleström",
+          "eventDate": "2026-12-10T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Levszki Szófia",
+          "odds": 1.6,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 68,
+          "reasoning": "A Levszki Szófia hazai környezetben a Vaszil Levszki Nemzeti Stadionban lép pályára a Lilleström ellen. A nemzetközi szakértők és a statisztikai előrejelzések alapján a bolgár csapat esélyesebb a győzelemre, a Lilleström ráadásul idegenbeli mérkőzésein és fellebbezési ügyei után sincsen a legjobb formában. Az 1.60-as odds kiváló értéket és biztonságot képvisel a lecserélt tippet helyettesítő szelvényen.",
+          "riskExplanation": "A nemzetközi kupameccsek csoportkörének vagy kieséses szakaszának sajátosságai miatt a vendégek esetlegesen mély védekezésre rendezkedhetnek be, ami nehezítheti a vezetést jelentő gól megszerzését.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_1862504476_4",
       "createdAt": "2026-12-10T08:39:57.089Z",
