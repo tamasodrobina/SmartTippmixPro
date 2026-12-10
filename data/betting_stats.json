@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:13:27.128Z",
+  "updatedAt": "2026-12-10T13:13:50.925Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15034,11 +15034,11 @@
     {
       "ticketId": "tkt_724806444_5",
       "createdAt": "2026-12-10T12:52:54.023Z",
-      "updatedAt": "2026-12-10T13:13:27.128Z",
+      "updatedAt": "2026-12-10T13:13:50.925Z",
       "totalItemsCount": 5,
       "betBuilderCount": 0,
       "combinedOdds": 10.3,
-      "newCombinedOdds": 7.71,
+      "newCombinedOdds": 8.45,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Magas szorzójú, gólgazdag EL-kombináció jelentős varianciával",
@@ -15071,7 +15071,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Nemzetközi klubcsapatok - EL",
+            "eventId": "5633039",
+            "eventName": "Lech Poznan - FTC",
+            "eventDate": "2026-12-10T21:00:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Döntetlennél a tét visszajár",
+            "outcomeName": "FTC",
+            "odds": 1.71,
+            "riskCategory": "medium",
+            "riskScore": 5,
+            "riskLevel": "Közepes",
+            "estimatedProbability": 66,
+            "whySafer": "A 'mindkét csapat szerez gólt' piac helyett az FTC DNB (Döntetlennél a tét visszajár) opcióját választottuk. Ha az FTC stabil védekezése lehozza a meccset, vagy nyernek, a tippunk nyerő, döntetlennél pedig visszakapjuk a pénzünket.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 2,
@@ -15176,7 +15197,7 @@
             "riskScore": 3,
             "riskLevel": "Alacsony",
             "estimatedProbability": 75,
-            "whySafer": "A sima vendéggyőzelem helyett biztosítékot kaptunk arra, hogy X esetén visszakapjuk a tétet, így a Jagiellonia mély védekezése miatti iksz-veszélyt teljesen semlegesítettük.",
+            "whySafer": "A sima vendéggyőzelem kockázatát teljesen semlegesítettük azzal, hogy döntetlen esetén a tét visszajár, így a Crystal Palace jobb minősége továbbra is fizethet, de egy iksz nem viszi el a tippet.",
             "status": "pending",
             "won": null,
             "finalScore": null,
