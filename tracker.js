@@ -1877,6 +1877,51 @@ function applyEvaluationResult(tip, verificationResult) {
   }
 }
 
+function findFuzzySettledMarket(matchedEv, marketName = '', outcomeName = '') {
+  if (!matchedEv || !Array.isArray(matchedEv.markets)) return null;
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9\u00C0-\u017F]/g, '');
+  const targetOutNorm = norm(outcomeName);
+  if (!targetOutNorm) return null;
+
+  const tokenize = s => String(s || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\u00C0-\u017F\s]/g, ' ')
+    .split(/\s+/)
+    .filter(w => w.length >= 3);
+
+  const hasPeriod = s => /1\.\s*félidő|2\.\s*félidő|első\s+félidő|második\s+félidő|első\s+szöglet|első\s+gól|utolsó\s+gól/i.test(String(s || ''));
+  const targetPeriod = hasPeriod(marketName);
+  const targetTokens = tokenize(marketName);
+  if (targetTokens.length < 2) return null;
+
+  let best = null;
+  let bestScore = 0;
+
+  for (const m of matchedEv.markets) {
+    if (!Array.isArray(m.outcomes)) continue;
+    if (hasPeriod(m.name) !== targetPeriod) continue;
+    const out = m.outcomes.find(o => norm(o.name) === targetOutNorm && (o.result === 'winner' || o.result === 'loser' || o.result === 'void'));
+    if (!out) continue;
+
+    const mTokens = tokenize(m.name);
+    if (mTokens.length === 0) continue;
+
+    let matches = 0;
+    for (const tt of targetTokens) {
+      if (mTokens.some(mt => mt === tt || (mt.length >= 4 && tt.length >= 4 && mt.slice(0, 4) === tt.slice(0, 4)))) {
+        matches++;
+      }
+    }
+    const ratio = matches / Math.max(targetTokens.length, mTokens.length);
+    if (ratio >= 0.72 && ratio > bestScore) {
+      bestScore = ratio;
+      best = { market: m, outcome: out };
+    }
+  }
+
+  return best;
+}
+
 export async function evaluatePendingTips(fetchEventDetailsFn, callGeminiFn) {
   if (isEvaluating) return;
   if (!Array.isArray(state.pendingTips) || state.pendingTips.length === 0) return;
@@ -1978,6 +2023,15 @@ export async function evaluatePendingTips(fetchEventDetailsFn, callGeminiFn) {
         if (outLower.startsWith('több, mint') || outLower.startsWith('kevesebb, mint')) {
           const dirPrefix = outLower.startsWith('több, mint') ? 'több, mint' : 'kevesebb, mint';
           outcome = market.outcomes.find(o => String(o.name || '').toLowerCase().startsWith(dirPrefix));
+        }
+      }
+
+      // Fallback D: Kis ragozási / szóalakbeli eltérés a piacnévben (pl. "végzi el" vs. "végez el")
+      if (!outcome) {
+        const fuzzy = findFuzzySettledMarket(matchedEv, tip.marketName, tip.outcomeName);
+        if (fuzzy) {
+          market = fuzzy.market;
+          outcome = fuzzy.outcome;
         }
       }
 
@@ -2245,6 +2299,14 @@ function tryMatchOfficialSingleMarket(matchedEv, marketName, outcomeName) {
     if (outLower.startsWith('több, mint') || outLower.startsWith('kevesebb, mint')) {
       const dirPrefix = outLower.startsWith('több, mint') ? 'több, mint' : 'kevesebb, mint';
       outcome = market.outcomes.find(o => String(o.name || '').toLowerCase().startsWith(dirPrefix));
+    }
+  }
+
+  if (!outcome) {
+    const fuzzy = findFuzzySettledMarket(matchedEv, marketName, outcomeName);
+    if (fuzzy) {
+      market = fuzzy.market;
+      outcome = fuzzy.outcome;
     }
   }
 
