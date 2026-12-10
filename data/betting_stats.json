@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:39:57.090Z",
+  "updatedAt": "2026-12-10T11:55:00.688Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -103,6 +103,72 @@
       "categoryGroupName": "Bajnokok Ligája (BL)",
       "categorySubKey": "ucl",
       "categorySubName": "🌟 Bajnokok Ligája (BL)"
+    },
+    {
+      "id": "16_newenglandminnesota_2026-12-11_amrkzsgyztese_minnesota",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5633247",
+      "eventName": "New England - Minnesota",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-11T02:15:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Minnesota",
+      "odds": 1.38,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-10T11:55:00.688Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_newenglandminnesota_2026-12-11_pontszm375375_tbbmint375",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5633247",
+      "eventName": "New England - Minnesota",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-11T02:15:00+01:00",
+      "marketName": "Pontszám 37,5 (37.5)",
+      "outcomeName": "Több, mint 37,5",
+      "odds": 1.65,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-10T11:55:00.688Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_newenglandminnesota_2026-12-11_hendikep6565_newengland65",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5633247",
+      "eventName": "New England - Minnesota",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-11T02:15:00+01:00",
+      "marketName": "Hendikep 6,5 (6.5)",
+      "outcomeName": "New England +6,5",
+      "odds": 1.64,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-10T11:55:00.688Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -14736,7 +14802,10 @@
     "1_southamptonburnley_2026-12-09_1flidhazaicsapatglszm055_tbbmint05",
     "1_vfbstuttgartlille_2026-12-09_dntetlennlattvisszajr_vfbstuttgart",
     "1_vfbstuttgartlille_2026-12-09_glszm2525_tbbmint25",
-    "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart"
+    "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart",
+    "16_newenglandminnesota_2026-12-11_amrkzsgyztese_minnesota",
+    "16_newenglandminnesota_2026-12-11_pontszm375375_tbbmint375",
+    "16_newenglandminnesota_2026-12-11_hendikep6565_newengland65"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
