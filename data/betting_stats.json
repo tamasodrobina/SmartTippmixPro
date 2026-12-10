@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:07:16.412Z",
+  "updatedAt": "2026-12-10T12:52:54.023Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15031,6 +15031,170 @@
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_724806444_5",
+      "createdAt": "2026-12-10T12:52:54.023Z",
+      "updatedAt": "2026-12-10T12:52:54.023Z",
+      "totalItemsCount": 5,
+      "betBuilderCount": 0,
+      "combinedOdds": 10.3,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Magas",
+      "overallRiskScore": 8,
+      "overallVerdictTitle": "Magas szorzójú, gólgazdag EL-kombináció jelentős varianciával",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633039",
+          "eventName": "Lech Poznan - FTC",
+          "eventDate": "2026-12-10T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.56,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 58,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633070",
+          "eventName": "Anderlecht - Hoffenheim",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.41,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 64,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633062",
+          "eventName": "Marseille - Celta Vigo",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.68,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 60,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633046",
+          "eventName": "Jagiellonia Bialystok - Crystal Palace",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2 - Rendes játékidő",
+          "outcomeName": "Crystal Palace",
+          "odds": 1.71,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Rendes játékidő",
+              "outcomeName": "Crystal Palace",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 8,
+          "riskLevel": "Magas",
+          "estimatedProbability": 52,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633051",
+          "eventName": "Lyon - RU Saint-Gilloise",
+          "eventDate": "2026-12-10T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.63,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_415350058_5",
       "createdAt": "2026-12-09T15:28:53.381Z",
