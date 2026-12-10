@@ -1758,39 +1758,47 @@ export async function fetchTippmixOfficialResults(sportId = 1, dateStr) {
   }
 
   try {
+    const pages = [1, 2, 3, 4];
+    const pageResults = await Promise.all(
+      pages.map(async (page) => {
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 8000);
+          const res = await fetch(TIPPMIX_RESULTS_URL, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Origin': 'https://www.tippmix.hu',
+              'Referer': 'https://www.tippmix.hu/eredmenyek',
+              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+            },
+            body: JSON.stringify({
+              sportId: Number(sportId) || 1,
+              pageSize: 100,
+              page,
+              date: dateKey
+            }),
+            signal: controller.signal
+          });
+          clearTimeout(timer);
+          if (!res.ok) return [];
+          const json = await res.json();
+          return Array.isArray(json?.events) ? json.events : [];
+        } catch (_) {
+          return [];
+        }
+      })
+    );
+
     const allEvents = [];
     const seenIds = new Set();
-    const MAX_PAGES = 6;
-
-    for (let page = 1; page <= MAX_PAGES; page++) {
-      const res = await fetch(TIPPMIX_RESULTS_URL, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Origin': 'https://www.tippmix.hu',
-          'Referer': 'https://www.tippmix.hu/eredmenyek',
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
-        },
-        body: JSON.stringify({
-          sportId: Number(sportId) || 1,
-          pageSize: 100,
-          page,
-          date: dateKey
-        })
-      });
-
-      if (!res.ok) break;
-
-      const json = await res.json();
-      const events = Array.isArray(json?.events) ? json.events : [];
+    for (const events of pageResults) {
       for (const ev of events) {
         const idKey = ev?.id != null ? String(ev.id) : null;
         if (idKey && seenIds.has(idKey)) continue;
         if (idKey) seenIds.add(idKey);
         allEvents.push(ev);
       }
-
-      if (events.length < 100) break;
     }
 
     resultsCache.set(cacheKey, { data: allEvents, ts: now });
@@ -2272,12 +2280,12 @@ async function findOfficialSettledMatchForBet(betObj) {
       addDate(new Date(dObj.getTime() - 24 * 3600 * 1000).toISOString().slice(0, 10));
       addDate(new Date(dObj.getTime() + 24 * 3600 * 1000).toISOString().slice(0, 10));
     } catch (_) {}
-  }
-
-  // Ha képről olvastuk be és a meccs már lezajlott (nincs eventDate a jövőbeli katalógusban), megnézzük az elmúlt 4 napot is!
-  const nowMs = Date.now();
-  for (let daysAgo = 0; daysAgo <= 4; daysAgo++) {
-    addDate(new Date(nowMs - daysAgo * 24 * 3600 * 1000).toISOString().slice(0, 10));
+  } else {
+    // Ha képről olvastuk be és nincs eventDate, megnézzük az elmúlt 4 napot!
+    const nowMs = Date.now();
+    for (let daysAgo = 0; daysAgo <= 4; daysAgo++) {
+      addDate(new Date(nowMs - daysAgo * 24 * 3600 * 1000).toISOString().slice(0, 10));
+    }
   }
 
   const STOP_TOKENS = new Set(['fc', 'sc', 'cf', 'ac', 'fk', 'sk', 'bk', 'utd', 'united', 'city', 'club', 'sport', 'athletic', 'atletico', 'real', 'inter', 'dinamo', 'dynamo', 'lokomotiv', 'spartak', 'pt', 'bg', 'as', 'us', 'ss', 'cd', 'ud', 'rc', 'sv', 'bv', 'vfb', 'vfl', 'tsg', 'fsv', 'rb', 'afc', 'cfc']);
