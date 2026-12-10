@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:52:54.023Z",
+  "updatedAt": "2026-12-10T13:13:27.128Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15034,11 +15034,11 @@
     {
       "ticketId": "tkt_724806444_5",
       "createdAt": "2026-12-10T12:52:54.023Z",
-      "updatedAt": "2026-12-10T12:52:54.023Z",
+      "updatedAt": "2026-12-10T13:13:27.128Z",
       "totalItemsCount": 5,
       "betBuilderCount": 0,
       "combinedOdds": 10.3,
-      "newCombinedOdds": null,
+      "newCombinedOdds": 7.71,
       "overallRiskLevel": "Magas",
       "overallRiskScore": 8,
       "overallVerdictTitle": "Magas szorzójú, gólgazdag EL-kombináció jelentős varianciával",
@@ -15161,7 +15161,28 @@
           "finalScore": null,
           "verificationMethod": null,
           "evaluatedAt": null,
-          "replacement": null
+          "replacement": {
+            "sportId": 1,
+            "sportName": "Labdarúgás (Foci)",
+            "competitionName": "Nemzetközi klubcsapatok - EL",
+            "eventId": "5633046",
+            "eventName": "Jagiellonia Bialystok - Crystal Palace",
+            "eventDate": "2026-12-10T18:45:00+01:00",
+            "isBetBuilder": false,
+            "marketName": "Döntetlennél a tét visszajár",
+            "outcomeName": "Crystal Palace",
+            "odds": 1.28,
+            "riskCategory": "low",
+            "riskScore": 3,
+            "riskLevel": "Alacsony",
+            "estimatedProbability": 75,
+            "whySafer": "A sima vendéggyőzelem helyett biztosítékot kaptunk arra, hogy X esetén visszakapjuk a tétet, így a Jagiellonia mély védekezése miatti iksz-veszélyt teljesen semlegesítettük.",
+            "status": "pending",
+            "won": null,
+            "finalScore": null,
+            "verificationMethod": null,
+            "evaluatedAt": null
+          }
         },
         {
           "itemIndex": 5,
