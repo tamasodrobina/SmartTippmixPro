@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:30:38.654Z",
+  "updatedAt": "2026-12-10T08:39:57.090Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -17612,6 +17612,165 @@
   ],
   "builderTickets": [
     {
+      "ticketId": "bld_tkt_1862504476_4",
+      "createdAt": "2026-12-10T08:39:57.089Z",
+      "updatedAt": "2026-12-10T08:39:57.089Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 6.91,
+      "combinedProbability": 24.4,
+      "avgRiskScore": 3,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "15h",
+        "minOdds": 1.4,
+        "maxOdds": 2.2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633042",
+          "eventName": "Celje - Olympiakosz",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Olympiakosz + Lesz kiállítás?: Nem",
+          "odds": 1.46,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Olympiakosz",
+              "odds": 1.41,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz kiállítás?",
+              "outcomeName": "Nem",
+              "odds": 1.1,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "reasoning": "A pireuszi gárda nemzetközi rutinja és minősége messze felülmúlja a szlovén Celje keretét. Bár El Kaabi és Yazıcı hiányozni fog sérülés miatt, az Olympiakosz szervezettsége és védelmi stabilitása elégséges a magabiztos idegenbeli sikerhez egy tiszta, sportszerű mérkőzésen.",
+          "riskExplanation": "A Celje hazai pályán lelkesen játszhat és meglepheti a görög védelmet egy korai kontra-góllal.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633044",
+          "eventName": "Ararat-Armenia - Nijmegen",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1. félidő - Döntetlennél a tét visszajár: Nijmegen + Melyik csapat szerzi a(z) 1. gólt? (1): Nijmegen",
+          "odds": 1.6,
+          "subSelections": [
+            {
+              "marketName": "1. félidő - Döntetlennél a tét visszajár",
+              "outcomeName": "Nijmegen",
+              "odds": 1.24,
+              "status": "pending"
+            },
+            {
+              "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
+              "outcomeName": "Nijmegen",
+              "odds": 1.37,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 72,
+          "reasoning": "Az Ararat-Armenia eddig pont nélkül áll az EL-ben és folyamatosan komoly védekezési hibákat vét. A holland Nijmegen támadójátéka (Sierhuis vezetésével) nagyságrendekkel hatékonyabb, így a vendégek már a mérkőzés elejétől magukhoz ragadják az irányítást és megszerezhetik a vezetést.",
+          "riskExplanation": "A jereváni havazás és hideg időjárás nehezítheti a hollandok megszokott kombinatív játékát.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633046",
+          "eventName": "Jagiellonia Bialystok - Crystal Palace",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Crystal Palace",
+          "odds": 1.6,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 68,
+          "reasoning": "A Premier League-ben edződött Crystal Palace fizikai fölénye és gyorsasága döntő lehet a lengyel Jagiellonia ellen. Jean-Philippe Mateta jó formában van, a Palace pedig a nyolc közé jutásért hajt, így nem engedhet meg magának pontvesztést Lengyelországban.",
+          "riskExplanation": "A Jagiellonia a Chorten Arenában kellemetlen, harcos ellenfél, és pontrúgásokból veszélyes lehet.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - EL",
+          "eventId": "5633057",
+          "eventName": "AZ Alkmaar - Sturm Graz",
+          "eventDate": "2026-12-10T18:45:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: AZ Alkmaar + Büntetőlap-szám 3,5 (3.5): Több, mint 3,5",
+          "odds": 1.85,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "AZ Alkmaar",
+              "odds": 1.33,
+              "status": "pending"
+            },
+            {
+              "marketName": "Büntetőlap-szám 3,5 (3.5)",
+              "outcomeName": "Több, mint 3,5",
+              "odds": 1.48,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 64,
+          "reasoning": "Az AZ Alkmaar hazai pályán az AFAS Stadionban különösen meggyőző támadójátékot mutat be. A Sturm Graz agresszív, sokat szabálytalankodó osztrák stílusa garantálja a magas lapok számát, miközben az Alkmaar minőségbeli fölénye hazai győzelmet eredményez.",
+          "riskExplanation": "A Sturm Graz kontrái és pontrúgásai veszélyt jelenthetnek, amennyiben az Alkmaar védelme elaludna.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
+    {
       "ticketId": "bld_tkt_1087602995_4",
       "createdAt": "2026-12-08T18:26:37.794Z",
       "updatedAt": "2026-12-08T18:26:37.794Z",
@@ -18184,7 +18343,7 @@
           "won": true,
           "finalScore": "1-1",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-09T22:30:38.654Z"
+          "evaluatedAt": "2026-12-10T08:39:56.676Z"
         }
       ]
     }
