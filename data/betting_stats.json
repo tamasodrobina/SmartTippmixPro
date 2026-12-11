@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:47:02.952Z",
+  "updatedAt": "2026-12-11T04:47:15.424Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15068,11 +15068,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 58,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:12.129Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -15089,11 +15089,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 66,
             "whySafer": "A 'mindkét csapat szerez gólt' piac helyett az FTC DNB (Döntetlennél a tét visszajár) opcióját választottuk. Ha az FTC stabil védekezése lehozza a meccset, vagy nyernek, a tippunk nyerő, döntetlennél pedig visszakapjuk a pénzünket.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "lost",
+            "won": false,
+            "finalScore": "2-1",
+            "verificationMethod": "tippmix_official",
+            "evaluatedAt": "2026-12-11T04:47:13.419Z"
           }
         },
         {
@@ -15119,11 +15119,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 64,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-4",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:13.676Z",
           "replacement": null
         },
         {
@@ -15149,11 +15149,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:13.831Z",
           "replacement": null
         },
         {
@@ -15179,11 +15179,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 52,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:13.973Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -15200,11 +15200,11 @@
             "riskLevel": "Alacsony",
             "estimatedProbability": 75,
             "whySafer": "A sima vendéggyőzelem kockázatát teljesen semlegesítettük azzal, hogy döntetlen esetén a tét visszajár, így a Crystal Palace jobb minősége továbbra is fizethet, de egy iksz nem viszi el a tippet.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "void",
+            "won": false,
+            "finalScore": "2-2",
+            "verificationMethod": "tippmix_official",
+            "evaluatedAt": "2026-12-11T04:47:14.113Z"
           }
         },
         {
@@ -15230,11 +15230,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.264Z",
           "replacement": null
         }
       ]
@@ -17924,13 +17924,13 @@
               "marketName": "1X2",
               "outcomeName": "Juventus",
               "odds": 1.19,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Szögletszám 8,5 (8.5)",
               "outcomeName": "Több, mint 8,5",
               "odds": 1.51,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -17939,11 +17939,11 @@
           "estimatedProbability": 75,
           "reasoning": "A torinói óriás kerete lényegesen erősebb, Nick Woltemade és Randal Kolo Muani vezetésével folyamatosan uralják a mérkőzéseiket, míg a hazaiak védelme sebezhető a pontrúgások és a szélsőjáték terén, ami garantálja a szögleteket is.",
           "riskExplanation": "A Juventus rotálhat a sűrű menetrend miatt, ami átmenetileg tompíthatja a támadójátékuk élét.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-5",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.411Z"
         },
         {
           "itemIndex": 2,
@@ -17964,11 +17964,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Crystal Palace az Európa Ligában stabilabb formát mutat, és a keret minősége (többek között Yéremy Pino és Jørgen Strand Larsen révén) jelentősen felülmúlja a lengyel Jagiellonia Bialystok együttesét, amelynek utolsó mérkőzésein a támadójáték és a kapura lövési hatékonyság is elmarad a nemzetközi szinttől.",
           "riskExplanation": "Az idegenbeli környezet és a lengyel csapat védekezési fegyelmezettsége okozhat nehézségeket a mérkőzés elején.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.559Z"
         },
         {
           "itemIndex": 3,
@@ -17989,11 +17989,11 @@
           "estimatedProbability": 60,
           "reasoning": "A Celtic az utolsó öt tétmérkőzéséből négyet megnyert, remek formában van, míg az Omonia Nicosia az Európa Ligában zsinórban három vereséget szenvedett el, miután gyengébben teljesít a csoportkör sűrűjében. A skót csapat kerete minőségibb, a támadószekciót vezérlő Camilo Durán (5 meccsen 4 gól) kiemelkedő formát mutat, így idegenben is esélyesek a győzelemre.",
           "riskExplanation": "Az Omonia Nicosia hazai pályán korábban megverte a Celta Vigót és a Celjét, ami figyelmeztető jel lehet, ráadásul a ciprusi klíma és a helyi környezet nehezítheti a skótok dolgát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.702Z"
         },
         {
           "itemIndex": 4,
@@ -18014,11 +18014,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Levszki Szófia hazai környezetben a Vaszil Levszki Nemzeti Stadionban lép pályára a Lilleström ellen. A nemzetközi szakértők és a statisztikai előrejelzések alapján a bolgár csapat esélyesebb a győzelemre, a Lilleström ráadásul idegenbeli mérkőzésein és fellebbezési ügyei után sincsen a legjobb formában. Az 1.60-as odds kiváló értéket és biztonságot képvisel a lecserélt tippet helyettesítő szelvényen.",
           "riskExplanation": "A nemzetközi kupameccsek csoportkörének vagy kieséses szakaszának sajátosságai miatt a vendégek esetlegesen mély védekezésre rendezkedhetnek be, ami nehezítheti a vezetést jelentő gól megszerzését.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "3-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.855Z"
         }
       ]
     },
@@ -18057,13 +18057,13 @@
               "marketName": "1X2",
               "outcomeName": "Olympiakosz",
               "odds": 1.41,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "Lesz kiállítás?",
               "outcomeName": "Nem",
               "odds": 1.1,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -18072,11 +18072,11 @@
           "estimatedProbability": 78,
           "reasoning": "A pireuszi gárda nemzetközi rutinja és minősége messze felülmúlja a szlovén Celje keretét. Bár El Kaabi és Yazıcı hiányozni fog sérülés miatt, az Olympiakosz szervezettsége és védelmi stabilitása elégséges a magabiztos idegenbeli sikerhez egy tiszta, sportszerű mérkőzésen.",
           "riskExplanation": "A Celje hazai pályán lelkesen játszhat és meglepheti a görög védelmet egy korai kontra-góllal.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:14.990Z"
         },
         {
           "itemIndex": 2,
@@ -18095,13 +18095,13 @@
               "marketName": "1. félidő - Döntetlennél a tét visszajár",
               "outcomeName": "Nijmegen",
               "odds": 1.24,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
               "outcomeName": "Nijmegen",
               "odds": 1.37,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -18110,11 +18110,11 @@
           "estimatedProbability": 72,
           "reasoning": "Az Ararat-Armenia eddig pont nélkül áll az EL-ben és folyamatosan komoly védekezési hibákat vét. A holland Nijmegen támadójátéka (Sierhuis vezetésével) nagyságrendekkel hatékonyabb, így a vendégek már a mérkőzés elejétől magukhoz ragadják az irányítást és megszerezhetik a vezetést.",
           "riskExplanation": "A jereváni havazás és hideg időjárás nehezítheti a hollandok megszokott kombinatív játékát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:15.138Z"
         },
         {
           "itemIndex": 3,
@@ -18135,11 +18135,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Premier League-ben edződött Crystal Palace fizikai fölénye és gyorsasága döntő lehet a lengyel Jagiellonia ellen. Jean-Philippe Mateta jó formában van, a Palace pedig a nyolc közé jutásért hajt, így nem engedhet meg magának pontvesztést Lengyelországban.",
           "riskExplanation": "A Jagiellonia a Chorten Arenában kellemetlen, harcos ellenfél, és pontrúgásokból veszélyes lehet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:15.281Z"
         },
         {
           "itemIndex": 4,
@@ -18158,13 +18158,13 @@
               "marketName": "1X2",
               "outcomeName": "AZ Alkmaar",
               "odds": 1.33,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Büntetőlap-szám 3,5 (3.5)",
               "outcomeName": "Több, mint 3,5",
               "odds": 1.48,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -18173,11 +18173,11 @@
           "estimatedProbability": 64,
           "reasoning": "Az AZ Alkmaar hazai pályán az AFAS Stadionban különösen meggyőző támadójátékot mutat be. A Sturm Graz agresszív, sokat szabálytalankodó osztrák stílusa garantálja a magas lapok számát, miközben az Alkmaar minőségbeli fölénye hazai győzelmet eredményez.",
           "riskExplanation": "A Sturm Graz kontrái és pontrúgásai veszélyt jelenthetnek, amennyiben az Alkmaar védelme elaludna.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-11T04:47:15.424Z"
         }
       ]
     },
