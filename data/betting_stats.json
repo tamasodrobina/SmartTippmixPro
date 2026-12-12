@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:45:21.124Z",
+  "updatedAt": "2026-12-12T07:59:37.221Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -17926,11 +17926,11 @@
           "estimatedProbability": 51,
           "reasoning": "A Genk kiváló formát mutat hazai pályán, amit a nemzetközi kupasorozatban és a bajnokságban aratott magabiztos győzelmeik (pl. Beerschot elleni 4-0-s siker) is alátámasztanak. Az OH Leuven idegenben sebezhető, így a mérkőzés kezdetétől nagy nyomást helyezhet rájuk a házigazda. A statisztikák alapján a Genk gyakran kezdi aktívan a mérkőzéseket, és már az első félidőben átveheti a vezetést, ami a 1.96-os odds mellett kiváló értékkel bír.",
           "riskExplanation": "A vendég OH Leuven mély védekezésre rendezkedhet be az elején, ami megnehezítheti a gyors gólszerzést, vagy egy korai kontratámadás meglepetést okozhat az első játékrészben.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-12T07:59:36.623Z"
         },
         {
           "itemIndex": 2,
@@ -17951,11 +17951,11 @@
           "estimatedProbability": 75,
           "reasoning": "A kiváló formában lévő Magdeburg fogadja a védelmi válsággal és eltiltásokkal küzdő Nürnberget. A vendégeknél kulcsfontosságú játékosok hiányoznak hátul, míg a hazaiak támadósora rendkívül motivált a győzelem megszerzésére.",
           "riskExplanation": "Miroslav Klose együttese a vereségsorozat ellenére is agresszív játékstílust képviselhet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-12T07:59:36.883Z"
         },
         {
           "itemIndex": 3,
@@ -17976,11 +17976,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Sevilla jó formában érkezik a kieső zónában tanyázó Elche otthonába, amely még nyeretlen hazai pályán ebben a La Liga szezonban. Az andalúzok kerete sokkal minőségibb, és a legfrissebb hírek alapján stabilabb teljesítményt nyújtanak, így az 1.77-es odds kiemelkedő értéket képvisel a vendégek győzelmére.",
           "riskExplanation": "Az Elche hazai pályán mindent megtesz a pontszerzésért, hogy elmozduljon a 19. helyről, ami nehezítheti a Sevilla dolgát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-12T07:59:37.061Z"
         },
         {
           "itemIndex": 4,
@@ -18001,11 +18001,11 @@
           "estimatedProbability": 70,
           "reasoning": "Az Auxerre komoly keretproblémákkal (többek között Danois és Faivre hiányával) küszködik, míg a Toulouse stabilabb formát mutat az idegenbeli mérkőzésein. A vendégek taktikailag fegyelmezettebbek, ami elég lehet a 3 pont elhozásához.",
           "riskExplanation": "Az Auxerre otthoni pontszerzési kényszere szorossá teheti a találkozót.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-12T07:59:37.220Z"
         }
       ]
     },
