@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:59:37.221Z",
+  "updatedAt": "2026-12-12T12:59:25.525Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15033,6 +15033,260 @@
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_914203404_8",
+      "createdAt": "2026-12-12T12:59:25.525Z",
+      "updatedAt": "2026-12-12T12:59:25.525Z",
+      "totalItemsCount": 8,
+      "betBuilderCount": 0,
+      "combinedOdds": 32.48,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Extrém magas",
+      "overallRiskScore": 9,
+      "overallVerdictTitle": "Magas szorzójú, túlzottan bizonytalan BTTS-akkumulátor",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Magyarország - NB I",
+          "eventId": "5635100",
+          "eventName": "Vasas - Újpest",
+          "eventDate": "2026-12-12T19:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.45,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 52,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Magyarország - NB I",
+          "eventId": "5634261",
+          "eventName": "Paks - Nyíregyháza",
+          "eventDate": "2026-12-12T14:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.43,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 55,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5634886",
+          "eventName": "Manchester City - Chelsea",
+          "eventDate": "2026-12-12T18:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.53,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5634467",
+          "eventName": "Fulham - Brentford",
+          "eventDate": "2026-12-12T16:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.63,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 50,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Németország - Bundesliga 1.",
+          "eventId": "5634076",
+          "eventName": "1. FC Köln - RB Leipzig",
+          "eventDate": "2026-12-12T15:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+          "outcomeName": "Igen és Több, mint 2,5",
+          "odds": 1.5,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+              "outcomeName": "Igen és Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 54,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 6,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Németország - Bundesliga 1.",
+          "eventId": "5634075",
+          "eventName": "Dortmund - Augsburg",
+          "eventDate": "2026-12-12T15:30:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+          "outcomeName": "Igen és Több, mint 2,5",
+          "odds": 1.63,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt + Gólszám - Rendes játékidő",
+              "outcomeName": "Igen és Több, mint 2,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 58,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 7,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Franciaország - Francia bajnokság",
+          "eventId": "5635285",
+          "eventName": "Nice - Lens",
+          "eventDate": "2026-12-12T20:45:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.52,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 51,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 8,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Ausztria - Osztrák bajnokság",
+          "eventId": "5634682",
+          "eventName": "WSG Tirol - Altach",
+          "eventDate": "2026-12-12T17:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.69,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 9,
+          "riskLevel": "Magas",
+          "estimatedProbability": 42,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_724806444_5",
       "createdAt": "2026-12-10T12:52:54.023Z",
