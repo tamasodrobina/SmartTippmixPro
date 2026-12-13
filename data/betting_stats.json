@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T20:59:07.330Z",
+  "updatedAt": "2026-12-13T21:07:19.170Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -301,31 +301,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_crystalpalacemanchesterutd_2026-12-13_zsiaiglszm33_kevesebbmint3",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636629",
       "eventName": "Crystal Palace - Manchester Utd.",
-      "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-12-13T20:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
       "marketName": "Ázsiai Gólszám 3 (3)",
       "outcomeName": "Kevesebb, mint 3",
       "odds": 1.89,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-13T18:16:31.180Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "2-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T21:07:19.170Z",
+      "status": "void",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_crystalpalacemanchesterutd_2026-12-13_hazaicsapatnyerlegalbbegyflidt_igen",
       "sportId": 1,
