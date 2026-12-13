@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:38:25.820Z",
+  "updatedAt": "2026-12-13T12:44:00.697Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -279,6 +279,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_sunderlandnottingham_2026-12-13_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636104",
+      "eventName": "Sunderland - Nottingham",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.48,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:44:00.697Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_sunderlandnottingham_2026-12-13_ktesly_sunderlandvagydntetlen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636104",
+      "eventName": "Sunderland - Nottingham",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Kétesély",
+      "outcomeName": "Sunderland vagy Döntetlen",
+      "odds": 1.51,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:44:00.697Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_sunderlandnottingham_2026-12-13_mindktcsapatszerezglt_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636104",
+      "eventName": "Sunderland - Nottingham",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Nem",
+      "odds": 1.64,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:44:00.697Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
     }
   ],
   "history": [
@@ -15016,7 +15082,10 @@
     "1_hoffenheimbayernmnchen_2026-12-13_szgletszm9595_tbbmint95",
     "1_mainzfreiburg_2026-12-13_glszm2525_kevesebbmint25",
     "1_mainzfreiburg_2026-12-13_dntetlennlattvisszajr_mainz",
-    "1_mainzfreiburg_2026-12-13_bntetlapszm3535_tbbmint35"
+    "1_mainzfreiburg_2026-12-13_bntetlapszm3535_tbbmint35",
+    "1_sunderlandnottingham_2026-12-13_glszm2525_kevesebbmint25",
+    "1_sunderlandnottingham_2026-12-13_ktesly_sunderlandvagydntetlen",
+    "1_sunderlandnottingham_2026-12-13_mindktcsapatszerezglt_nem"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
