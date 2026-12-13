@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T16:27:13.975Z",
+  "updatedAt": "2026-12-13T16:47:12.680Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 474,
-      "won": 281,
+      "totalChecked": 475,
+      "won": 282,
       "lost": 193,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 237,
-          "won": 141,
+          "totalChecked": 238,
+          "won": 142,
           "lost": 96,
-          "winRate": 59
+          "winRate": 60
         },
         "medium": {
           "totalChecked": 224,
@@ -391,28 +391,6 @@
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     },
     {
-      "id": "1_mtkdvsc_2026-12-13_melyikcsapatszerziaz1glt1_dvsc",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636118",
-      "eventName": "MTK - DVSC",
-      "competitionName": "Magyarország - NB I",
-      "eventDate": "2026-12-13T15:45:00+01:00",
-      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
-      "outcomeName": "DVSC",
-      "odds": 1.58,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
-      "categoryGroupKey": "hun_1",
-      "categoryGroupName": "Magyar NB I & Magyar Kupa",
-      "categorySubKey": "hun_1",
-      "categorySubName": "NB I"
-    },
-    {
       "id": "1_casapianacionalmadeira_2026-12-13_1x2_casapia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -458,6 +436,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_mtkdvsc_2026-12-13_melyikcsapatszerziaz1glt1_dvsc",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "MTK - DVSC",
+      "eventDate": "2026-12-13T15:45:00+01:00",
+      "competitionName": "Magyarország - NB I",
+      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
+      "outcomeName": "DVSC",
+      "odds": 1.58,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "1-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T16:47:12.680Z",
+      "status": "won",
+      "categoryGroupKey": "hun_1",
+      "categoryGroupName": "Magyar NB I & Magyar Kupa",
+      "categorySubKey": "hun_1",
+      "categorySubName": "NB I"
+    },
     {
       "id": "1_mainzfreiburg_2026-12-13_melyikcsapatszerezglt_mindkett",
       "sportId": 1,
