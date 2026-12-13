@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-13T18:29:17.313Z",
+  "updatedAt": "2026-12-13T18:37:59.576Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 480,
-      "won": 283,
+      "totalChecked": 481,
+      "won": 284,
       "lost": 197,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 239,
-          "won": 142,
+          "totalChecked": 240,
+          "won": 143,
           "lost": 97,
-          "winRate": 59
+          "winRate": 60
         },
         "medium": {
           "totalChecked": 228,
@@ -521,31 +521,32 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_hoffenheimbayernmnchen_2026-12-13_mindktcsapatszerezgltglszm2525_igenstbbmint25",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5634086",
       "eventName": "Hoffenheim - Bayern München",
-      "competitionName": "Németország - Bundesliga 1.",
       "eventDate": "2026-12-13T17:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
       "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
       "outcomeName": "Igen és több, mint 2,5",
       "odds": 1.32,
       "riskCategory": "low",
       "riskScore": 2,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-13T12:36:05.521Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "3-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T18:37:59.576Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_hoffenheimbayernmnchen_2026-12-13_szgletszm9595_tbbmint95",
       "sportId": 1,
