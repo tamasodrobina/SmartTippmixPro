@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:24:33.673Z",
+  "updatedAt": "2026-12-13T13:36:09.926Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -15656,11 +15656,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 52,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "3-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:33.671Z",
           "replacement": null
         },
         {
@@ -15686,11 +15686,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:34.706Z",
           "replacement": null
         },
         {
@@ -15716,11 +15716,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "3-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:34.931Z",
           "replacement": null
         },
         {
@@ -15746,11 +15746,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 50,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:35.110Z",
           "replacement": null
         },
         {
@@ -15776,11 +15776,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 54,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "4-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:35.369Z",
           "replacement": null
         },
         {
@@ -15806,11 +15806,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 58,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "4-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:35.539Z",
           "replacement": null
         },
         {
@@ -15836,11 +15836,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 51,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:35.742Z",
           "replacement": null
         },
         {
@@ -15866,11 +15866,11 @@
           "riskScore": 9,
           "riskLevel": "Magas",
           "estimatedProbability": 42,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:36.017Z",
           "replacement": null
         }
       ]
@@ -18768,11 +18768,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Borussia Dortmund vezeti a tabellát a Signal Iduna Parkban, ahol a hazai győzelmi esélyük 55% feletti. Felix Nmecha (6 gól) és Serhou Guirassy vezetésével a támadójáték rendkívül hatékony (meccsenként 14.3 lövés), míg az Augsburg védekezése idegenben bizonytalanabb.",
           "riskExplanation": "Az Augsburg támadósora (Michael Gregoritsch révén) képes meglepetést okozni, így a gólok számának átlépése kulcsfontosságú a tippet illetően.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "4-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:36.264Z"
         },
         {
           "itemIndex": 2,
@@ -18793,11 +18793,11 @@
           "estimatedProbability": 72,
           "reasoning": "Az RB Leipzig idegenben kifejezetten magabiztosan futballozik (Rômulo és Christopher Nkunku 6-6 góllal járulnak hozzá a sikerekhez), míg a Köln edzője komoly nyomás alatt áll a gyenge sorozat miatt. Antonio Nusa gólpasszai és lövései dominanciát biztosítanak a vendégeknek.",
           "riskExplanation": "A Köln a kiesés elkerüléséért harcol, így hazai pályán fokozott harcosságra és zárt védekezésre törekedhet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "4-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:36.515Z"
         },
         {
           "itemIndex": 3,
@@ -18818,11 +18818,11 @@
           "estimatedProbability": 75,
           "reasoning": "A Paks hazai környezetben hagyományosan rendkívül erős és gólerős csapat. A Nyíregyháza elleni mérkőzésen a rutinos hazai támadósor (Szalai József vezetésével) dominálni tud, és a papírforma alapján behúzza a három pontot.",
           "riskExplanation": "A Nyíregyháza szervezett védekezéssel próbálkozhat, ami átmenetileg fékezheti a paksi rohamokat.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:36.686Z"
         },
         {
           "itemIndex": 4,
@@ -18843,11 +18843,11 @@
           "estimatedProbability": 53,
           "reasoning": "Hivatalos TippmixPro kínálatból kiválasztott, a megadott 1.50–2.20 sávba eső prioritásos opció.",
           "riskExplanation": "Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T13:35:36.842Z"
         }
       ]
     },
