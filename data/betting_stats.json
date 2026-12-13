@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T16:47:12.680Z",
+  "updatedAt": "2026-12-13T16:57:20.774Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 475,
-      "won": 282,
+      "totalChecked": 476,
+      "won": 283,
       "lost": 193,
       "winRate": 59,
       "byRisk": {
@@ -15,10 +15,10 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 224,
-          "won": 133,
+          "totalChecked": 225,
+          "won": 134,
           "lost": 91,
-          "winRate": 59
+          "winRate": 60
         },
         "high": {
           "totalChecked": 13,
@@ -411,31 +411,32 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_portugál_bajnokság",
       "categorySubName": "Portugál bajnokság"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_hibernianrangers_2026-12-13_2flid1x2_rangers",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5630119",
       "eventName": "Hibernian - Rangers",
-      "competitionName": "Skócia - Skót Liga-kupa",
       "eventDate": "2026-12-13T16:00:00+01:00",
+      "competitionName": "Skócia - Skót Liga-kupa",
       "marketName": "2. félidő - 1X2",
       "outcomeName": "Rangers",
       "odds": 1.86,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T16:57:20.774Z",
+      "status": "won",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_skót_liga_kupa",
       "categorySubName": "Skót Liga-kupa"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_mtkdvsc_2026-12-13_melyikcsapatszerziaz1glt1_dvsc",
       "sportId": 1,
