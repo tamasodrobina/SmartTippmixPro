@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:07:19.170Z",
+  "updatedAt": "2026-12-13T21:37:10.645Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,22 +55,22 @@
       }
     },
     "nfl": {
-      "totalChecked": 98,
-      "won": 58,
+      "totalChecked": 102,
+      "won": 62,
       "lost": 40,
-      "winRate": 59,
+      "winRate": 61,
       "byRisk": {
         "low": {
-          "totalChecked": 35,
-          "won": 19,
+          "totalChecked": 37,
+          "won": 21,
           "lost": 16,
-          "winRate": 54
+          "winRate": 57
         },
         "medium": {
-          "totalChecked": 63,
-          "won": 39,
+          "totalChecked": 65,
+          "won": 41,
           "lost": 24,
-          "winRate": 62
+          "winRate": 63
         },
         "high": {
           "totalChecked": 0,
@@ -82,28 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "16_carolinaneworleans_2026-12-13_amrkzsgyztese_carolina",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5636814",
-      "eventName": "Carolina - New Orleans",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-13T19:00:00+01:00",
-      "marketName": "A mérkőzés győztese",
-      "outcomeName": "Carolina",
-      "odds": 1.36,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "client_sync",
-      "addedAt": "2026-12-13T13:19:00.949Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
     {
       "id": "16_seattlenygiants_2026-12-13_smithnjigbajaxonelkapottreceivingyardjainakszma995_tbbmint995",
       "sportId": 16,
@@ -164,72 +142,6 @@
       "riskLevel": "Közepes",
       "source": "homepage_custom",
       "addedAt": "2026-12-13T13:19:01.077Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_clevelandatlanta_2026-12-13_amrkzsgyztese_cleveland",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5636816",
-      "eventName": "Cleveland - Atlanta",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-13T19:00:00+01:00",
-      "marketName": "A mérkőzés győztese",
-      "outcomeName": "Cleveland",
-      "odds": 1.5,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:22:07.767Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_clevelandatlanta_2026-12-13_pontszm345345_tbbmint345",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5636816",
-      "eventName": "Cleveland - Atlanta",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-13T19:00:00+01:00",
-      "marketName": "Pontszám 34,5 (34.5)",
-      "outcomeName": "Több, mint 34,5",
-      "odds": 1.62,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:22:07.767Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_clevelandatlanta_2026-12-13_hendikep2525_cleveland25",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5636816",
-      "eventName": "Cleveland - Atlanta",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-13T19:00:00+01:00",
-      "marketName": "Hendikep -2,5 (-2.5)",
-      "outcomeName": "Cleveland -2,5",
-      "odds": 1.6,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:22:07.767Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -304,6 +216,98 @@
     }
   ],
   "history": [
+    {
+      "id": "16_clevelandatlanta_2026-12-13_hendikep2525_cleveland25",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Cleveland - Atlanta",
+      "eventDate": "2026-12-13T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "Hendikep -2,5 (-2.5)",
+      "outcomeName": "Cleveland -2,5",
+      "odds": 1.6,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": "27-13",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T21:37:10.645Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_clevelandatlanta_2026-12-13_pontszm345345_tbbmint345",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Cleveland - Atlanta",
+      "eventDate": "2026-12-13T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "Pontszám 34,5 (34.5)",
+      "outcomeName": "Több, mint 34,5",
+      "odds": 1.62,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "27-13",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T21:37:10.449Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_clevelandatlanta_2026-12-13_amrkzsgyztese_cleveland",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Cleveland - Atlanta",
+      "eventDate": "2026-12-13T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Cleveland",
+      "odds": 1.5,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": "27-13",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T21:37:10.021Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_carolinaneworleans_2026-12-13_amrkzsgyztese_carolina",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Carolina - New Orleans",
+      "eventDate": "2026-12-13T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Carolina",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "52-35",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T21:37:05.976Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
     {
       "id": "1_crystalpalacemanchesterutd_2026-12-13_zsiaiglszm33_kevesebbmint3",
       "sportId": 1,
@@ -19123,13 +19127,13 @@
               "marketName": "1X2",
               "outcomeName": "Detroit",
               "odds": 1.23,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Pontszám 51,5 (51.5)",
               "outcomeName": "Több, mint 51,5",
               "odds": 1.64,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -19138,11 +19142,11 @@
           "estimatedProbability": 75,
           "reasoning": "A Detroit Lions (9-3) hazai pályán ligaelit támadójátékkal bír, míg a Tennessee Titans védelme a liga leggyengébbjei közé tartozik a megengedett yardok terén. A Titans előző meccse megtévesztő, a Lions támadógépezete és Jared Goff stabil játéka kétségtelenül hozza a győzelmet, miközben a pontgazdag találkozó garantált.",
           "riskExplanation": "A Titans váratlan javulása az előző fordulóban okozhat meglepetést, de a Ford Fielden a Detroit támadófölénye dominálni fog.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "31-24",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T21:37:10.825Z"
         },
         {
           "itemIndex": 2,
@@ -19201,11 +19205,11 @@
           "estimatedProbability": 78,
           "reasoning": "A Chicago Bears 10-2-es mérleggel dominál, míg a Miami Dolphins csupán 1-11-gyel szerénykedik és tartalékos quaterbackkel (Kyle McCord) áll fel. A Bears támadósora Caleb Williams irányításával könnyedén átlépi a 40.5 pontos határt a liga egyik leggyengébb védelme ellen.",
           "riskExplanation": "A Bears esetleges kényelmes játéka a végjátékban lassíthatja a pontgyártást, de a győzelmük és a meccs pontszáma papírforma.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "23-29",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T21:37:11.009Z"
         },
         {
           "itemIndex": 4,
@@ -19224,13 +19228,13 @@
               "marketName": "1X2",
               "outcomeName": "Carolina",
               "odds": 1.41,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Pontszám 42,5 (42.5)",
               "outcomeName": "Több, mint 42,5",
               "odds": 1.58,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -19239,11 +19243,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Carolina Panthers (6-6) hazai pályán harcol az NFC South vezetéséért. Bryce Young kiváló formában mozgatja a csapattámadást, míg a New Orleans Saints (3-9) tartalék irányítóval (Spencer Rattler) lép pályára és súlyos védelmi hiányzikkal küzd.",
           "riskExplanation": "Az NFC South rangadók gyakran szorosabbak a vártnál, de a Panthers motivációja és a Saints idegenbeli gyengesége döntő.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "52-35",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-13T21:37:11.189Z"
         },
         {
           "itemIndex": 5,
