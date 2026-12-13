@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-13T16:07:13.970Z",
+  "updatedAt": "2026-12-13T16:27:13.975Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 473,
-      "won": 280,
+      "totalChecked": 474,
+      "won": 281,
       "lost": 193,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 236,
-          "won": 140,
+          "totalChecked": 237,
+          "won": 141,
           "lost": 96,
           "winRate": 59
         },
@@ -369,28 +369,6 @@
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "1_mainzfreiburg_2026-12-13_melyikcsapatszerezglt_mindkett",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5634078",
-      "eventName": "Mainz - Freiburg",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-12-13T15:30:00+01:00",
-      "marketName": "Melyik csapat szerez gólt?",
-      "outcomeName": "Mindkettő",
-      "odds": 1.65,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
-    },
-    {
       "id": "1_deportivoacorunaathbilbao_2026-12-13_melyikcsapatszerziaz1glt1_athbilbao",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -480,6 +458,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_mainzfreiburg_2026-12-13_melyikcsapatszerezglt_mindkett",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Mainz - Freiburg",
+      "eventDate": "2026-12-13T15:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
+      "marketName": "Melyik csapat szerez gólt?",
+      "outcomeName": "Mindkettő",
+      "odds": 1.65,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "1-4",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T16:27:13.974Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
     {
       "id": "1_hajduksplitrijeka_2026-12-13_1x2_hajduksplit",
       "sportId": 1,
