@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T16:57:20.774Z",
+  "updatedAt": "2026-12-13T17:17:13.075Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 476,
+      "totalChecked": 477,
       "won": 283,
-      "lost": 193,
+      "lost": 194,
       "winRate": 59,
       "byRisk": {
         "low": {
@@ -15,10 +15,10 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 225,
+          "totalChecked": 226,
           "won": 134,
-          "lost": 91,
-          "winRate": 60
+          "lost": 92,
+          "winRate": 59
         },
         "high": {
           "totalChecked": 13,
@@ -369,28 +369,6 @@
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "1_deportivoacorunaathbilbao_2026-12-13_melyikcsapatszerziaz1glt1_athbilbao",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636657",
-      "eventName": "Deportivo A Coruna - Ath. Bilbao",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-12-13T16:15:00+01:00",
-      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
-      "outcomeName": "Ath. Bilbao",
-      "odds": 1.69,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
-    {
       "id": "1_casapianacionalmadeira_2026-12-13_1x2_casapia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -414,6 +392,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_deportivoacorunaathbilbao_2026-12-13_melyikcsapatszerziaz1glt1_athbilbao",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Deportivo A Coruna - Ath. Bilbao",
+      "eventDate": "2026-12-13T16:15:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
+      "outcomeName": "Ath. Bilbao",
+      "odds": 1.69,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "1-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T17:17:13.074Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
     {
       "id": "1_hibernianrangers_2026-12-13_2flid1x2_rangers",
       "sportId": 1,
