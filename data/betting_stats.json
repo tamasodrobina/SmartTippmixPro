@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:48:45.696Z",
+  "updatedAt": "2026-12-13T12:30:45.619Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "1_arsenalbournemouth_2026-12-13_ktesly_dntetlenvagybournemouth",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636102",
+      "eventName": "Arsenal - Bournemouth",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Kétesély",
+      "outcomeName": "Döntetlen vagy Bournemouth",
+      "odds": 1.84,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:30:45.619Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_arsenalbournemouth_2026-12-13_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636102",
+      "eventName": "Arsenal - Bournemouth",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.99,
+      "riskCategory": "medium",
+      "riskScore": 6,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:30:45.619Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_arsenalbournemouth_2026-12-13_bntetlapszm4545_kevesebbmint45",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636102",
+      "eventName": "Arsenal - Bournemouth",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-13T15:00:00+01:00",
+      "marketName": "Büntetőlap-szám 4,5 (4.5)",
+      "outcomeName": "Kevesebb, mint 4,5",
+      "odds": 1.47,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:30:45.619Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    }
+  ],
   "history": [
     {
       "id": "16_newenglandminnesota_2026-12-11_hendikep6565_newengland65",
@@ -14808,7 +14875,10 @@
     "1_vfbstuttgartlille_2026-12-09_melyikcsapatvgzieltbbszgletet_vfbstuttgart",
     "16_newenglandminnesota_2026-12-11_amrkzsgyztese_minnesota",
     "16_newenglandminnesota_2026-12-11_pontszm375375_tbbmint375",
-    "16_newenglandminnesota_2026-12-11_hendikep6565_newengland65"
+    "16_newenglandminnesota_2026-12-11_hendikep6565_newengland65",
+    "1_arsenalbournemouth_2026-12-13_ktesly_dntetlenvagybournemouth",
+    "1_arsenalbournemouth_2026-12-13_glszm2525_kevesebbmint25",
+    "1_arsenalbournemouth_2026-12-13_bntetlapszm4545_kevesebbmint45"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
