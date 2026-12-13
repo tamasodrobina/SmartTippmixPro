@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T14:57:33.745Z",
+  "updatedAt": "2026-12-13T15:47:12.773Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 465,
-      "won": 276,
+      "totalChecked": 466,
+      "won": 277,
       "lost": 189,
       "winRate": 59,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 220,
-          "won": 130,
+          "totalChecked": 221,
+          "won": 131,
           "lost": 90,
           "winRate": 59
         },
@@ -611,28 +611,6 @@
       "categorySubName": "Skót Liga-kupa"
     },
     {
-      "id": "1_cracoviakrakklechpoznan_2026-12-13_1x2_lechpoznan",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5634571",
-      "eventName": "Cracovia Krakkó - Lech Poznan",
-      "competitionName": "Lengyelország - Lengyel bajnokság",
-      "eventDate": "2026-12-13T14:45:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Lech Poznan",
-      "odds": 1.86,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_lengyel_bajnokság",
-      "categorySubName": "Lengyel bajnokság"
-    },
-    {
       "id": "1_hajduksplitrijeka_2026-12-13_1x2_hajduksplit",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -656,6 +634,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_cracoviakrakklechpoznan_2026-12-13_1x2_lechpoznan",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Cracovia Krakkó - Lech Poznan",
+      "eventDate": "2026-12-13T14:45:00+01:00",
+      "competitionName": "Lengyelország - Lengyel bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Lech Poznan",
+      "odds": 1.86,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T15:47:12.773Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_lengyel_bajnokság",
+      "categorySubName": "Lengyel bajnokság"
+    },
     {
       "id": "1_atlmadridvalencia_2026-12-13_bntetlapszm3535_tbbmint35",
       "sportId": 1,
