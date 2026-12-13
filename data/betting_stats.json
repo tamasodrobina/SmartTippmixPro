@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:21:58.372Z",
+  "updatedAt": "2026-12-13T13:22:07.767Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -511,11 +511,11 @@
       "marketName": "A mérkőzés győztese",
       "outcomeName": "Cleveland",
       "odds": 1.5,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:21:58.372Z",
+      "addedAt": "2026-12-13T13:22:07.767Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -533,11 +533,11 @@
       "marketName": "Pontszám 34,5 (34.5)",
       "outcomeName": "Több, mint 34,5",
       "odds": 1.62,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:21:58.372Z",
+      "addedAt": "2026-12-13T13:22:07.767Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -556,10 +556,10 @@
       "outcomeName": "Cleveland -2,5",
       "odds": 1.6,
       "riskCategory": "medium",
-      "riskScore": 4,
+      "riskScore": 5,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-13T13:21:58.372Z",
+      "addedAt": "2026-12-13T13:22:07.767Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -15544,7 +15544,9 @@
     "1_atlmadridvalencia_2026-12-13_hazaicsapatglszm1515_tbbmint15",
     "1_atlmadridvalencia_2026-12-13_lesz11es_nem",
     "1_atlmadridvalencia_2026-12-13_bntetlapszm4545_kevesebbmint45",
-    "16_seattlenygiants_2026-12-13_pontszm415415_kevesebbmint415"
+    "16_seattlenygiants_2026-12-13_pontszm415415_kevesebbmint415",
+    "16_clevelandatlanta_2026-12-13_pontszm385385_kevesebbmint385",
+    "16_clevelandatlanta_2026-12-13_hazaicsapatpontszm195195_tbbmint195"
   ],
   "ticketHistory": [
     {
