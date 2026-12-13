@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T17:17:13.075Z",
+  "updatedAt": "2026-12-13T17:27:21.272Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 477,
+      "totalChecked": 478,
       "won": 283,
-      "lost": 194,
+      "lost": 195,
       "winRate": 59,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 226,
+          "totalChecked": 227,
           "won": 134,
-          "lost": 92,
+          "lost": 93,
           "winRate": 59
         },
         "high": {
@@ -367,31 +367,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_casapianacionalmadeira_2026-12-13_1x2_casapia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636291",
       "eventName": "Casa Pia - Nacional Madeira",
-      "competitionName": "Portugália - Portugál bajnokság",
       "eventDate": "2026-12-13T16:30:00+01:00",
+      "competitionName": "Portugália - Portugál bajnokság",
       "marketName": "1X2",
       "outcomeName": "Casa Pia",
       "odds": 1.86,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-13T13:38:19.973Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "0-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-13T17:27:21.272Z",
+      "status": "lost",
       "categoryGroupKey": "other",
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_portugál_bajnokság",
       "categorySubName": "Portugál bajnokság"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_deportivoacorunaathbilbao_2026-12-13_melyikcsapatszerziaz1glt1_athbilbao",
       "sportId": 1,
