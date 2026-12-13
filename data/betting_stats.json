@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:49:02.583Z",
+  "updatedAt": "2026-12-13T13:19:01.077Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -411,6 +411,94 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "16_carolinaneworleans_2026-12-13_amrkzsgyztese_carolina",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5636814",
+      "eventName": "Carolina - New Orleans",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-13T19:00:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Carolina",
+      "odds": 1.36,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "client_sync",
+      "addedAt": "2026-12-13T13:19:00.949Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattlenygiants_2026-12-13_smithnjigbajaxonelkapottreceivingyardjainakszma995_tbbmint995",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5637064",
+      "eventName": "Seattle - NY Giants",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-13T22:25:00+01:00",
+      "marketName": "SMITH-NJIGBA, JAXON elkapott (receiving) yard-jainak száma? 99,5",
+      "outcomeName": "Több, mint 99,5",
+      "odds": 1.76,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T13:19:01.077Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattlenygiants_2026-12-13_pontszm385385_tbbmint385",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5637064",
+      "eventName": "Seattle - NY Giants",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-13T22:25:00+01:00",
+      "marketName": "Pontszám 38,5 (38.5)",
+      "outcomeName": "Több, mint 38,5",
+      "odds": 1.67,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T13:19:01.077Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattlenygiants_2026-12-13_hendikep7575_seattle75",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5637064",
+      "eventName": "Seattle - NY Giants",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-13T22:25:00+01:00",
+      "marketName": "Hendikep -7,5 (-7.5)",
+      "outcomeName": "Seattle -7,5",
+      "odds": 1.71,
+      "riskCategory": "medium",
+      "riskScore": 6,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T13:19:01.077Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -15154,7 +15242,11 @@
     "1_sunderlandnottingham_2026-12-13_mindktcsapatszerezglt_nem",
     "1_atlmadridvalencia_2026-12-13_glszm2525_tbbmint25",
     "1_atlmadridvalencia_2026-12-13_szgletszm9595_tbbmint95",
-    "1_atlmadridvalencia_2026-12-13_bntetlapszm3535_tbbmint35"
+    "1_atlmadridvalencia_2026-12-13_bntetlapszm3535_tbbmint35",
+    "16_carolinaneworleans_2026-12-13_amrkzsgyztese_carolina",
+    "16_seattlenygiants_2026-12-13_smithnjigbajaxonelkapottreceivingyardjainakszma995_tbbmint995",
+    "16_seattlenygiants_2026-12-13_pontszm385385_tbbmint385",
+    "16_seattlenygiants_2026-12-13_hendikep7575_seattle75"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -15382,7 +15474,8 @@
     "1_mainzfreiburg_2026-12-13_szgletszm9595_kevesebbmint95",
     "1_atlmadridvalencia_2026-12-13_hazaicsapatglszm1515_tbbmint15",
     "1_atlmadridvalencia_2026-12-13_lesz11es_nem",
-    "1_atlmadridvalencia_2026-12-13_bntetlapszm4545_kevesebbmint45"
+    "1_atlmadridvalencia_2026-12-13_bntetlapszm4545_kevesebbmint45",
+    "16_seattlenygiants_2026-12-13_pontszm415415_kevesebbmint415"
   ],
   "ticketHistory": [
     {
@@ -18903,13 +18996,13 @@
               "marketName": "1X2",
               "outcomeName": "Olympiakosz",
               "odds": 1.41,
-              "status": "lost"
+              "status": "pending"
             },
             {
               "marketName": "Lesz kiállítás?",
               "outcomeName": "Nem",
               "odds": 1.1,
-              "status": "won"
+              "status": "pending"
             }
           ],
           "riskCategory": "low",
@@ -18918,11 +19011,11 @@
           "estimatedProbability": 78,
           "reasoning": "A pireuszi gárda nemzetközi rutinja és minősége messze felülmúlja a szlovén Celje keretét. Bár El Kaabi és Yazıcı hiányozni fog sérülés miatt, az Olympiakosz szervezettsége és védelmi stabilitása elégséges a magabiztos idegenbeli sikerhez egy tiszta, sportszerű mérkőzésen.",
           "riskExplanation": "A Celje hazai pályán lelkesen játszhat és meglepheti a görög védelmet egy korai kontra-góllal.",
-          "status": "lost",
-          "won": false,
-          "finalScore": "1-1",
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-11T04:47:14.990Z"
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
         },
         {
           "itemIndex": 2,
@@ -18941,13 +19034,13 @@
               "marketName": "1. félidő - Döntetlennél a tét visszajár",
               "outcomeName": "Nijmegen",
               "odds": 1.24,
-              "status": "lost"
+              "status": "pending"
             },
             {
               "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
               "outcomeName": "Nijmegen",
               "odds": 1.37,
-              "status": "lost"
+              "status": "pending"
             }
           ],
           "riskCategory": "low",
@@ -18956,11 +19049,11 @@
           "estimatedProbability": 72,
           "reasoning": "Az Ararat-Armenia eddig pont nélkül áll az EL-ben és folyamatosan komoly védekezési hibákat vét. A holland Nijmegen támadójátéka (Sierhuis vezetésével) nagyságrendekkel hatékonyabb, így a vendégek már a mérkőzés elejétől magukhoz ragadják az irányítást és megszerezhetik a vezetést.",
           "riskExplanation": "A jereváni havazás és hideg időjárás nehezítheti a hollandok megszokott kombinatív játékát.",
-          "status": "lost",
-          "won": false,
-          "finalScore": "2-3",
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-11T04:47:15.138Z"
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
         },
         {
           "itemIndex": 3,
@@ -18981,11 +19074,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Premier League-ben edződött Crystal Palace fizikai fölénye és gyorsasága döntő lehet a lengyel Jagiellonia ellen. Jean-Philippe Mateta jó formában van, a Palace pedig a nyolc közé jutásért hajt, így nem engedhet meg magának pontvesztést Lengyelországban.",
           "riskExplanation": "A Jagiellonia a Chorten Arenában kellemetlen, harcos ellenfél, és pontrúgásokból veszélyes lehet.",
-          "status": "lost",
-          "won": false,
-          "finalScore": "2-2",
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-11T04:47:15.281Z"
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
         },
         {
           "itemIndex": 4,
@@ -19004,13 +19097,13 @@
               "marketName": "1X2",
               "outcomeName": "AZ Alkmaar",
               "odds": 1.33,
-              "status": "won"
+              "status": "pending"
             },
             {
               "marketName": "Büntetőlap-szám 3,5 (3.5)",
               "outcomeName": "Több, mint 3,5",
               "odds": 1.48,
-              "status": "won"
+              "status": "pending"
             }
           ],
           "riskCategory": "medium",
@@ -19019,11 +19112,11 @@
           "estimatedProbability": 64,
           "reasoning": "Az AZ Alkmaar hazai pályán az AFAS Stadionban különösen meggyőző támadójátékot mutat be. A Sturm Graz agresszív, sokat szabálytalankodó osztrák stílusa garantálja a magas lapok számát, miközben az Alkmaar minőségbeli fölénye hazai győzelmet eredményez.",
           "riskExplanation": "A Sturm Graz kontrái és pontrúgásai veszélyt jelenthetnek, amennyiben az Alkmaar védelme elaludna.",
-          "status": "won",
-          "won": true,
-          "finalScore": "1-0",
-          "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-11T04:47:15.424Z"
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
         }
       ]
     },
