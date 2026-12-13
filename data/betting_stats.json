@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:36:09.926Z",
+  "updatedAt": "2026-12-13T13:37:32.001Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18731,6 +18731,203 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_67694618_5",
+      "createdAt": "2026-12-13T13:37:32.001Z",
+      "updatedAt": "2026-12-13T13:37:32.001Z",
+      "totalItemsCount": 5,
+      "combinedOdds": 20.99,
+      "combinedProbability": 23.6,
+      "avgRiskScore": 3,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "10h",
+        "minOdds": 1.5,
+        "maxOdds": 2.5,
+        "sportIds": [
+          16
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5636813",
+          "eventName": "Detroit - Tennessee",
+          "eventDate": "2026-12-13T19:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Detroit + Pontszám 51,5 (51.5): Több, mint 51,5",
+          "odds": 1.88,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Detroit",
+              "odds": 1.23,
+              "status": "pending"
+            },
+            {
+              "marketName": "Pontszám 51,5 (51.5)",
+              "outcomeName": "Több, mint 51,5",
+              "odds": 1.64,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A Detroit Lions (9-3) hazai pályán ligaelit támadójátékkal bír, míg a Tennessee Titans védelme a liga leggyengébbjei közé tartozik a megengedett yardok terén. A Titans előző meccse megtévesztő, a Lions támadógépezete és Jared Goff stabil játéka kétségtelenül hozza a győzelmet, miközben a pontgazdag találkozó garantált.",
+          "riskExplanation": "A Titans váratlan javulása az előző fordulóban okozhat meglepetést, de a Ford Fielden a Detroit támadófölénye dominálni fog.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5637065",
+          "eventName": "San Francisco - LA Rams",
+          "eventDate": "2026-12-13T22:25:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: San Francisco + Mezőnygólok száma 2,5 (2.5): Több, mint 2,5",
+          "odds": 1.87,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "San Francisco",
+              "odds": 1.46,
+              "status": "pending"
+            },
+            {
+              "marketName": "Mezőnygólok száma 2,5 (2.5)",
+              "outcomeName": "Több, mint 2,5",
+              "odds": 1.36,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 72,
+          "reasoning": "A 11-1-es mérleggel büszkélkedő San Francisco 49ers hazai pályán óriási formában van (FPI modell szerint 64.7% esély). Brock Purdy vezetésével a támadósor szinte állíthatatlan, ugyanakkor a divíziórangadók mindig kiélezettek, így a pontszerző zónák elérése után a felek gyakran kényszerülnek mezőnygólokra.",
+          "riskExplanation": "A Rams védelemben Myles Garrett esetleges jó játéka megállíthat néhány drive-ot, ami növeli a mezőnygólok esélyét, de a győzelmet nehezen fenyegeti.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5636817",
+          "eventName": "Miami - Chicago",
+          "eventDate": "2026-12-13T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "A mérkőzés győztese + Pontszám 40,5 (40.5)",
+          "outcomeName": "Vendég és több",
+          "odds": 1.89,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "reasoning": "A Chicago Bears 10-2-es mérleggel dominál, míg a Miami Dolphins csupán 1-11-gyel szerénykedik és tartalékos quaterbackkel (Kyle McCord) áll fel. A Bears támadósora Caleb Williams irányításával könnyedén átlépi a 40.5 pontos határt a liga egyik leggyengébb védelme ellen.",
+          "riskExplanation": "A Bears esetleges kényelmes játéka a végjátékban lassíthatja a pontgyártást, de a győzelmük és a meccs pontszáma papírforma.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5636814",
+          "eventName": "Carolina - New Orleans",
+          "eventDate": "2026-12-13T19:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Carolina + Pontszám 42,5 (42.5): Több, mint 42,5",
+          "odds": 1.95,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Carolina",
+              "odds": 1.41,
+              "status": "pending"
+            },
+            {
+              "marketName": "Pontszám 42,5 (42.5)",
+              "outcomeName": "Több, mint 42,5",
+              "odds": 1.58,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 70,
+          "reasoning": "A Carolina Panthers (6-6) hazai pályán harcol az NFC South vezetéséért. Bryce Young kiváló formában mozgatja a csapattámadást, míg a New Orleans Saints (3-9) tartalék irányítóval (Spencer Rattler) lép pályára és súlyos védelmi hiányzikkal küzd.",
+          "riskExplanation": "Az NFC South rangadók gyakran szorosabbak a vártnál, de a Panthers motivációja és a Saints idegenbeli gyengesége döntő.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5637064",
+          "eventName": "Seattle - NY Giants",
+          "eventDate": "2026-12-13T22:25:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "A mérkőzés győztese: Seattle + Mezőnygólok száma 2,5 (2.5): Több, mint 2,5",
+          "odds": 1.62,
+          "subSelections": [
+            {
+              "marketName": "A mérkőzés győztese",
+              "outcomeName": "Seattle",
+              "odds": 1.17,
+              "status": "pending"
+            },
+            {
+              "marketName": "Mezőnygólok száma 2,5 (2.5)",
+              "outcomeName": "Több, mint 2,5",
+              "odds": 1.43,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 80,
+          "reasoning": "A Seattle Seahawks otthonában rendkívül erős (7-5), és Sam Darnold vezetésével stabil támadójátékot mutat be. A Giants védelem ellen a drive-ok gyakran elakadnak a red zone-ban, ami stabil mezőnygól-lehetőségeket eredményez, miközben a győzelmük hazai pályán szinte kötelező.",
+          "riskExplanation": "A Giants támadósora Darnell Mooney révén okozhat váratlan pillanatokat, de a Seahawks védelem irányítása alatt tartja a találkozót.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_437365868_4",
       "createdAt": "2026-12-12T15:48:45.696Z",
