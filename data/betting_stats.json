@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:44:00.697Z",
+  "updatedAt": "2026-12-13T12:48:53.420Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -345,6 +345,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_atlmadridvalencia_2026-12-13_hazaicsapatglszm1515_tbbmint15",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636658",
+      "eventName": "Atl. Madrid - Valencia",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-13T14:00:00+01:00",
+      "marketName": "Hazai csapat - Gólszám 1,5 (1.5)",
+      "outcomeName": "Több, mint 1,5",
+      "odds": 1.51,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:48:53.420Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_atlmadridvalencia_2026-12-13_lesz11es_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636658",
+      "eventName": "Atl. Madrid - Valencia",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-13T14:00:00+01:00",
+      "marketName": "Lesz 11-es?",
+      "outcomeName": "Nem",
+      "odds": 1.35,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:48:53.420Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_atlmadridvalencia_2026-12-13_bntetlapszm4545_kevesebbmint45",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636658",
+      "eventName": "Atl. Madrid - Valencia",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-13T14:00:00+01:00",
+      "marketName": "Büntetőlap-szám 4,5 (4.5)",
+      "outcomeName": "Kevesebb, mint 4,5",
+      "odds": 1.56,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:48:53.420Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     }
   ],
   "history": [
@@ -15085,7 +15151,10 @@
     "1_mainzfreiburg_2026-12-13_bntetlapszm3535_tbbmint35",
     "1_sunderlandnottingham_2026-12-13_glszm2525_kevesebbmint25",
     "1_sunderlandnottingham_2026-12-13_ktesly_sunderlandvagydntetlen",
-    "1_sunderlandnottingham_2026-12-13_mindktcsapatszerezglt_nem"
+    "1_sunderlandnottingham_2026-12-13_mindktcsapatszerezglt_nem",
+    "1_atlmadridvalencia_2026-12-13_hazaicsapatglszm1515_tbbmint15",
+    "1_atlmadridvalencia_2026-12-13_lesz11es_nem",
+    "1_atlmadridvalencia_2026-12-13_bntetlapszm4545_kevesebbmint45"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
