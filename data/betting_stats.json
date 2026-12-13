@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:33:54.843Z",
+  "updatedAt": "2026-12-13T12:36:05.521Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -208,6 +208,72 @@
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
       "addedAt": "2026-12-13T12:33:54.843Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_hoffenheimbayernmnchen_2026-12-13_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5634086",
+      "eventName": "Hoffenheim - Bayern München",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-13T17:30:00+01:00",
+      "marketName": "Mindkét csapat szerez gólt + Gólszám 2,5 (2.5)",
+      "outcomeName": "Igen és több, mint 2,5",
+      "odds": 1.32,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:36:05.521Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_hoffenheimbayernmnchen_2026-12-13_dntetlennlattvisszajr_bayernmnchen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5634086",
+      "eventName": "Hoffenheim - Bayern München",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-13T17:30:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Bayern München",
+      "odds": 1.46,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:36:05.521Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_hoffenheimbayernmnchen_2026-12-13_szgletszm9595_tbbmint95",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5634086",
+      "eventName": "Hoffenheim - Bayern München",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-13T17:30:00+01:00",
+      "marketName": "Szögletszám 9,5 (9.5)",
+      "outcomeName": "Több, mint 9,5",
+      "odds": 1.52,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-13T12:36:05.521Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -14947,7 +15013,10 @@
     "1_arsenalbournemouth_2026-12-13_bntetlapszm4545_kevesebbmint45",
     "1_mainzfreiburg_2026-12-13_glszm2525_kevesebbmint25",
     "1_mainzfreiburg_2026-12-13_dntetlennlattvisszajr_mainz",
-    "1_mainzfreiburg_2026-12-13_szgletszm9595_kevesebbmint95"
+    "1_mainzfreiburg_2026-12-13_szgletszm9595_kevesebbmint95",
+    "1_hoffenheimbayernmnchen_2026-12-13_mindktcsapatszerezgltglszm2525_igenstbbmint25",
+    "1_hoffenheimbayernmnchen_2026-12-13_dntetlennlattvisszajr_bayernmnchen",
+    "1_hoffenheimbayernmnchen_2026-12-13_szgletszm9595_tbbmint95"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -15170,7 +15239,8 @@
     "1_manchesterutdrbleipzig_2026-12-08_vendgcsapatglszm1515_tbbmint15",
     "1_manchesterutdrbleipzig_2026-12-08_szgletszm8585_tbbmint85",
     "1_manchesterutdrbleipzig_2026-12-08_bntetlapszm2525_tbbmint25",
-    "1_mainzfreiburg_2026-12-13_mindktcsapatszerezglt_igen"
+    "1_mainzfreiburg_2026-12-13_mindktcsapatszerezglt_igen",
+    "1_hoffenheimbayernmnchen_2026-12-13_ktesly_hoffenheimvagydntetlen"
   ],
   "ticketHistory": [
     {
