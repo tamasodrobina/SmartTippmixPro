@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:43:23.362Z",
+  "updatedAt": "2026-12-14T12:51:18.771Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -19338,6 +19338,165 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_2016358676_4",
+      "createdAt": "2026-12-14T12:51:18.771Z",
+      "updatedAt": "2026-12-14T12:51:18.771Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 12.07,
+      "combinedProbability": 17,
+      "avgRiskScore": 4,
+      "overallRiskLevel": "Közepes",
+      "settings": {
+        "timeframe": "11h",
+        "minOdds": 1.45,
+        "maxOdds": 2.3,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Magyarország - NB I",
+          "eventId": "5637138",
+          "eventName": "FTC - Puskás Akadémia",
+          "eventDate": "2026-12-14T19:30:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: FTC + 1X2 + Gólszám 1,5 (1.5): Hazai és több",
+          "odds": 1.93,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "FTC",
+              "odds": 1.4,
+              "status": "pending"
+            },
+            {
+              "marketName": "1X2 + Gólszám 1,5 (1.5)",
+              "outcomeName": "Hazai és több",
+              "odds": 1.47,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A múltbeli statisztikáink alapján a Fogadáskészítő (Kombi) piacon kiemelkedő, 69%-os találati aránnyal dolgozunk, míg a sima 1X2 piacokat gyengébbnek ítéljük. Az FTC hazai pályán domináns, és a Puskás Akadémia ellen a győzelem mellett a gólok száma is kedvezően alakulhat, így a hazai siker kombinálása a legalább 1,5-ös gólszámmal kiváló és biztonságos értéket képvisel az előírt odds-sávban.",
+          "riskExplanation": "A fő kockázatot egy esetleges korai vendég gól vagy egy makacs, zárt védekezés jelentheti, ami nehezítheti a ferencvárosi rohamokat.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Horvátország - Horvát bajnokság",
+          "eventId": "5634715",
+          "eventName": "Lokomotív Zágráb - Dinamo Zágráb",
+          "eventDate": "2026-12-14T18:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Dinamo Zágráb + 1X2 + Gólszám 2,5 (2.5): Vendég és több",
+          "odds": 1.62,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Dinamo Zágráb",
+              "odds": 1.15,
+              "status": "pending"
+            },
+            {
+              "marketName": "1X2 + Gólszám 2,5 (2.5)",
+              "outcomeName": "Vendég és több",
+              "odds": 1.49,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A Dinamo Zágráb a horvát liga domináns csapata, a Lokomotív elleni meccseken hagyományosan sok gól születik a vendégek javára.",
+          "riskExplanation": "A városi rangadók dinamikája néha kiszámíthatatlan, a Lokomotív extra motivációval léphet pályára.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Görögország - Görög bajnokság",
+          "eventId": "5635103",
+          "eventName": "Kifiszia - OFI",
+          "eventDate": "2026-12-14T18:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Kétesély: Döntetlen vagy OFI + 2. félidő - Gólszám 1,5 (1.5): Kevesebb, mint 1,5",
+          "odds": 2.27,
+          "subSelections": [
+            {
+              "marketName": "Kétesély",
+              "outcomeName": "Döntetlen vagy OFI",
+              "odds": 1.55,
+              "status": "pending"
+            },
+            {
+              "marketName": "2. félidő - Gólszám 1,5 (1.5)",
+              "outcomeName": "Kevesebb, mint 1,5",
+              "odds": 1.56,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "reasoning": "A görög bajnokságban a Kifiszia és az OFI is gyakran játszik szoros, kevés gólos mérkőzéseket. Az OFI pontszerzése statisztikailag valószínűbb.",
+          "riskExplanation": "A görög bajnokságban a játékvezetők gyakran osztogatnak lapokat, ami egy kiállítással teljesen megváltoztathatja a mérkőzés képét.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "5637132",
+          "eventName": "Hull City - Tottenham",
+          "eventDate": "2026-12-14T21:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "1X2",
+          "outcomeName": "Tottenham",
+          "odds": 1.7,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 56,
+          "reasoning": "Hivatalos TippmixPro kínálatból kiválasztott, a megadott 1.45–2.30 sávba eső prioritásos opció.",
+          "riskExplanation": "Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_67694618_5",
       "createdAt": "2026-12-13T13:37:32.001Z",
