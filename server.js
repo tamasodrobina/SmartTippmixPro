@@ -4,7 +4,7 @@ import dotenv from 'dotenv';
 import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips, recordAnalyzedTicket, recordTicketReplacements, evaluatePendingTickets, getTicketStats, recordBuilderTicket, getBuilderTicketStats } from './tracker.js';
+import { initTracker, recordTip, recordTipsBatch, evaluatePendingTips, getStats, resetTracker, getHistory, recordEvaluatedTip, attachHistoricalAccuracyToTips, recordAnalyzedTicket, recordTicketReplacements, evaluatePendingTickets, getTicketStats, recordBuilderTicket, getBuilderTicketStats, buildAiFeedbackSummaryForBuilder } from './tracker.js';
 
 dotenv.config();
 
@@ -4285,9 +4285,11 @@ app.post('/api/builder/generate', async (req, res) => {
       });
     }
 
-    // ESPN + RSS háttérkutatás a legjobb jelöltekhez
-    const researchSlice = validEvents.slice(0, Math.min(validEvents.length, Math.max(tipCount + 4, 12)));
+    // ESPN + RSS háttérkutatás a legjobb jelöltekhez (N+2 Ördög Ügyvédje szűréshez bővebb keret)
+    const stage1Target = Math.min(validEvents.length, tipCount + 2);
+    const researchSlice = validEvents.slice(0, Math.min(validEvents.length, Math.max(stage1Target + 4, 12)));
     const { researchText, webSources } = await gatherWebResearchForMatches(researchSlice);
+    const feedbackBlock = buildAiFeedbackSummaryForBuilder();
 
     const eventsPayload = researchSlice.map(ev => ({
       eventId: String(ev.eventId),
@@ -4309,10 +4311,10 @@ app.post('/api/builder/generate', async (req, res) => {
     }));
 
     const prompt = `Te egy profi sportfogadási szelvénykészítő és kockázatelemző AI vagy (SmartTippmixPro).
-A feladatod egy pontosan ${tipCount} kötéses, valódi TippmixPro piacokra épülő, a lehető legmagasabb találati biztonságú szelvény összeállítása.
+A feladatod ${stage1Target} darab jelölt tipp összeállítása (amelyekből egy 2. körös kockázati szűrő választja ki a végleges ${tipCount} legerősebb tippet), valódi TippmixPro piacokra építve.
 
 SZIGORÚ SZABÁLYOK:
-1. PONTOSAN ${tipCount} darab tippet válassz ki, és MINDEN tipp KÜLÖNBÖZŐ mérkőzésről (különböző eventId) származzon! Egy meccsről legfeljebb 1 tipp lehet.
+1. PONTOSAN ${stage1Target} darab jelölt tippet válassz ki, és MINDEN tipp KÜLÖNBÖZŐ mérkőzésről (különböző eventId) származzon! Egy meccsről legfeljebb 1 tipp lehet.
 2. Sima 1-piacos tippnél KIZÁRÓLAG az "availableMarkets" listából válassz pontos eventId, marketName, outcomeName és odds értékekkel.
 3. FOGADÁSKÉSZÍTŐ (KOMBI) OPCIÓ: Ha egy mérkőzésnél 2 biztonságosabb, egymással összeegyeztethető, NEM ellentmondó piac kombinálásával (a "comboBuildingMarkets" / "availableMarkets" listából, pl. 1X + 1.5 gól felett, vagy Hazai győzelem + 7.5 szöglet felett) JOBB és biztonságosabb odds érhető el a ${minOdds.toFixed(2)} – ${maxOdds.toFixed(2)} sávban, bátran rakj össze meccsen belüli Fogadáskészítő kombit!
    - A kombi is PONTOSAN 1 tippnek számít a szelvényen!
@@ -4321,6 +4323,7 @@ SZIGORÚ SZABÁLYOK:
 5. Minden tippnél adj alapos, magyar nyelvű szakmai indoklást ("reasoning") ÉS külön emeld ki a lehetséges buktatókat / kockázatokat ("riskExplanation"), valamint 2-3 rövid kulcstényezőt ("keyFactors").
 6. Adj valósághű becsült találati valószínűséget ("estimatedProbability", pl. 55-82%) és 1–10-es kockázati pontszámot ("riskScore": 1-3 Alacsony, 4-6 Közepes, 7-10 Magas).
 
+${feedbackBlock ? `${feedbackBlock}\n` : ''}
 FRISS HÁTTÉRKUTATÁS (ESPN STATISZTIKÁK, SÉRÜLTEK, HÍREK):
 ${researchText || 'Nincs extra háttéradat.'}
 
@@ -4329,7 +4332,7 @@ ${JSON.stringify(eventsPayload, null, 2)}
 
 Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
 {
-  "ticketVerdict": "2-3 mondatos összefoglaló a teljes összeállított szelvény erősségéről és kockázati profiljáról.",
+  "ticketVerdict": "2-3 mondatos összefoglaló a szelvény erősségéről és kockázati profiljáról.",
   "tips": [
     {
       "eventId": "pontos eventId string",
@@ -4359,19 +4362,19 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
 
     // Hivatalos TippmixPro piacokra pattintás (sima ÉS Fogadáskészítő kombi támogatással) + duplikátum-szűrés
     const seenEventIds = new Set();
-    let finalTips = [];
+    let candidateTips = [];
 
     for (const rawT of rawTips) {
       const validated = validateAndSnapBuilderTip(rawT, researchSlice, minOdds, maxOdds);
       if (!validated) continue;
       if (seenEventIds.has(validated.eventId)) continue;
       seenEventIds.add(validated.eventId);
-      finalTips.push(validated);
-      if (finalTips.length >= tipCount) break;
+      candidateTips.push(validated);
+      if (candidateTips.length >= stage1Target) break;
     }
 
-    // Ha az AI kevesebb érvényes egyedi meccset adott vissza, fallbackkel kiegészítjük a maradék validEvents-ből
-    if (finalTips.length < tipCount) {
+    // Ha az AI kevesebb érvényes egyedi meccset adott vissza, fallbackkel kiegészítjük legalább tipCount-ig
+    if (candidateTips.length < tipCount) {
       for (const ev of validEvents) {
         const evId = String(ev.eventId);
         if (seenEventIds.has(evId)) continue;
@@ -4380,13 +4383,15 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
         seenEventIds.add(evId);
         const implied = Math.max(25, Math.min(85, Math.round((1 / Number(bestM.odds)) * 96)));
         const rScore = bestM.odds <= 1.45 ? 3 : (bestM.odds <= 1.85 ? 5 : 7);
-        finalTips.push({
+        candidateTips.push({
           eventId: evId,
           sportId: ev.sportId,
           sportName: ev.sportName,
           competitionName: ev.competitionGroupName ? `${ev.competitionGroupName} - ${ev.competitionName}` : ev.competitionName,
           eventName: ev.eventName,
           eventDate: ev.eventDate,
+          isBetBuilder: false,
+          subSelections: [],
           marketName: bestM.marketName,
           outcomeName: bestM.outcomeName,
           odds: Number(Number(bestM.odds).toFixed(2)),
@@ -4397,17 +4402,137 @@ Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
           riskExplanation: 'Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.',
           keyFactors: [`TippmixPro odds: ${Number(bestM.odds).toFixed(2)}`]
         });
-        if (finalTips.length >= tipCount) break;
+        if (candidateTips.length >= tipCount) break;
       }
     }
 
-    finalTips = attachHistoricalAccuracyToTips(finalTips);
-    const summary = computeBuilderTicketSummary(finalTips, parsed?.ticketVerdict || '');
+    candidateTips = attachHistoricalAccuracyToTips(candidateTips);
+
+    // 2. LÉPCSŐ: "ÖRDÖG ÜGYVÉDJE" KOCKÁZATI SZŰRŐ (N+2 jelöltből a leggyengébb láncszemek kidobása)
+    let finalTips = candidateTips;
+    let finalVerdict = parsed?.ticketVerdict || '';
+    let riskGateSummary = null;
+
+    if (candidateTips.length > tipCount) {
+      const dropCount = candidateTips.length - tipCount;
+      const auditPayload = candidateTips.map((t, idx) => ({
+        idx,
+        eventId: t.eventId,
+        eventName: t.eventName,
+        competitionName: t.competitionName,
+        isBetBuilder: Boolean(t.isBetBuilder),
+        marketName: t.marketName,
+        outcomeName: t.outcomeName,
+        odds: t.odds,
+        riskScore: t.riskScore,
+        estimatedProbability: t.estimatedProbability,
+        historicalHitRate: t.historicalAccuracy?.hasData
+          ? `${t.historicalAccuracy.winRate}% (${t.historicalAccuracy.won}/${t.historicalAccuracy.totalChecked})`
+          : 'nincs adat',
+        reasoning: t.reasoning,
+        riskExplanation: t.riskExplanation
+      }));
+
+      const criticPrompt = `Te egy kíméletlen, szkeptikus sportfogadási kockázatelemző ("Ördög Ügyvédje") vagy.
+Az alábbi ${candidateTips.length} jelölt tippből PONTOSAN ${dropCount} darab LEGGYENGÉBB / LEGKOCKÁZATOSABB láncszemet kell KIDOBNOD, hogy a végleges ${tipCount} tippes szelvény találati esélye a lehető legmagasabb legyen!
+
+SZEMPONTJAID A KIDOBÁSHOZ:
+1. Keresd a csapda-tippeket: idegenbeli/kupameccs sima 1X2-k magas döntetlen-veszéllyel, kulcsjátékos-sérülések, rotáció, vagy gyenge historikus találati arányú piactípusok.
+2. Vegyed szigorúan figyelembe a saját múltbeli statisztikákat!
+
+${feedbackBlock ? `${feedbackBlock}\n` : ''}
+JELÖLT TIPPEK (${candidateTips.length} db):
+${JSON.stringify(auditPayload, null, 2)}
+
+Válaszolj KIZÁRÓLAG érvényes JSON formátumban:
+{
+  "keepEventIds": ["eventId1", "eventId2"],
+  "droppedTips": [
+    { "eventId": "kidobott_eventId", "eventName": "Meccs neve", "reason": "1 rövid mondat, miért ez volt a gyenge láncszem" }
+  ],
+  "finalTicketVerdict": "2 mondatos összefoglaló a megszűrt, végleges ${tipCount} kötéses szelvényről."
+}`;
+
+      try {
+        const criticRes = await callGeminiWithSearch({ apiKey, prompt: criticPrompt, precollectedSources: [] });
+        const criticData = criticRes?.data || {};
+        const keepIds = Array.isArray(criticData.keepEventIds) ? criticData.keepEventIds.map(String) : [];
+        const kept = [];
+        const keptSet = new Set();
+
+        for (const kid of keepIds) {
+          const match = candidateTips.find(t => String(t.eventId) === kid);
+          if (match && !keptSet.has(kid)) {
+            keptSet.add(kid);
+            kept.push(match);
+          }
+          if (kept.length >= tipCount) break;
+        }
+
+        // Ha a kritikus kevesebb ID-t adott vissza, a legalacsonyabb kockázatú maradékból kiegészítjük
+        if (kept.length < tipCount) {
+          const remaining = candidateTips
+            .filter(t => !keptSet.has(String(t.eventId)))
+            .sort((a, b) => (a.riskScore - b.riskScore) || ((b.historicalAccuracy?.winRate || 50) - (a.historicalAccuracy?.winRate || 50)));
+          for (const r of remaining) {
+            keptSet.add(String(r.eventId));
+            kept.push(r);
+            if (kept.length >= tipCount) break;
+          }
+        }
+
+        finalTips = kept;
+        if (criticData.finalTicketVerdict) finalVerdict = criticData.finalTicketVerdict;
+
+        const droppedFromCritic = Array.isArray(criticData.droppedTips) ? criticData.droppedTips : [];
+        const actualDropped = candidateTips
+          .filter(t => !keptSet.has(String(t.eventId)))
+          .map(t => {
+            const cInfo = droppedFromCritic.find(d => String(d.eventId) === String(t.eventId) || d.eventName === t.eventName);
+            return {
+              eventName: t.eventName,
+              marketName: t.marketName,
+              outcomeName: t.outcomeName,
+              odds: t.odds,
+              reason: cInfo?.reason || t.riskExplanation || 'Magasabb relatív kockázat a többi jelölthöz képest.'
+            };
+          });
+
+        riskGateSummary = {
+          evaluatedCount: candidateTips.length,
+          keptCount: finalTips.length,
+          droppedTips: actualDropped
+        };
+      } catch (criticErr) {
+        console.warn('Ördög Ügyvédje szűrő fallback:', criticErr.message);
+        const sorted = [...candidateTips].sort((a, b) =>
+          (a.riskScore - b.riskScore) ||
+          ((b.historicalAccuracy?.winRate || 55) - (a.historicalAccuracy?.winRate || 55)) ||
+          (b.estimatedProbability - a.estimatedProbability)
+        );
+        finalTips = sorted.slice(0, tipCount);
+        const dropped = sorted.slice(tipCount).map(t => ({
+          eventName: t.eventName,
+          marketName: t.marketName,
+          outcomeName: t.outcomeName,
+          odds: t.odds,
+          reason: `Kockázati pontszám (${t.riskScore}/10) alapján kiszűrve.`
+        }));
+        riskGateSummary = {
+          evaluatedCount: candidateTips.length,
+          keptCount: finalTips.length,
+          droppedTips: dropped
+        };
+      }
+    }
+
+    const summary = computeBuilderTicketSummary(finalTips, finalVerdict);
 
     res.json({
       ok: true,
       tips: finalTips,
       summary,
+      riskGateSummary,
       availableMatchesCount: validEvents.length,
       totalTimeframeMatches: candidateEvents.length,
       remainingToday
@@ -4526,6 +4651,7 @@ app.post('/api/builder/replace', async (req, res) => {
       }))
     }));
 
+    const feedbackBlock = buildAiFeedbackSummaryForBuilder();
     const prompt = `Te egy profi sportfogadási szelvénykészítő AI vagy (SmartTippmixPro).
 A felhasználó lecseréli az alábbi tippet egy ÚJ, megbízhatóbb alternatívára:
 LECSERÉLENDŐ TIPP: ${replaceItem.eventName || ''} | ${replaceItem.marketName || ''} -> ${replaceItem.outcomeName || ''} (${replaceItem.odds || ''}x)
@@ -4534,6 +4660,7 @@ FELADAT:
 Válassz ki PONTOSAN 1 darab új tippet az alábbi szabad mérkőzések közül, amelynek oddsa ${minOdds.toFixed(2)} és ${maxOdds.toFixed(2)} között van, a lehető legjobb biztonság/érték aránnyal!
 - Használhatsz sima 1-piacos tippet ("availableMarkets") VAGY meccsen belüli Fogadáskészítő kombit ("isBetBuilder": true, 2 összeegyeztethető piac a "comboBuildingMarkets"-ből a "subSelections" tömbben), ha úgy jobb/biztonságosabb az odds a megadott sávban. Ez is 1 tippnek számít!
 
+${feedbackBlock ? `${feedbackBlock}\n` : ''}
 FRISS HÁTTÉRKUTATÁS:
 ${researchText || 'Nincs extra háttéradat.'}
 

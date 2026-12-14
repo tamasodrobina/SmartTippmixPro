@@ -3198,6 +3198,86 @@ export function getBuilderTicketStats() {
   };
 }
 
+// Öntanuló visszacsatolás a Szelvénykészítő AI promptjához (saját múltbeli találati arányok)
+export function buildAiFeedbackSummaryForBuilder() {
+  const lines = [];
+
+  // 1. Szelvénykészítő saját mérlege piactípusonként
+  const bt = Array.isArray(state.builderTickets) ? state.builderTickets : [];
+  const btLegs = bt.flatMap(t => Array.isArray(t?.items) ? t.items : []).filter(l => l && (l.status === 'won' || l.status === 'lost'));
+
+  if (btLegs.length >= 6) {
+    const byMarket = new Map();
+    for (const l of btLegs) {
+      const m = String(l.marketName || '').toLowerCase();
+      let label = 'Egyéb piac';
+      if (l.isBetBuilder || m.includes('fogadáskészítő') || m.includes('kombi')) label = 'Fogadáskészítő (Kombi)';
+      else if (m === '1x2') label = 'Sima 1X2';
+      else if (m.includes('hendikep')) label = 'Hendikep';
+      else if (m.includes('gól') || m.includes('mindkét')) label = 'Gólszám / BTTS';
+      else if (m.includes('kétesély') || m.includes('döntetlennél')) label = 'Kétesély / DNB';
+      else if (m.includes('szöglet') || m.includes('lap') || m.includes('lövés') || m.includes('kaput')) label = 'Speciális (szöglet/lap/lövés)';
+
+      if (!byMarket.has(label)) byMarket.set(label, { won: 0, total: 0 });
+      const b = byMarket.get(label);
+      b.total++;
+      if (l.status === 'won') b.won++;
+    }
+
+    const strong = [];
+    const weak = [];
+    for (const [label, b] of byMarket.entries()) {
+      if (b.total < 3) continue;
+      const wr = Math.round((b.won / b.total) * 100);
+      const txt = `${label}: ${wr}% (${b.won}/${b.total})`;
+      if (wr >= 60) strong.push(txt);
+      else if (wr <= 48) weak.push(txt);
+    }
+
+    if (strong.length > 0) {
+      lines.push(`- SZELVÉNYKÉSZÍTŐ ERŐS PIACAI (ELŐNYBEN RÉSZESÍTENDŐ): ${strong.join(' | ')}`);
+    }
+    if (weak.length > 0) {
+      lines.push(`- SZELVÉNYKÉSZÍTŐ GYENGE PIACAI (CSAK KIVÉTELESEN ERŐS STATISZTIKÁVAL VÁLASZD!): ${weak.join(' | ')}`);
+    }
+  }
+
+  // 2. Teljes rendszer (600+ tipp) legjobb és leggyengébb liga × piactípus kombinációi
+  try {
+    const insights = buildCategoriesAndInsights().extraInsights;
+    const sections = Array.isArray(insights?.sections) ? insights.sections : [];
+    const bestBuckets = [];
+    const worstBuckets = [];
+
+    for (const sec of sections) {
+      for (const m of (sec.markets || [])) {
+        if ((m.totalChecked || 0) < 6) continue;
+        const entry = {
+          label: `${sec.label} • ${m.name}`,
+          winRate: m.winRate || 0,
+          won: m.won || 0,
+          total: m.totalChecked || 0
+        };
+        if (entry.winRate >= 64) bestBuckets.push(entry);
+        else if (entry.winRate <= 48) worstBuckets.push(entry);
+      }
+    }
+
+    bestBuckets.sort((a, b) => b.winRate - a.winRate || b.total - a.total);
+    worstBuckets.sort((a, b) => a.winRate - b.winRate || b.total - a.total);
+
+    if (bestBuckets.length > 0) {
+      lines.push(`- HISTORIKUSAN LEGERŐSEBB LIGA/PIAC SÁVOK: ${bestBuckets.slice(0, 5).map(x => `${x.label} (${x.winRate}%, ${x.won}/${x.total})`).join(' | ')}`);
+    }
+    if (worstBuckets.length > 0) {
+      lines.push(`- HISTORIKUSAN GYENGE / KERÜLENDŐ LIGA/PIAC SÁVOK: ${worstBuckets.slice(0, 5).map(x => `${x.label} (${x.winRate}%, ${x.won}/${x.total})`).join(' | ')}`);
+    }
+  } catch (_) {}
+
+  if (lines.length === 0) return '';
+  return `SAJÁT MÚLTBELI TALÁLATI STATISZTIKÁK (ÖNTANULÓ VISSZACSATOLÁS — KÖTELEZŐ FIGYELEMBE VENNI!):\n${lines.join('\n')}`;
+}
+
 // 7. GITHUB SZINKRONIZÁCIÓ
 async function pullFromGitHub() {
   try {

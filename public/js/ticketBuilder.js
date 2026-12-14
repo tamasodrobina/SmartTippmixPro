@@ -419,6 +419,24 @@ function renderBuilderResults() {
     dom.builderItemsCountBadge.textContent = `${tips.length} tipp a szelvényen`;
   }
 
+  const rg = state.builderRiskGateSummary;
+  const riskGateHtml = rg && Array.isArray(rg.droppedTips) && rg.droppedTips.length > 0 ? `
+    <div class="p-3 rounded-xl bg-cyan-950/30 border border-cyan-500/30 space-y-1.5">
+      <div class="text-[11px] font-black text-cyan-300 flex items-center gap-1.5">
+        <span>🛡️</span>
+        <span>Ördög Ügyvédje szűrő (${rg.evaluatedCount} jelöltből a ${rg.droppedTips.length} legkockázatosabb automatikusan kiszűrve)</span>
+      </div>
+      <div class="space-y-1">
+        ${rg.droppedTips.map(d => `
+          <div class="text-[11px] text-slate-300">
+            <span class="text-rose-300 font-bold">✕ ${escapeHtml(d.eventName || '')}</span>
+            <span class="text-slate-400">(${escapeHtml(d.marketName || '')}: ${escapeHtml(d.outcomeName || '')})</span> — ${escapeHtml(d.reason || '')}
+          </div>
+        `).join('')}
+      </div>
+    </div>
+  ` : '';
+
   dom.builderSummaryContainer.innerHTML = `
     <div class="flex flex-wrap items-center justify-between gap-3">
       <div>
@@ -461,6 +479,7 @@ function renderBuilderResults() {
         </div>
       </div>
     </div>
+    ${riskGateHtml}
   `;
 
   const saveBtn = document.getElementById('builderSaveTicketBtn');
@@ -585,6 +604,9 @@ async function handleGenerateTicket() {
   isGenerating = true;
   if (dom.builderGenerateBtn) dom.builderGenerateBtn.disabled = true;
   if (dom.builderLoadingSection) dom.builderLoadingSection.classList.remove('hidden');
+  if (dom.builderLoadingStep) {
+    dom.builderLoadingStep.textContent = '1. Öntanuló statisztikák + jelöltek elemzése → 2. Ördög Ügyvédje kockázati szűrő (leggyengébb láncszemek kiszűrése)...';
+  }
   if (dom.builderResultsSection) dom.builderResultsSection.classList.add('hidden');
 
   try {
@@ -617,6 +639,7 @@ async function handleGenerateTicket() {
 
     state.builderGeneratedTips = Array.isArray(data.tips) ? data.tips : [];
     state.builderSummary = data.summary || null;
+    state.builderRiskGateSummary = data.riskGateSummary || null;
     state.builderExcludedEventIds = new Set(state.builderGeneratedTips.map(t => String(t.eventId)));
     state.builderExcludedEventNames = new Set(state.builderGeneratedTips.map(t => String(t.eventName || '')).filter(Boolean));
     state.builderLastSavedSignature = null;
