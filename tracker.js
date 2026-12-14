@@ -2528,7 +2528,7 @@ async function evaluateTicketBetObject(betObj) {
     if (anyLost) {
       betObj.status = 'lost';
       betObj.won = false;
-      betObj.finalScore = foundScore || candidates[0]?.ev?.fulltimeScore ? `${candidates[0].ev.fulltimeScore.participant1Score}-${candidates[0].ev.fulltimeScore.participant2Score}` : null;
+      betObj.finalScore = foundScore || (candidates[0]?.ev?.fulltimeScore ? `${candidates[0].ev.fulltimeScore.participant1Score}-${candidates[0].ev.fulltimeScore.participant2Score}` : null);
       betObj.verificationMethod = usedMethod;
       betObj.evaluatedAt = new Date().toISOString();
       return true;
@@ -2628,12 +2628,16 @@ export async function evaluatePendingTickets() {
     for (const ticket of state.ticketHistory) {
       if (!ticket || !Array.isArray(ticket.items)) continue;
       for (const item of ticket.items) {
-        const itemChanged = await evaluateTicketBetObject(item);
-        if (itemChanged) changed = true;
+        try {
+          const itemChanged = await evaluateTicketBetObject(item);
+          if (itemChanged) changed = true;
 
-        if (item.replacement) {
-          const repChanged = await evaluateTicketBetObject(item.replacement);
-          if (repChanged) changed = true;
+          if (item.replacement) {
+            const repChanged = await evaluateTicketBetObject(item.replacement);
+            if (repChanged) changed = true;
+          }
+        } catch (err) {
+          console.warn('⚠️ Ticket item kiértékelési hiba:', item?.eventName, err.message);
         }
       }
     }
@@ -2643,8 +2647,12 @@ export async function evaluatePendingTickets() {
     for (const bTicket of state.builderTickets) {
       if (!bTicket || !Array.isArray(bTicket.items)) continue;
       for (const item of bTicket.items) {
-        const itemChanged = await evaluateTicketBetObject(item);
-        if (itemChanged) changed = true;
+        try {
+          const itemChanged = await evaluateTicketBetObject(item);
+          if (itemChanged) changed = true;
+        } catch (err) {
+          console.warn('⚠️ Builder ticket item kiértékelési hiba:', item?.eventName, err.message);
+        }
       }
     }
   }
