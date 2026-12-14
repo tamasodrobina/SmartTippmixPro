@@ -1745,6 +1745,49 @@ export async function fetchTippmixProMatchDetails(matchId) {
   }
 }
 
+export async function searchTippmixOfficialResults(sportId = 1, searchQuery = '') {
+  const q = String(searchQuery || '').trim();
+  if (q.length < 3) return [];
+  const cacheKey = `search_${sportId}_${q.toLowerCase()}`;
+  const now = Date.now();
+
+  if (resultsCache.has(cacheKey)) {
+    const cached = resultsCache.get(cacheKey);
+    if (now - cached.ts < 5 * 60 * 1000) {
+      return cached.data;
+    }
+  }
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    const res = await fetch(TIPPMIX_RESULTS_URL, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Origin': 'https://www.tippmix.hu',
+        'Referer': 'https://www.tippmix.hu/eredmenyek',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+      },
+      body: JSON.stringify({
+        sportId: Number(sportId) || 1,
+        pageSize: 25,
+        page: 1,
+        search: q
+      }),
+      signal: controller.signal
+    });
+    clearTimeout(timer);
+    if (!res.ok) return [];
+    const json = await res.json();
+    const events = Array.isArray(json?.events) ? json.events : [];
+    resultsCache.set(cacheKey, { data: events, ts: now });
+    return events;
+  } catch (_) {
+    return [];
+  }
+}
+
 export async function fetchTippmixOfficialResults(sportId = 1, dateStr) {
   const dateKey = String(dateStr || new Date().toISOString().slice(0, 10)).slice(0, 10);
   const cacheKey = `${sportId}_${dateKey}`;
@@ -2390,6 +2433,34 @@ async function findOfficialSettledMatchForBet(betObj) {
     if (proDet && Array.isArray(proDet.markets) && proDet.markets.length > 0) {
       candidates.push({ ev: proDet, method: 'tippmixpro_official' });
     }
+  }
+
+  // Gyors, dátumtól független direkt keresés a Tippmix v2 eredményekben (search paraméterrel!)
+  const teamPartsForSearch = String(betObj.eventName || '').split(/\s*-\s*/).map(t => t.trim()).filter(t => t.length >= 3);
+  const targetTs = betObj.eventDate ? new Date(betObj.eventDate).getTime() : NaN;
+  const isDateClose = (evDateStr) => {
+    if (isNaN(targetTs) || !evDateStr) return true;
+    const evTs = new Date(evDateStr).getTime();
+    if (isNaN(evTs)) return true;
+    return Math.abs(evTs - targetTs) <= 3 * 24 * 3600 * 1000;
+  };
+
+  for (const qTeam of teamPartsForSearch) {
+    const searchEvents = await searchTippmixOfficialResults(sportId, qTeam);
+    if (Array.isArray(searchEvents) && searchEvents.length > 0) {
+      const matched = searchEvents.find(e =>
+        (betObj.eventId && String(e.id) === String(betObj.eventId)) ||
+        (matchesTeamNames(e.name) && isDateClose(e.date))
+      );
+      if (matched && Array.isArray(matched.markets) && matched.markets.length > 0) {
+        candidates.push({ ev: matched, method: 'tippmix_official' });
+        break;
+      }
+    }
+  }
+
+  if (candidates.length > 0) {
+    return candidates;
   }
 
   for (const d of datesToTry) {
