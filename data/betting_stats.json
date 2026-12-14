@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T19:28:50.918Z",
+  "updatedAt": "2026-12-14T19:58:50.025Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 487,
+      "totalChecked": 488,
       "won": 289,
-      "lost": 198,
+      "lost": 199,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 242,
+          "totalChecked": 243,
           "won": 145,
-          "lost": 97,
+          "lost": 98,
           "winRate": 60
         },
         "medium": {
@@ -193,28 +193,6 @@
       "categorySubName": "Portugál bajnokság"
     },
     {
-      "id": "1_teplicespartapraha_2026-12-14_1x2_spartapraha",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5634236",
-      "eventName": "Teplice - Sparta Praha",
-      "competitionName": "Csehország - Cseh bajnokság",
-      "eventDate": "2026-12-14T19:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Sparta Praha",
-      "odds": 1.53,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_cseh_bajnokság",
-      "categorySubName": "Cseh bajnokság"
-    },
-    {
       "id": "1_eldensefcandorra_2026-12-14_glszm2525_kevesebbmint25",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -304,6 +282,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_teplicespartapraha_2026-12-14_1x2_spartapraha",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Teplice - Sparta Praha",
+      "eventDate": "2026-12-14T19:00:00+01:00",
+      "competitionName": "Csehország - Cseh bajnokság",
+      "marketName": "1X2",
+      "outcomeName": "Sparta Praha",
+      "odds": 1.53,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "3-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T19:58:50.025Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_cseh_bajnokság",
+      "categorySubName": "Cseh bajnokság"
+    },
     {
       "id": "1_otelulgalatipetrolulploiesti_2026-12-14_dntetlennlattvisszajr_otelulgalati",
       "sportId": 1,
