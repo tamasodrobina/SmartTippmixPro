@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T21:32:54.322Z",
+  "updatedAt": "2026-12-14T21:42:39.523Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 490,
+      "totalChecked": 491,
       "won": 290,
-      "lost": 200,
+      "lost": 201,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 244,
+          "totalChecked": 245,
           "won": 146,
-          "lost": 98,
+          "lost": 99,
           "winRate": 60
         },
         "medium": {
@@ -127,28 +127,6 @@
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     },
     {
-      "id": "1_juventusmonza_2026-12-14_1x2_juventus",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5637155",
-      "eventName": "Juventus - Monza",
-      "competitionName": "Olaszország - Olasz A",
-      "eventDate": "2026-12-14T20:45:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Juventus",
-      "odds": 1.48,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_olasz_a",
-      "categorySubName": "Olasz A"
-    },
-    {
       "id": "1_benficabraga_2026-12-14_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -238,6 +216,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_juventusmonza_2026-12-14_1x2_juventus",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Juventus - Monza",
+      "eventDate": "2026-12-14T20:45:00+01:00",
+      "competitionName": "Olaszország - Olasz A",
+      "marketName": "1X2",
+      "outcomeName": "Juventus",
+      "odds": 1.48,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T21:42:39.523Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_olasz_a",
+      "categorySubName": "Olasz A"
+    },
     {
       "id": "1_eldensefcandorra_2026-12-14_glszm2525_kevesebbmint25",
       "sportId": 1,
