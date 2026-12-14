@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T20:42:44.536Z",
+  "updatedAt": "2026-12-14T21:32:54.322Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 489,
+      "totalChecked": 490,
       "won": 290,
-      "lost": 199,
+      "lost": 200,
       "winRate": 59,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 232,
+          "totalChecked": 233,
           "won": 137,
-          "lost": 95,
+          "lost": 96,
           "winRate": 59
         },
         "high": {
@@ -171,28 +171,6 @@
       "categorySubName": "Portugál bajnokság"
     },
     {
-      "id": "1_eldensefcandorra_2026-12-14_glszm2525_kevesebbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636651",
-      "eventName": "Eldense - FC Andorra",
-      "competitionName": "Spanyolország - Spanyol 2.",
-      "eventDate": "2026-12-14T20:30:00+01:00",
-      "marketName": "Gólszám 2,5 (2.5)",
-      "outcomeName": "Kevesebb, mint 2,5",
-      "odds": 1.72,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_2",
-      "categoryGroupName": "Top 5 Bajnokság (2. osztály)",
-      "categorySubKey": "esp_2",
-      "categorySubName": "🇪🇸 La Liga 2 (Spanyol 2.)"
-    },
-    {
       "id": "16_jacksonvillepittsburgh_2026-12-15_amrkzsgyztese_jacksonville",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -260,6 +238,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_eldensefcandorra_2026-12-14_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Eldense - FC Andorra",
+      "eventDate": "2026-12-14T20:30:00+01:00",
+      "competitionName": "Spanyolország - Spanyol 2.",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.72,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "1-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T21:32:54.322Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_2",
+      "categoryGroupName": "Top 5 Bajnokság (2. osztály)",
+      "categorySubKey": "esp_2",
+      "categorySubName": "🇪🇸 La Liga 2 (Spanyol 2.)"
+    },
     {
       "id": "1_ftcpusksakadmia_2026-12-14_1x2_ftc",
       "sportId": 1,
