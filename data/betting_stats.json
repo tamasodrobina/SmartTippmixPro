@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-14T19:58:50.025Z",
+  "updatedAt": "2026-12-14T20:42:44.536Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 488,
-      "won": 289,
+      "totalChecked": 489,
+      "won": 290,
       "lost": 199,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 243,
-          "won": 145,
+          "totalChecked": 244,
+          "won": 146,
           "lost": 98,
           "winRate": 60
         },
@@ -149,28 +149,6 @@
       "categorySubName": "Olasz A"
     },
     {
-      "id": "1_ftcpusksakadmia_2026-12-14_1x2_ftc",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5637138",
-      "eventName": "FTC - Puskás Akadémia",
-      "competitionName": "Magyarország - NB I",
-      "eventDate": "2026-12-14T19:30:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "FTC",
-      "odds": 1.4,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "hun_1",
-      "categoryGroupName": "Magyar NB I & Magyar Kupa",
-      "categorySubKey": "hun_1",
-      "categorySubName": "NB I"
-    },
-    {
       "id": "1_benficabraga_2026-12-14_mindktcsapatszerezglt_igen",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -282,6 +260,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_ftcpusksakadmia_2026-12-14_1x2_ftc",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "FTC - Puskás Akadémia",
+      "eventDate": "2026-12-14T19:30:00+01:00",
+      "competitionName": "Magyarország - NB I",
+      "marketName": "1X2",
+      "outcomeName": "FTC",
+      "odds": 1.4,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T20:42:43.630Z",
+      "status": "won",
+      "categoryGroupKey": "hun_1",
+      "categoryGroupName": "Magyar NB I & Magyar Kupa",
+      "categorySubKey": "hun_1",
+      "categorySubName": "NB I"
+    },
     {
       "id": "1_teplicespartapraha_2026-12-14_1x2_spartapraha",
       "sportId": 1,
@@ -16172,11 +16173,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 52,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T20:42:44.136Z",
           "replacement": null
         },
         {
@@ -16206,7 +16207,7 @@
           "won": false,
           "finalScore": "3-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T19:28:50.918Z",
+          "evaluatedAt": "2026-12-14T20:42:44.523Z",
           "replacement": null
         },
         {
@@ -19446,13 +19447,13 @@
               "marketName": "1X2",
               "outcomeName": "FTC",
               "odds": 1.4,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "1X2 + Gólszám 1,5 (1.5)",
               "outcomeName": "Hazai és több",
               "odds": 1.47,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -19461,11 +19462,11 @@
           "estimatedProbability": 70,
           "reasoning": "A múltbeli statisztikáink alapján a Fogadáskészítő (Kombi) piacon kiemelkedő, 69%-os találati aránnyal dolgozunk, míg a sima 1X2 piacokat gyengébbnek ítéljük. Az FTC hazai pályán domináns, és a Puskás Akadémia ellen a győzelem mellett a gólok száma is kedvezően alakulhat, így a hazai siker kombinálása a legalább 1,5-ös gólszámmal kiváló és biztonságos értéket képvisel az előírt odds-sávban.",
           "riskExplanation": "A fő kockázatot egy esetleges korai vendég gól vagy egy makacs, zárt védekezés jelentheti, ami nehezítheti a ferencvárosi rohamokat.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T20:42:44.536Z"
         },
         {
           "itemIndex": 2,
