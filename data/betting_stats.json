@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:51:18.771Z",
+  "updatedAt": "2026-12-14T12:51:39.014Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -301,6 +301,72 @@
       "categoryGroupName": "Egyéb bajnokságok és kupák",
       "categorySubKey": "oth_román_bajnokság",
       "categorySubName": "Román bajnokság"
+    },
+    {
+      "id": "16_jacksonvillepittsburgh_2026-12-15_amrkzsgyztese_jacksonville",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5656516",
+      "eventName": "Jacksonville - Pittsburgh",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-15T02:15:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Jacksonville",
+      "odds": 1.31,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-14T12:51:39.013Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_jacksonvillepittsburgh_2026-12-15_pontszm355355_tbbmint355",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5656516",
+      "eventName": "Jacksonville - Pittsburgh",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-15T02:15:00+01:00",
+      "marketName": "Pontszám 35,5 (35.5)",
+      "outcomeName": "Több, mint 35,5",
+      "odds": 1.59,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-14T12:51:39.014Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_jacksonvillepittsburgh_2026-12-15_hendikep4545_jacksonville45",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5656516",
+      "eventName": "Jacksonville - Pittsburgh",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-15T02:15:00+01:00",
+      "marketName": "Hendikep -4,5 (-4.5)",
+      "outcomeName": "Jacksonville -4,5",
+      "odds": 1.69,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-14T12:51:39.014Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -15814,7 +15880,10 @@
     "1_gaziantepfkbesiktas_2026-12-14_mindktcsapatszerezglt_igen",
     "1_teplicespartapraha_2026-12-14_1x2_spartapraha",
     "1_eldensefcandorra_2026-12-14_glszm2525_kevesebbmint25",
-    "1_otelulgalatipetrolulploiesti_2026-12-14_dntetlennlattvisszajr_otelulgalati"
+    "1_otelulgalatipetrolulploiesti_2026-12-14_dntetlennlattvisszajr_otelulgalati",
+    "16_jacksonvillepittsburgh_2026-12-15_amrkzsgyztese_jacksonville",
+    "16_jacksonvillepittsburgh_2026-12-15_pontszm355355_tbbmint355",
+    "16_jacksonvillepittsburgh_2026-12-15_hendikep4545_jacksonville45"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
