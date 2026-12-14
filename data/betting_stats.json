@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:24:36.296Z",
+  "updatedAt": "2026-12-14T12:43:23.362Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -19943,13 +19943,13 @@
               "marketName": "1X2",
               "outcomeName": "Olympiakosz",
               "odds": 1.41,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "Lesz kiállítás?",
               "outcomeName": "Nem",
               "odds": 1.1,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -19958,11 +19958,11 @@
           "estimatedProbability": 78,
           "reasoning": "A pireuszi gárda nemzetközi rutinja és minősége messze felülmúlja a szlovén Celje keretét. Bár El Kaabi és Yazıcı hiányozni fog sérülés miatt, az Olympiakosz szervezettsége és védelmi stabilitása elégséges a magabiztos idegenbeli sikerhez egy tiszta, sportszerű mérkőzésen.",
           "riskExplanation": "A Celje hazai pályán lelkesen játszhat és meglepheti a görög védelmet egy korai kontra-góllal.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T12:43:21.961Z"
         },
         {
           "itemIndex": 2,
@@ -19981,13 +19981,13 @@
               "marketName": "1. félidő - Döntetlennél a tét visszajár",
               "outcomeName": "Nijmegen",
               "odds": 1.24,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "Melyik csapat szerzi a(z) 1. gólt? (1)",
               "outcomeName": "Nijmegen",
               "odds": 1.37,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -19996,11 +19996,11 @@
           "estimatedProbability": 72,
           "reasoning": "Az Ararat-Armenia eddig pont nélkül áll az EL-ben és folyamatosan komoly védekezési hibákat vét. A holland Nijmegen támadójátéka (Sierhuis vezetésével) nagyságrendekkel hatékonyabb, így a vendégek már a mérkőzés elejétől magukhoz ragadják az irányítást és megszerezhetik a vezetést.",
           "riskExplanation": "A jereváni havazás és hideg időjárás nehezítheti a hollandok megszokott kombinatív játékát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T12:43:22.358Z"
         },
         {
           "itemIndex": 3,
@@ -20021,11 +20021,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Premier League-ben edződött Crystal Palace fizikai fölénye és gyorsasága döntő lehet a lengyel Jagiellonia ellen. Jean-Philippe Mateta jó formában van, a Palace pedig a nyolc közé jutásért hajt, így nem engedhet meg magának pontvesztést Lengyelországban.",
           "riskExplanation": "A Jagiellonia a Chorten Arenában kellemetlen, harcos ellenfél, és pontrúgásokból veszélyes lehet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T12:43:22.755Z"
         },
         {
           "itemIndex": 4,
@@ -20044,13 +20044,13 @@
               "marketName": "1X2",
               "outcomeName": "AZ Alkmaar",
               "odds": 1.33,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Büntetőlap-szám 3,5 (3.5)",
               "outcomeName": "Több, mint 3,5",
               "odds": 1.48,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -20059,11 +20059,11 @@
           "estimatedProbability": 64,
           "reasoning": "Az AZ Alkmaar hazai pályán az AFAS Stadionban különösen meggyőző támadójátékot mutat be. A Sturm Graz agresszív, sokat szabálytalankodó osztrák stílusa garantálja a magas lapok számát, miközben az Alkmaar minőségbeli fölénye hazai győzelmet eredményez.",
           "riskExplanation": "A Sturm Graz kontrái és pontrúgásai veszélyt jelenthetnek, amennyiben az Alkmaar védelme elaludna.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T12:43:23.362Z"
         }
       ]
     },
