@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T22:02:59.431Z",
+  "updatedAt": "2026-12-14T22:12:55.331Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 492,
-      "won": 290,
+      "totalChecked": 493,
+      "won": 291,
       "lost": 202,
       "winRate": 59,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 234,
-          "won": 137,
+          "totalChecked": 235,
+          "won": 138,
           "lost": 97,
           "winRate": 59
         },
@@ -83,28 +83,6 @@
   },
   "pendingTips": [
     {
-      "id": "1_benficabraga_2026-12-14_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5637157",
-      "eventName": "Benfica - Braga",
-      "competitionName": "Portugália - Portugál bajnokság",
-      "eventDate": "2026-12-14T21:15:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.61,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_portugál_bajnokság",
-      "categorySubName": "Portugál bajnokság"
-    },
-    {
       "id": "16_jacksonvillepittsburgh_2026-12-15_amrkzsgyztese_jacksonville",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -169,31 +147,55 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_espanyolceltavigo_2026-12-14_dntetlennlattvisszajr_espanyol",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636647",
       "eventName": "Espanyol - Celta Vigo",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
       "eventDate": "2026-12-14T21:00:00+01:00",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
       "marketName": "Döntetlennél a tét visszajár",
       "outcomeName": "Espanyol",
       "odds": 1.79,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T22:12:54.621Z",
+      "status": "void",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "esp_1",
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    }
-  ],
-  "history": [
+    },
+    {
+      "id": "1_benficabraga_2026-12-14_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Benfica - Braga",
+      "eventDate": "2026-12-14T21:15:00+01:00",
+      "competitionName": "Portugália - Portugál bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.61,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T22:12:41.023Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_portugál_bajnokság",
+      "categorySubName": "Portugál bajnokság"
+    },
     {
       "id": "1_hullcitytottenham_2026-12-14_1x2_tottenham",
       "sportId": 1,
@@ -16266,11 +16268,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T22:12:55.331Z",
           "replacement": null
         },
         {
