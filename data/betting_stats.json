@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T21:42:39.523Z",
+  "updatedAt": "2026-12-14T22:02:59.431Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 491,
+      "totalChecked": 492,
       "won": 290,
-      "lost": 201,
+      "lost": 202,
       "winRate": 59,
       "byRisk": {
         "low": {
@@ -15,9 +15,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 233,
+          "totalChecked": 234,
           "won": 137,
-          "lost": 96,
+          "lost": 97,
           "winRate": 59
         },
         "high": {
@@ -82,50 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "1_hullcitytottenham_2026-12-14_1x2_tottenham",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5637132",
-      "eventName": "Hull City - Tottenham",
-      "competitionName": "Anglia - Premier Liga",
-      "eventDate": "2026-12-14T21:00:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Tottenham",
-      "odds": 1.69,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "eng_1",
-      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_espanyolceltavigo_2026-12-14_dntetlennlattvisszajr_espanyol",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636647",
-      "eventName": "Espanyol - Celta Vigo",
-      "competitionName": "Spanyolország - Spanyol bajnokság",
-      "eventDate": "2026-12-14T21:00:00+01:00",
-      "marketName": "Döntetlennél a tét visszajár",
-      "outcomeName": "Espanyol",
-      "odds": 1.79,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "esp_1",
-      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
-    },
     {
       "id": "1_benficabraga_2026-12-14_mindktcsapatszerezglt_igen",
       "sportId": 1,
@@ -213,9 +169,54 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "1_espanyolceltavigo_2026-12-14_dntetlennlattvisszajr_espanyol",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5636647",
+      "eventName": "Espanyol - Celta Vigo",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-14T21:00:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Espanyol",
+      "odds": 1.79,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_interval",
+      "addedAt": "2026-12-14T12:17:20.059Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     }
   ],
   "history": [
+    {
+      "id": "1_hullcitytottenham_2026-12-14_1x2_tottenham",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Hull City - Tottenham",
+      "eventDate": "2026-12-14T21:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
+      "marketName": "1X2",
+      "outcomeName": "Tottenham",
+      "odds": 1.69,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "2-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T22:02:40.924Z",
+      "status": "lost",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
     {
       "id": "1_juventusmonza_2026-12-14_1x2_juventus",
       "sportId": 1,
@@ -16235,11 +16236,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 54,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T22:02:59.123Z",
           "replacement": null
         },
         {
@@ -16295,11 +16296,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 48,
-          "status": "pending",
-          "won": null,
+          "status": "won",
+          "won": true,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T22:02:59.430Z",
           "replacement": null
         }
       ]
@@ -19565,11 +19566,11 @@
           "estimatedProbability": 56,
           "reasoning": "Hivatalos TippmixPro kínálatból kiválasztott, a megadott 1.45–2.30 sávba eső prioritásos opció.",
           "riskExplanation": "Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T22:02:59.430Z"
         }
       ]
     },
