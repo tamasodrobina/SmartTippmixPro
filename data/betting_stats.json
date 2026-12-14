@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T12:51:39.014Z",
+  "updatedAt": "2026-12-14T18:58:51.369Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 484,
-      "won": 286,
+      "totalChecked": 485,
+      "won": 287,
       "lost": 198,
       "winRate": 59,
       "byRisk": {
@@ -15,8 +15,8 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 231,
-          "won": 136,
+          "totalChecked": 232,
+          "won": 137,
           "lost": 95,
           "winRate": 59
         },
@@ -215,28 +215,6 @@
       "categorySubName": "Portugál bajnokság"
     },
     {
-      "id": "1_gaziantepfkbesiktas_2026-12-14_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5636924",
-      "eventName": "Gaziantep FK - Besiktas",
-      "competitionName": "Törökország - Török bajnokság",
-      "eventDate": "2026-12-14T18:00:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.59,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-14T12:17:20.059Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_török_bajnokság",
-      "categorySubName": "Török bajnokság"
-    },
-    {
       "id": "1_teplicespartapraha_2026-12-14_1x2_spartapraha",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -370,6 +348,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_gaziantepfkbesiktas_2026-12-14_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Gaziantep FK - Besiktas",
+      "eventDate": "2026-12-14T18:00:00+01:00",
+      "competitionName": "Törökország - Török bajnokság",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.59,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": true,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-14T18:58:50.725Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_török_bajnokság",
+      "categorySubName": "Török bajnokság"
+    },
     {
       "id": "16_sanfranciscolarams_2026-12-13_leszelkapsareception_kittlegeorge4",
       "sportId": 16,
@@ -19480,13 +19481,13 @@
               "marketName": "1X2",
               "outcomeName": "Dinamo Zágráb",
               "odds": 1.15,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "1X2 + Gólszám 2,5 (2.5)",
               "outcomeName": "Vendég és több",
               "odds": 1.49,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -19495,11 +19496,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Dinamo Zágráb a horvát liga domináns csapata, a Lokomotív elleni meccseken hagyományosan sok gól születik a vendégek javára.",
           "riskExplanation": "A városi rangadók dinamikája néha kiszámíthatatlan, a Lokomotív extra motivációval léphet pályára.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "0-4",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T18:58:51.158Z"
         },
         {
           "itemIndex": 3,
@@ -19524,7 +19525,7 @@
               "marketName": "2. félidő - Gólszám 1,5 (1.5)",
               "outcomeName": "Kevesebb, mint 1,5",
               "odds": 1.56,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "medium",
@@ -19533,11 +19534,11 @@
           "estimatedProbability": 62,
           "reasoning": "A görög bajnokságban a Kifiszia és az OFI is gyakran játszik szoros, kevés gólos mérkőzéseket. Az OFI pontszerzése statisztikailag valószínűbb.",
           "riskExplanation": "A görög bajnokságban a játékvezetők gyakran osztogatnak lapokat, ami egy kiállítással teljesen megváltoztathatja a mérkőzés képét.",
-          "status": "pending",
-          "won": null,
+          "status": "lost",
+          "won": false,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-14T18:58:51.369Z"
         },
         {
           "itemIndex": 4,
