@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-16T18:01:27.347Z",
+  "updatedAt": "2026-12-16T21:32:43.131Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 493,
-      "won": 291,
-      "lost": 202,
+      "totalChecked": 496,
+      "won": 292,
+      "lost": 204,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 245,
-          "won": 146,
-          "lost": 99,
+          "totalChecked": 247,
+          "won": 147,
+          "lost": 100,
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 235,
+          "totalChecked": 236,
           "won": 138,
-          "lost": 97,
-          "winRate": 59
+          "lost": 98,
+          "winRate": 58
         },
         "high": {
           "totalChecked": 13,
@@ -149,72 +149,6 @@
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
     },
     {
-      "id": "1_crystalpalacesunderland_2026-12-16_dntetlennlattvisszajr_crystalpalace",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5617302",
-      "eventName": "Crystal Palace - Sunderland",
-      "competitionName": "Anglia - Angol Liga-kupa",
-      "eventDate": "2026-12-16T20:30:00+01:00",
-      "marketName": "Döntetlennél a tét visszajár",
-      "outcomeName": "Crystal Palace",
-      "odds": 1.53,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-16T17:59:14.721Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_angol_liga_kupa",
-      "categorySubName": "Angol Liga-kupa"
-    },
-    {
-      "id": "1_crystalpalacesunderland_2026-12-16_glszm2525_tbbmint25",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5617302",
-      "eventName": "Crystal Palace - Sunderland",
-      "competitionName": "Anglia - Angol Liga-kupa",
-      "eventDate": "2026-12-16T20:30:00+01:00",
-      "marketName": "Gólszám 2,5 (2.5)",
-      "outcomeName": "Több, mint 2,5",
-      "odds": 1.58,
-      "riskCategory": "medium",
-      "riskScore": 4,
-      "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-16T17:59:14.721Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_angol_liga_kupa",
-      "categorySubName": "Angol Liga-kupa"
-    },
-    {
-      "id": "1_crystalpalacesunderland_2026-12-16_mindktcsapatszerezglt_igen",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5617302",
-      "eventName": "Crystal Palace - Sunderland",
-      "competitionName": "Anglia - Angol Liga-kupa",
-      "eventDate": "2026-12-16T20:30:00+01:00",
-      "marketName": "Mindkét csapat szerez gólt",
-      "outcomeName": "Igen",
-      "odds": 1.55,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-16T17:59:14.721Z",
-      "status": "pending",
-      "categoryGroupKey": "other",
-      "categoryGroupName": "Egyéb bajnokságok és kupák",
-      "categorySubKey": "oth_angol_liga_kupa",
-      "categorySubName": "Angol Liga-kupa"
-    },
-    {
       "id": "1_santandreuvalencia_2026-12-16_1x2_valencia",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
@@ -282,6 +216,75 @@
     }
   ],
   "history": [
+    {
+      "id": "1_crystalpalacesunderland_2026-12-16_mindktcsapatszerezglt_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Crystal Palace - Sunderland",
+      "eventDate": "2026-12-16T20:30:00+01:00",
+      "competitionName": "Anglia - Angol Liga-kupa",
+      "marketName": "Mindkét csapat szerez gólt",
+      "outcomeName": "Igen",
+      "odds": 1.55,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-16T21:32:42.039Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_kupa",
+      "categorySubName": "Angol Liga-kupa"
+    },
+    {
+      "id": "1_crystalpalacesunderland_2026-12-16_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Crystal Palace - Sunderland",
+      "eventDate": "2026-12-16T20:30:00+01:00",
+      "competitionName": "Anglia - Angol Liga-kupa",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.58,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "won": false,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-16T21:32:41.885Z",
+      "status": "lost",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_kupa",
+      "categorySubName": "Angol Liga-kupa"
+    },
+    {
+      "id": "1_crystalpalacesunderland_2026-12-16_dntetlennlattvisszajr_crystalpalace",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Crystal Palace - Sunderland",
+      "eventDate": "2026-12-16T20:30:00+01:00",
+      "competitionName": "Anglia - Angol Liga-kupa",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Crystal Palace",
+      "odds": 1.53,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "1-0",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-16T21:32:40.323Z",
+      "status": "won",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_angol_liga_kupa",
+      "categorySubName": "Angol Liga-kupa"
+    },
     {
       "id": "16_jacksonvillepittsburgh_2026-12-15_hendikep4545_jacksonville45",
       "sportId": 16,
@@ -19662,13 +19665,13 @@
               "marketName": "1X2",
               "outcomeName": "Castellon",
               "odds": 1.54,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Hazai csapat - Gólszám 1,5 (1.5)",
               "outcomeName": "Több, mint 1,5",
               "odds": 1.54,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -19677,11 +19680,11 @@
           "estimatedProbability": 68,
           "reasoning": "A Castellon kiváló formában van, az utolsó 5 meccséből 4-et megnyert, és ezeken a találkozókon rendre 2 vagy több gólt szerzett. Az Albacete védelme sebezhető, különösen idegenben.",
           "riskExplanation": "A kupameccsek természete miatt a rotáció kockázatot jelenthet, ha a hazaiak nem a legerősebb kezdővel állnak ki.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-16T21:32:42.442Z"
         },
         {
           "itemIndex": 2,
@@ -19700,13 +19703,13 @@
               "marketName": "Melyik csapat szerez gólt?",
               "outcomeName": "Mindkettő",
               "odds": 1.58,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "Ázsiai Gólszám 2,25 (2.25)",
               "outcomeName": "Több, mint 2,25",
               "odds": 1.46,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -19715,11 +19718,11 @@
           "estimatedProbability": 65,
           "reasoning": "Mindkét csapat támadó szellemű, az Alavés legutóbbi meccsein sok gól esett (3-3, 2-2), a Girona pedig hazai pályán stabilan betalál.",
           "riskExplanation": "Egy korai gól utáni taktikus játék, vagy a kupára jellemző óvatosabb kezdés veszélyeztetheti a gólok számát.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-16T21:32:42.824Z"
         },
         {
           "itemIndex": 3,
@@ -19738,13 +19741,13 @@
               "marketName": "1X2",
               "outcomeName": "Manchester Utd.",
               "odds": 1.32,
-              "status": "pending"
+              "status": "lost"
             },
             {
               "marketName": "1X2 + Gólszám 1,5 (1.5)",
               "outcomeName": "Vendég és több",
               "odds": 1.49,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -19753,11 +19756,11 @@
           "estimatedProbability": 75,
           "reasoning": "A Manchester United női csapata jelentős minőségi fölényben van a Newcastle-lel szemben, a vendégek támadósorának hatékonysága garantálja a gólokat.",
           "riskExplanation": "A Newcastle védekezése otthon néha képes meglepetést okozni, de a vendégek győzelme papírforma.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-16T21:32:43.131Z"
         }
       ]
     },
