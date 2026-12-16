@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:52:34.072Z",
+  "updatedAt": "2026-12-16T17:57:26.332Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -19419,6 +19419,140 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_1752036404_3",
+      "createdAt": "2026-12-16T17:57:26.332Z",
+      "updatedAt": "2026-12-16T17:57:26.332Z",
+      "totalItemsCount": 3,
+      "combinedOdds": 8.59,
+      "combinedProbability": 33.1,
+      "avgRiskScore": 3,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "6h",
+        "minOdds": 1.5,
+        "maxOdds": 2.3,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol Kupa",
+          "eventId": "5685784",
+          "eventName": "Castellon - Albacete",
+          "eventDate": "2026-12-16T19:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Castellon + Hazai csapat - Gólszám 1,5 (1.5): Több, mint 1,5",
+          "odds": 2.15,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Castellon",
+              "odds": 1.54,
+              "status": "pending"
+            },
+            {
+              "marketName": "Hazai csapat - Gólszám 1,5 (1.5)",
+              "outcomeName": "Több, mint 1,5",
+              "odds": 1.54,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 68,
+          "reasoning": "A Castellon kiváló formában van, az utolsó 5 meccséből 4-et megnyert, és ezeken a találkozókon rendre 2 vagy több gólt szerzett. Az Albacete védelme sebezhető, különösen idegenben.",
+          "riskExplanation": "A kupameccsek természete miatt a rotáció kockázatot jelenthet, ha a hazaiak nem a legerősebb kezdővel állnak ki.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Spanyolország - Spanyol Kupa",
+          "eventId": "5685794",
+          "eventName": "Girona - Alavés",
+          "eventDate": "2026-12-16T19:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Melyik csapat szerez gólt?: Mindkettő + Ázsiai Gólszám 2,25 (2.25): Több, mint 2,25",
+          "odds": 2.16,
+          "subSelections": [
+            {
+              "marketName": "Melyik csapat szerez gólt?",
+              "outcomeName": "Mindkettő",
+              "odds": 1.58,
+              "status": "pending"
+            },
+            {
+              "marketName": "Ázsiai Gólszám 2,25 (2.25)",
+              "outcomeName": "Több, mint 2,25",
+              "odds": 1.46,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 65,
+          "reasoning": "Mindkét csapat támadó szellemű, az Alavés legutóbbi meccsein sok gól esett (3-3, 2-2), a Girona pedig hazai pályán stabilan betalál.",
+          "riskExplanation": "Egy korai gól utáni taktikus játék, vagy a kupára jellemző óvatosabb kezdés veszélyeztetheti a gólok számát.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Angol amatőr - Angol Liga-kupa, női, Észak",
+          "eventId": "5657032",
+          "eventName": "Newcastle - Manchester Utd.",
+          "eventDate": "2026-12-16T20:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Manchester Utd. + 1X2 + Gólszám 1,5 (1.5): Vendég és több",
+          "odds": 1.85,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Manchester Utd.",
+              "odds": 1.32,
+              "status": "pending"
+            },
+            {
+              "marketName": "1X2 + Gólszám 1,5 (1.5)",
+              "outcomeName": "Vendég és több",
+              "odds": 1.49,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A Manchester United női csapata jelentős minőségi fölényben van a Newcastle-lel szemben, a vendégek támadósorának hatékonysága garantálja a gólokat.",
+          "riskExplanation": "A Newcastle védekezése otthon néha képes meglepetést okozni, de a vendégek győzelme papírforma.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_2016358676_4",
       "createdAt": "2026-12-14T12:51:18.771Z",
