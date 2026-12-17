@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:02:43.875Z",
+  "updatedAt": "2026-12-17T11:54:26.943Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -19633,6 +19633,178 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_64163477_4",
+      "createdAt": "2026-12-17T11:54:26.942Z",
+      "updatedAt": "2026-12-17T11:54:26.942Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 6.87,
+      "combinedProbability": 33.6,
+      "avgRiskScore": 2.8,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "12h",
+        "minOdds": 1.5,
+        "maxOdds": 2.3,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - KL",
+          "eventId": "5657421",
+          "eventName": "Zalgiris Kaunas - Freiburg",
+          "eventDate": "2026-12-17T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Freiburg + Ázsiai Gólszám 3,25 (3.25): Kevesebb, mint 3,25",
+          "odds": 1.57,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Freiburg",
+              "odds": 1.13,
+              "status": "pending"
+            },
+            {
+              "marketName": "Ázsiai Gólszám 3,25 (3.25)",
+              "outcomeName": "Kevesebb, mint 3,25",
+              "odds": 1.48,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 78,
+          "reasoning": "A Freiburg osztálykülönbséggel jobb csapat, a Zalgiris védekezése sebezhető, de a Freiburg várhatóan kontrollált játékkal hozza a kötelezőt.",
+          "riskExplanation": "A váratlan korai gólok felboríthatják a taktikai fegyelmet, ami a gólok számát növelheti.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - KL",
+          "eventId": "5657425",
+          "eventName": "Braga - Egnatia Rrogozhine",
+          "eventDate": "2026-12-17T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Braga + Vendégcsapat góljainak a száma: 0",
+          "odds": 1.81,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Braga",
+              "odds": 1.14,
+              "status": "pending"
+            },
+            {
+              "marketName": "Vendégcsapat góljainak a száma",
+              "outcomeName": "0",
+              "odds": 1.69,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A Braga otthon rendkívül erős, az Egnatia támadójátéka nemzetközi szinten kevésnek bizonyulhat a portugál védelem ellen.",
+          "riskExplanation": "Egy véletlenszerű kontratámadás vagy pontrúgás utáni gól elviheti a piacot.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - KL",
+          "eventId": "5657427",
+          "eventName": "Atalanta - Mjällby",
+          "eventDate": "2026-12-17T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Atalanta + Lesszám 2,5 (2.5): Több, mint 2,5",
+          "odds": 1.53,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Atalanta",
+              "odds": 1.09,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesszám 2,5 (2.5)",
+              "outcomeName": "Több, mint 2,5",
+              "odds": 1.5,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 2,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 82,
+          "reasoning": "Az Atalanta támadófutballja a Mjällby ellen várhatóan gólzáporos mérkőzést eredményez, a hazai győzelem nem kérdéses.",
+          "riskExplanation": "A nagyarányú vezetés utáni kényelmesebb tempó csökkentheti a további gólok esélyét.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Nemzetközi klubcsapatok - KL",
+          "eventId": "5657430",
+          "eventName": "Twente - Kajrat Almati",
+          "eventDate": "2026-12-17T21:00:00+01:00",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2: Twente + Hazai csapat góljainak a száma: 3+",
+          "odds": 1.58,
+          "subSelections": [
+            {
+              "marketName": "1X2",
+              "outcomeName": "Twente",
+              "odds": 1.09,
+              "status": "pending"
+            },
+            {
+              "marketName": "Hazai csapat góljainak a száma",
+              "outcomeName": "3+",
+              "odds": 1.54,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 70,
+          "reasoning": "A Twente otthoni környezetben nagyon agresszívan támad, a Kajrat védelme nemzetközi szinten gyakran összeomlik az ilyen nyomás alatt.",
+          "riskExplanation": "A 3 gól elérése mindig kockázatos, ha a csapat korán vezetést szerez és visszavesz a tempóból.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_1752036404_3",
       "createdAt": "2026-12-16T17:57:26.332Z",
