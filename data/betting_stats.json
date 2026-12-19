@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T17:04:49.880Z",
+  "updatedAt": "2026-12-19T17:23:29.779Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 505,
-      "won": 298,
+      "totalChecked": 506,
+      "won": 299,
       "lost": 207,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 253,
-          "won": 151,
+          "totalChecked": 254,
+          "won": 152,
           "lost": 102,
           "winRate": 60
         },
@@ -565,31 +565,32 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "1_manchestercityhullcity_2026-12-19_lesz11es_nem",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
-      "eventId": "5658853",
       "eventName": "Manchester City - Hull City",
-      "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-12-19T16:00:00+01:00",
+      "competitionName": "Anglia - Premier Liga",
       "marketName": "Lesz 11-es?",
       "outcomeName": "Nem",
       "odds": 1.3,
       "riskCategory": "low",
       "riskScore": 1,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-19T13:59:54.332Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "2-1",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-19T17:23:29.779Z",
+      "status": "won",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "1_bournemouthcoventry_2026-12-19_bntetlapszm4545_kevesebbmint45",
       "sportId": 1,
