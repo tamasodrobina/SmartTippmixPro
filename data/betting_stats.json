@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:30:44.630Z",
+  "updatedAt": "2026-12-19T14:46:28.121Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -648,6 +648,72 @@
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
       "addedAt": "2026-12-19T14:30:44.630Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_buffalochicago_2026-12-20_amrkzsgyztese_buffalo",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660016",
+      "eventName": "Buffalo - Chicago",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T02:20:00+01:00",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Buffalo",
+      "odds": 1.5,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:46:28.121Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_buffalochicago_2026-12-20_pontszm545545_tbbmint545",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660016",
+      "eventName": "Buffalo - Chicago",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T02:20:00+01:00",
+      "marketName": "Pontszám 54,5 (54.5)",
+      "outcomeName": "Több, mint 54,5",
+      "odds": 1.65,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:46:28.121Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_buffalochicago_2026-12-20_leszpasszoltpassingtouchdownja_allenjosh2",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660016",
+      "eventName": "Buffalo - Chicago",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T02:20:00+01:00",
+      "marketName": "Lesz passzolt (passing) touchdown-ja?",
+      "outcomeName": "Allen, Josh 2+",
+      "odds": 1.67,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:46:28.121Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -16638,7 +16704,10 @@
     "1_barcelonarealsociedad_2026-12-19_lesz11es_nem",
     "16_philadelphiaseattle_2026-12-19_pontszm405405_kevesebbmint405",
     "16_philadelphiaseattle_2026-12-19_hendikep8585_seattle85",
-    "16_philadelphiaseattle_2026-12-19_leszelkapsareception_charbonnetzach2"
+    "16_philadelphiaseattle_2026-12-19_leszelkapsareception_charbonnetzach2",
+    "16_buffalochicago_2026-12-20_amrkzsgyztese_buffalo",
+    "16_buffalochicago_2026-12-20_pontszm545545_tbbmint545",
+    "16_buffalochicago_2026-12-20_leszpasszoltpassingtouchdownja_allenjosh2"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -16901,7 +16970,8 @@
     "1_barcelonarealsociedad_2026-12-19_mindktcsapatkapbntetlapot_igen",
     "16_philadelphiaseattle_2026-12-19_flidvgeredmny_seattleseattle",
     "16_philadelphiaseattle_2026-12-19_1flid1x2_seattle",
-    "16_philadelphiaseattle_2026-12-19_pontszm365365_tbbmint365"
+    "16_philadelphiaseattle_2026-12-19_pontszm365365_tbbmint365",
+    "16_buffalochicago_2026-12-20_pontszm555555_tbbmint555"
   ],
   "ticketHistory": [
     {
