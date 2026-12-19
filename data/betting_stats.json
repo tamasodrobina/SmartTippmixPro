@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:05:35.621Z",
+  "updatedAt": "2026-12-19T14:07:43.216Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -455,6 +455,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_barcelonarealsociedad_2026-12-19_zsiaiglszm475475_kevesebbmint475",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660590",
+      "eventName": "Barcelona - Real Sociedad",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-19T21:00:00+01:00",
+      "marketName": "Ázsiai Gólszám 4,75 (4.75)",
+      "outcomeName": "Kevesebb, mint 4,75",
+      "odds": 1.62,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:07:43.216Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_barcelonarealsociedad_2026-12-19_lesz11es_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660590",
+      "eventName": "Barcelona - Real Sociedad",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-19T21:00:00+01:00",
+      "marketName": "Lesz 11-es?",
+      "outcomeName": "Nem",
+      "odds": 1.45,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:07:43.216Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
+    },
+    {
+      "id": "1_barcelonarealsociedad_2026-12-19_mindktcsapatkapbntetlapot_igen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660590",
+      "eventName": "Barcelona - Real Sociedad",
+      "competitionName": "Spanyolország - Spanyol bajnokság",
+      "eventDate": "2026-12-19T21:00:00+01:00",
+      "marketName": "Mindkét csapat kap büntetőlapot?",
+      "outcomeName": "Igen",
+      "odds": 1.3,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:07:43.216Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "esp_1",
+      "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     }
   ],
   "history": [
@@ -16431,7 +16497,10 @@
     "1_liverpooltottenham_2026-12-19_dntetlennlattvisszajr_liverpool",
     "1_rbleipzigdortmund_2026-12-19_lesz11es_nem",
     "1_rbleipzigdortmund_2026-12-19_glszm4545_kevesebbmint45",
-    "1_rbleipzigdortmund_2026-12-19_vendgcsapatszerezgltmindktflidben_nem"
+    "1_rbleipzigdortmund_2026-12-19_vendgcsapatszerezgltmindktflidben_nem",
+    "1_barcelonarealsociedad_2026-12-19_zsiaiglszm475475_kevesebbmint475",
+    "1_barcelonarealsociedad_2026-12-19_lesz11es_nem",
+    "1_barcelonarealsociedad_2026-12-19_mindktcsapatkapbntetlapot_igen"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -16681,7 +16750,8 @@
     "1_crystalpalacemanchesterutd_2026-12-13_mindktcsapatszerezgltglszm2525_igenstbbmint25",
     "1_manchestercityhullcity_2026-12-19_vendgcsapatglszmok_0",
     "1_rbleipzigdortmund_2026-12-19_vendgcsapatglszmok_12",
-    "1_rbleipzigdortmund_2026-12-19_2flidglszm1515_tbbmint15"
+    "1_rbleipzigdortmund_2026-12-19_2flidglszm1515_tbbmint15",
+    "1_barcelonarealsociedad_2026-12-19_mindktcsapatszerezglt_igen"
   ],
   "ticketHistory": [
     {
