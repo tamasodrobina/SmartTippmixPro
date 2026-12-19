@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:03:13.020Z",
+  "updatedAt": "2026-12-19T14:05:35.621Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -389,6 +389,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_rbleipzigdortmund_2026-12-19_lesz11es_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5659287",
+      "eventName": "RB Leipzig - Dortmund",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-19T18:30:00+01:00",
+      "marketName": "Lesz 11-es?",
+      "outcomeName": "Nem",
+      "odds": 1.35,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:05:35.621Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_rbleipzigdortmund_2026-12-19_glszm4545_kevesebbmint45",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5659287",
+      "eventName": "RB Leipzig - Dortmund",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-19T18:30:00+01:00",
+      "marketName": "Gólszám 4,5 (4.5)",
+      "outcomeName": "Kevesebb, mint 4,5",
+      "odds": 1.49,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:05:35.621Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_rbleipzigdortmund_2026-12-19_vendgcsapatszerezgltmindktflidben_nem",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5659287",
+      "eventName": "RB Leipzig - Dortmund",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-19T18:30:00+01:00",
+      "marketName": "Vendégcsapat szerez gólt mindkét félidőben?",
+      "outcomeName": "Nem",
+      "odds": 1.38,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:05:35.621Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
     }
   ],
   "history": [
@@ -16362,7 +16428,10 @@
     "1_bournemouthcoventry_2026-12-19_bntetlapszm4545_kevesebbmint45",
     "1_liverpooltottenham_2026-12-19_mindktcsapatszerezglt_igen",
     "1_liverpooltottenham_2026-12-19_glszm2525_tbbmint25",
-    "1_liverpooltottenham_2026-12-19_dntetlennlattvisszajr_liverpool"
+    "1_liverpooltottenham_2026-12-19_dntetlennlattvisszajr_liverpool",
+    "1_rbleipzigdortmund_2026-12-19_lesz11es_nem",
+    "1_rbleipzigdortmund_2026-12-19_glszm4545_kevesebbmint45",
+    "1_rbleipzigdortmund_2026-12-19_vendgcsapatszerezgltmindktflidben_nem"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -16610,7 +16679,9 @@
     "1_crystalpalacemanchesterutd_2026-12-13_vendgcsapatglszm1515_tbbmint15",
     "1_crystalpalacemanchesterutd_2026-12-13_dntetlennlattvisszajr_manchesterutd",
     "1_crystalpalacemanchesterutd_2026-12-13_mindktcsapatszerezgltglszm2525_igenstbbmint25",
-    "1_manchestercityhullcity_2026-12-19_vendgcsapatglszmok_0"
+    "1_manchestercityhullcity_2026-12-19_vendgcsapatglszmok_0",
+    "1_rbleipzigdortmund_2026-12-19_vendgcsapatglszmok_12",
+    "1_rbleipzigdortmund_2026-12-19_2flidglszm1515_tbbmint15"
   ],
   "ticketHistory": [
     {
