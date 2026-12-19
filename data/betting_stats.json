@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-19T14:46:28.121Z",
+  "updatedAt": "2026-12-19T16:43:33.579Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
-      "totalChecked": 499,
-      "won": 294,
+      "totalChecked": 500,
+      "won": 295,
       "lost": 205,
       "winRate": 59,
       "byRisk": {
         "low": {
-          "totalChecked": 247,
-          "won": 147,
+          "totalChecked": 248,
+          "won": 148,
           "lost": 100,
           "winRate": 60
         },
@@ -147,28 +147,6 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
-    {
-      "id": "1_augsburgpaderborn_2026-12-19_1x2_augsburg",
-      "sportId": 1,
-      "sportName": "Labdarúgás (Foci)",
-      "eventId": "5658686",
-      "eventName": "Augsburg - Paderborn",
-      "competitionName": "Németország - Bundesliga 1.",
-      "eventDate": "2026-12-19T15:30:00+01:00",
-      "marketName": "1X2",
-      "outcomeName": "Augsburg",
-      "odds": 1.41,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_interval",
-      "addedAt": "2026-12-19T13:58:50.826Z",
-      "status": "pending",
-      "categoryGroupKey": "top5_1",
-      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
-      "categorySubKey": "ger_1",
-      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
     },
     {
       "id": "1_milancomo_2026-12-19_lesz11es_nem",
@@ -722,6 +700,29 @@
     }
   ],
   "history": [
+    {
+      "id": "1_augsburgpaderborn_2026-12-19_1x2_augsburg",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventName": "Augsburg - Paderborn",
+      "eventDate": "2026-12-19T15:30:00+01:00",
+      "competitionName": "Németország - Bundesliga 1.",
+      "marketName": "1X2",
+      "outcomeName": "Augsburg",
+      "odds": 1.41,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "3-2",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-19T16:43:28.288Z",
+      "status": "won",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
     {
       "id": "1_santandreuvalencia_2026-12-16_1flidvendgcsapatglszm055_tbbmint05",
       "sportId": 1,
@@ -17013,7 +17014,7 @@
           "won": false,
           "finalScore": "1-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T20:42:44.136Z",
+          "evaluatedAt": "2026-12-19T16:43:28.747Z",
           "replacement": null
         },
         {
@@ -17043,7 +17044,7 @@
           "won": false,
           "finalScore": "3-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T20:42:44.523Z",
+          "evaluatedAt": "2026-12-19T16:43:29.281Z",
           "replacement": null
         },
         {
@@ -17073,7 +17074,7 @@
           "won": false,
           "finalScore": "2-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T22:02:59.123Z",
+          "evaluatedAt": "2026-12-19T16:43:30.381Z",
           "replacement": null
         },
         {
@@ -17101,9 +17102,9 @@
           "estimatedProbability": 62,
           "status": "won",
           "won": true,
-          "finalScore": null,
+          "finalScore": "3-2",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T22:12:55.331Z",
+          "evaluatedAt": "2026-12-19T16:43:30.881Z",
           "replacement": null
         },
         {
@@ -17131,9 +17132,9 @@
           "estimatedProbability": 48,
           "status": "won",
           "won": true,
-          "finalScore": null,
+          "finalScore": "1-1",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-14T22:02:59.430Z",
+          "evaluatedAt": "2026-12-19T16:43:31.477Z",
           "replacement": null
         }
       ]
@@ -20283,13 +20284,13 @@
               "marketName": "1X2",
               "outcomeName": "Freiburg",
               "odds": 1.13,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Ázsiai Gólszám 3,25 (3.25)",
               "outcomeName": "Kevesebb, mint 3,25",
               "odds": 1.48,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -20298,11 +20299,11 @@
           "estimatedProbability": 78,
           "reasoning": "A Freiburg osztálykülönbséggel jobb csapat, a Zalgiris védekezése sebezhető, de a Freiburg várhatóan kontrollált játékkal hozza a kötelezőt.",
           "riskExplanation": "A váratlan korai gólok felboríthatják a taktikai fegyelmet, ami a gólok számát növelheti.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "0-3",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-19T16:43:31.787Z"
         },
         {
           "itemIndex": 2,
@@ -20321,13 +20322,13 @@
               "marketName": "1X2",
               "outcomeName": "Braga",
               "odds": 1.14,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Vendégcsapat góljainak a száma",
               "outcomeName": "0",
               "odds": 1.69,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -20336,11 +20337,11 @@
           "estimatedProbability": 75,
           "reasoning": "A Braga otthon rendkívül erős, az Egnatia támadójátéka nemzetközi szinten kevésnek bizonyulhat a portugál védelem ellen.",
           "riskExplanation": "Egy véletlenszerű kontratámadás vagy pontrúgás utáni gól elviheti a piacot.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "4-2",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-19T16:43:32.480Z"
         },
         {
           "itemIndex": 3,
@@ -20359,13 +20360,13 @@
               "marketName": "1X2",
               "outcomeName": "Atalanta",
               "odds": 1.09,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Lesszám 2,5 (2.5)",
               "outcomeName": "Több, mint 2,5",
               "odds": 1.5,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -20374,11 +20375,11 @@
           "estimatedProbability": 82,
           "reasoning": "Az Atalanta támadófutballja a Mjällby ellen várhatóan gólzáporos mérkőzést eredményez, a hazai győzelem nem kérdéses.",
           "riskExplanation": "A nagyarányú vezetés utáni kényelmesebb tempó csökkentheti a további gólok esélyét.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "4-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-19T16:43:32.481Z"
         },
         {
           "itemIndex": 4,
@@ -20397,13 +20398,13 @@
               "marketName": "1X2",
               "outcomeName": "Twente",
               "odds": 1.09,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Hazai csapat góljainak a száma",
               "outcomeName": "3+",
               "odds": 1.54,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "medium",
@@ -20412,11 +20413,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Twente otthoni környezetben nagyon agresszívan támad, a Kajrat védelme nemzetközi szinten gyakran összeomlik az ilyen nyomás alatt.",
           "riskExplanation": "A 3 gól elérése mindig kockázatos, ha a csapat korán vezetést szerez és visszavesz a tempóból.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-19T16:43:33.579Z"
         }
       ]
     },
