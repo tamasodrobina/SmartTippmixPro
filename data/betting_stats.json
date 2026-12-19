@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:09:04.531Z",
+  "updatedAt": "2026-12-19T14:10:48.130Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -523,28 +523,6 @@
       "categorySubName": "🇪🇸 La Liga (Spanyol 1.)"
     },
     {
-      "id": "16_philadelphiaseattle_2026-12-19_1flid1x2_seattle",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5659816",
-      "eventName": "Philadelphia - Seattle",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-19T23:00:00+01:00",
-      "marketName": "1. félidő - 1X2",
-      "outcomeName": "Seattle",
-      "odds": 1.3,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:09:04.531Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
       "id": "16_philadelphiaseattle_2026-12-19_flidvgeredmny_seattleseattle",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -559,7 +537,7 @@
       "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:09:04.531Z",
+      "addedAt": "2026-12-19T14:10:48.130Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -567,21 +545,43 @@
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "16_philadelphiaseattle_2026-12-19_leszelkapsareception_lemonmakai3",
+      "id": "16_philadelphiaseattle_2026-12-19_1flid1x2_seattle",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
       "eventId": "5659816",
       "eventName": "Philadelphia - Seattle",
       "competitionName": "USA - NFL",
       "eventDate": "2026-12-19T23:00:00+01:00",
-      "marketName": "Lesz elkapása (reception)?",
-      "outcomeName": "Lemon, Makai 3+",
+      "marketName": "1. félidő - 1X2",
+      "outcomeName": "Seattle",
       "odds": 1.3,
       "riskCategory": "low",
-      "riskScore": 1,
+      "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:09:04.531Z",
+      "addedAt": "2026-12-19T14:10:48.130Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_philadelphiaseattle_2026-12-19_pontszm365365_tbbmint365",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5659816",
+      "eventName": "Philadelphia - Seattle",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-19T23:00:00+01:00",
+      "marketName": "Pontszám 36,5 (36.5)",
+      "outcomeName": "Több, mint 36,5",
+      "odds": 1.59,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-19T14:10:48.130Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -16567,9 +16567,9 @@
     "1_barcelonarealsociedad_2026-12-19_zsiaiglszm475475_kevesebbmint475",
     "1_barcelonarealsociedad_2026-12-19_lesz11es_nem",
     "1_barcelonarealsociedad_2026-12-19_mindktcsapatkapbntetlapot_igen",
-    "16_philadelphiaseattle_2026-12-19_1flid1x2_seattle",
     "16_philadelphiaseattle_2026-12-19_flidvgeredmny_seattleseattle",
-    "16_philadelphiaseattle_2026-12-19_leszelkapsareception_lemonmakai3"
+    "16_philadelphiaseattle_2026-12-19_1flid1x2_seattle",
+    "16_philadelphiaseattle_2026-12-19_pontszm365365_tbbmint365"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -16821,7 +16821,8 @@
     "1_rbleipzigdortmund_2026-12-19_vendgcsapatglszmok_12",
     "1_rbleipzigdortmund_2026-12-19_2flidglszm1515_tbbmint15",
     "1_barcelonarealsociedad_2026-12-19_mindktcsapatszerezglt_igen",
-    "16_philadelphiaseattle_2026-12-19_leszsikerespassza_darnoldsam16"
+    "16_philadelphiaseattle_2026-12-19_leszsikerespassza_darnoldsam16",
+    "16_philadelphiaseattle_2026-12-19_leszelkapsareception_lemonmakai3"
   ],
   "ticketHistory": [
     {
