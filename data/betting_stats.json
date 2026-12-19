@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:03:07.326Z",
+  "updatedAt": "2026-12-19T14:03:13.020Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -339,7 +339,7 @@
       "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:03:07.326Z",
+      "addedAt": "2026-12-19T14:03:13.020Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -361,7 +361,7 @@
       "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:03:07.326Z",
+      "addedAt": "2026-12-19T14:03:13.020Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -380,10 +380,10 @@
       "outcomeName": "Liverpool",
       "odds": 1.4,
       "riskCategory": "low",
-      "riskScore": 1,
+      "riskScore": 3,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:03:07.326Z",
+      "addedAt": "2026-12-19T14:03:13.020Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
