@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:59:04.394Z",
+  "updatedAt": "2026-12-20T09:00:40.996Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -208,6 +208,72 @@
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
       "addedAt": "2026-12-20T08:59:04.394Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghameverton_2026-12-20_glszm2525_kevesebbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660211",
+      "eventName": "Nottingham - Everton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-20T15:00:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Kevesebb, mint 2,5",
+      "odds": 1.72,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:00:40.996Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghameverton_2026-12-20_bntetlapszm3535_kevesebbmint35",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660211",
+      "eventName": "Nottingham - Everton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-20T15:00:00+01:00",
+      "marketName": "Büntetőlap-szám 3,5 (3.5)",
+      "outcomeName": "Kevesebb, mint 3,5",
+      "odds": 1.72,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:00:40.996Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "eng_1",
+      "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "1_nottinghameverton_2026-12-20_vendgcsapatglszm1515_kevesebbmint15",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660211",
+      "eventName": "Nottingham - Everton",
+      "competitionName": "Anglia - Premier Liga",
+      "eventDate": "2026-12-20T15:00:00+01:00",
+      "marketName": "Vendégcsapat - Gólszám 1,5 (1.5)",
+      "outcomeName": "Kevesebb, mint 1,5",
+      "odds": 1.35,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:00:40.996Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -16802,7 +16868,10 @@
     "1_sunderlandcrystalpalace_2026-12-20_bntetlapszm3535_tbbmint35",
     "1_brightonipswich_2026-12-20_hazaicsapatglszm1515_tbbmint15",
     "1_brightonipswich_2026-12-20_1x2glszm1515_hazaistbb",
-    "1_brightonipswich_2026-12-20_szgletszm8585_tbbmint85"
+    "1_brightonipswich_2026-12-20_szgletszm8585_tbbmint85",
+    "1_nottinghameverton_2026-12-20_glszm2525_kevesebbmint25",
+    "1_nottinghameverton_2026-12-20_bntetlapszm3535_kevesebbmint35",
+    "1_nottinghameverton_2026-12-20_vendgcsapatglszm1515_kevesebbmint15"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -17070,7 +17139,10 @@
     "1_sunderlandcrystalpalace_2026-12-20_vendgcsapatszgletszm3535_tbbmint35",
     "1_sunderlandcrystalpalace_2026-12-20_ktesly_sunderlandvagydntetlen",
     "1_sunderlandcrystalpalace_2026-12-20_bntetlapszm4545_kevesebbmint45",
-    "1_brightonipswich_2026-12-20_zsiaiglszm225225_tbbmint225"
+    "1_brightonipswich_2026-12-20_zsiaiglszm225225_tbbmint225",
+    "1_nottinghameverton_2026-12-20_bntetlapszm2525_tbbmint25",
+    "1_nottinghameverton_2026-12-20_vendgcsapatglszm0505_tbbmint05",
+    "1_nottinghameverton_2026-12-20_1flidszgletszm3535_tbbmint35"
   ],
   "ticketHistory": [
     {
