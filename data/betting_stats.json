@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:43:27.323Z",
+  "updatedAt": "2026-12-20T21:53:21.478Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,16 +55,16 @@
       }
     },
     "nfl": {
-      "totalChecked": 121,
-      "won": 75,
+      "totalChecked": 122,
+      "won": 76,
       "lost": 46,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 50,
-          "won": 29,
+          "totalChecked": 51,
+          "won": 30,
           "lost": 21,
-          "winRate": 58
+          "winRate": 59
         },
         "medium": {
           "totalChecked": 71,
@@ -81,31 +81,31 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
       "id": "16_pittsburghbaltimore_2026-12-20_meznyglokszma2525_tbbmint25",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660748",
       "eventName": "Pittsburgh - Baltimore",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-20T19:00:00+01:00",
+      "competitionName": "USA - NFL",
       "marketName": "Mezőnygólok száma 2,5 (2.5)",
       "outcomeName": "Több, mint 2,5",
       "odds": 1.4,
       "riskCategory": "low",
       "riskScore": 2,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-20T09:13:40.369Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "13-13",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T21:53:21.478Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "16_pittsburghbaltimore_2026-12-20_pontszm375375_tbbmint375",
       "sportId": 16,
