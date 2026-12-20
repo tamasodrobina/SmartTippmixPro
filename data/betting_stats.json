@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:06:56.804Z",
+  "updatedAt": "2026-12-20T09:09:47.590Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -543,6 +543,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "ger_1",
       "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "16_greenbaymiami_2026-12-20_vendgcsapatpontszm135135_kevesebbmint135",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660750",
+      "eventName": "Green Bay - Miami",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T19:00:00+01:00",
+      "marketName": "Vendégcsapat - Pontszám 13,5 (13.5)",
+      "outcomeName": "Kevesebb, mint 13,5",
+      "odds": 1.8,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:09:47.590Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_greenbaymiami_2026-12-20_leszsikerespassza_lovejordan21",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660750",
+      "eventName": "Green Bay - Miami",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T19:00:00+01:00",
+      "marketName": "Lesz sikeres passza?",
+      "outcomeName": "Love, Jordan 21+",
+      "odds": 1.39,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:09:47.590Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_greenbaymiami_2026-12-20_leszelkapsareception_jacobsjosh3",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "5660750",
+      "eventName": "Green Bay - Miami",
+      "competitionName": "USA - NFL",
+      "eventDate": "2026-12-20T19:00:00+01:00",
+      "marketName": "Lesz elkapása (reception)?",
+      "outcomeName": "Jacobs, Josh 3+",
+      "odds": 1.39,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:09:47.590Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -17147,7 +17213,10 @@
     "1_unionberlinhoffenheim_2026-12-20_bntetlapszm5555_kevesebbmint55",
     "1_schalkemnchengladbach_2026-12-20_glszm3535_kevesebbmint35",
     "1_schalkemnchengladbach_2026-12-20_bntetlapszm4545_kevesebbmint45",
-    "1_schalkemnchengladbach_2026-12-20_szgletszm105105_kevesebbmint105"
+    "1_schalkemnchengladbach_2026-12-20_szgletszm105105_kevesebbmint105",
+    "16_greenbaymiami_2026-12-20_vendgcsapatpontszm135135_kevesebbmint135",
+    "16_greenbaymiami_2026-12-20_leszsikerespassza_lovejordan21",
+    "16_greenbaymiami_2026-12-20_leszelkapsareception_jacobsjosh3"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -17424,7 +17493,8 @@
     "1_freiburgvfbstuttgart_2026-12-20_glszm2525_tbbmint25",
     "1_unionberlinhoffenheim_2026-12-20_vendgcsapatnyerlegalbbegyflidt_igen",
     "1_schalkemnchengladbach_2026-12-20_dntetlennlattvisszajr_schalke",
-    "1_schalkemnchengladbach_2026-12-20_szgletszm9595_kevesebbmint95"
+    "1_schalkemnchengladbach_2026-12-20_szgletszm9595_kevesebbmint95",
+    "16_greenbaymiami_2026-12-20_pontszm425425_tbbmint425"
   ],
   "ticketHistory": [
     {
