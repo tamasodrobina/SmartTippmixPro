@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:33:22.549Z",
+  "updatedAt": "2026-12-20T04:53:25.277Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,16 +55,16 @@
       }
     },
     "nfl": {
-      "totalChecked": 114,
-      "won": 70,
+      "totalChecked": 116,
+      "won": 72,
       "lost": 44,
-      "winRate": 61,
+      "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 43,
-          "won": 24,
+          "totalChecked": 45,
+          "won": 26,
           "lost": 19,
-          "winRate": 56
+          "winRate": 58
         },
         "medium": {
           "totalChecked": 71,
@@ -149,50 +149,6 @@
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
     },
     {
-      "id": "16_buffalochicago_2026-12-20_amrkzsgyztese_buffalo",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660016",
-      "eventName": "Buffalo - Chicago",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-20T02:20:00+01:00",
-      "marketName": "A mérkőzés győztese",
-      "outcomeName": "Buffalo",
-      "odds": 1.5,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:46:28.121Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_buffalochicago_2026-12-20_pontszm545545_tbbmint545",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660016",
-      "eventName": "Buffalo - Chicago",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-20T02:20:00+01:00",
-      "marketName": "Pontszám 54,5 (54.5)",
-      "outcomeName": "Több, mint 54,5",
-      "odds": 1.65,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:46:28.121Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
       "id": "16_buffalochicago_2026-12-20_leszpasszoltpassingtouchdownja_allenjosh2",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
@@ -216,6 +172,52 @@
     }
   ],
   "history": [
+    {
+      "id": "16_buffalochicago_2026-12-20_pontszm545545_tbbmint545",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Buffalo - Chicago",
+      "eventDate": "2026-12-20T02:20:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "Pontszám 54,5 (54.5)",
+      "outcomeName": "Több, mint 54,5",
+      "odds": 1.65,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "34-28",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T04:53:22.540Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_buffalochicago_2026-12-20_amrkzsgyztese_buffalo",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Buffalo - Chicago",
+      "eventDate": "2026-12-20T02:20:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Buffalo",
+      "odds": 1.5,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": true,
+      "finalScore": "34-28",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T04:53:22.285Z",
+      "status": "won",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
     {
       "id": "16_philadelphiaseattle_2026-12-19_leszelkapsareception_charbonnetzach2",
       "sportId": 16,
