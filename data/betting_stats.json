@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:53:25.277Z",
+  "updatedAt": "2026-12-20T05:13:22.378Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,16 +55,16 @@
       }
     },
     "nfl": {
-      "totalChecked": 116,
-      "won": 72,
+      "totalChecked": 117,
+      "won": 73,
       "lost": 44,
       "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 45,
-          "won": 26,
+          "totalChecked": 46,
+          "won": 27,
           "lost": 19,
-          "winRate": 58
+          "winRate": 59
         },
         "medium": {
           "totalChecked": 71,
@@ -147,31 +147,32 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
-    },
+    }
+  ],
+  "history": [
     {
       "id": "16_buffalochicago_2026-12-20_leszpasszoltpassingtouchdownja_allenjosh2",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660016",
       "eventName": "Buffalo - Chicago",
-      "competitionName": "USA - NFL",
       "eventDate": "2026-12-20T02:20:00+01:00",
+      "competitionName": "USA - NFL",
       "marketName": "Lesz passzolt (passing) touchdown-ja?",
       "outcomeName": "Allen, Josh 2+",
       "odds": 1.67,
       "riskCategory": "low",
       "riskScore": 2,
       "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-19T14:46:28.121Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "34-28",
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T05:13:22.377Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "16_buffalochicago_2026-12-20_pontszm545545_tbbmint545",
       "sportId": 16,
