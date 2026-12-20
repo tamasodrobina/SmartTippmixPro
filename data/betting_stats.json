@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:04:13.180Z",
+  "updatedAt": "2026-12-20T09:05:53.686Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -406,6 +406,72 @@
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
       "addedAt": "2026-12-20T09:04:13.180Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_unionberlinhoffenheim_2026-12-20_dntetlennlattvisszajr_hoffenheim",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660432",
+      "eventName": "Union Berlin - Hoffenheim",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-20T17:30:00+01:00",
+      "marketName": "Döntetlennél a tét visszajár",
+      "outcomeName": "Hoffenheim",
+      "odds": 1.35,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:05:53.686Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_unionberlinhoffenheim_2026-12-20_glszm2525_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660432",
+      "eventName": "Union Berlin - Hoffenheim",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-20T17:30:00+01:00",
+      "marketName": "Gólszám 2,5 (2.5)",
+      "outcomeName": "Több, mint 2,5",
+      "odds": 1.33,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:05:53.686Z",
+      "status": "pending",
+      "categoryGroupKey": "top5_1",
+      "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
+      "categorySubKey": "ger_1",
+      "categorySubName": "🇩🇪 Bundesliga (Német 1.)"
+    },
+    {
+      "id": "1_unionberlinhoffenheim_2026-12-20_bntetlapszm5555_kevesebbmint55",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "5660432",
+      "eventName": "Union Berlin - Hoffenheim",
+      "competitionName": "Németország - Bundesliga 1.",
+      "eventDate": "2026-12-20T17:30:00+01:00",
+      "marketName": "Büntetőlap-szám 5,5 (5.5)",
+      "outcomeName": "Kevesebb, mint 5,5",
+      "odds": 1.3,
+      "riskCategory": "low",
+      "riskScore": 1,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-20T09:05:53.686Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -17009,7 +17075,10 @@
     "1_arsenalmanchesterutd_2026-12-20_bntetlapszm5555_kevesebbmint55",
     "1_freiburgvfbstuttgart_2026-12-20_dntetlennlattvisszajr_freiburg",
     "1_freiburgvfbstuttgart_2026-12-20_hazaicsapatglszm1515_tbbmint15",
-    "1_freiburgvfbstuttgart_2026-12-20_mindktcsapatszerezglt_igen"
+    "1_freiburgvfbstuttgart_2026-12-20_mindktcsapatszerezglt_igen",
+    "1_unionberlinhoffenheim_2026-12-20_dntetlennlattvisszajr_hoffenheim",
+    "1_unionberlinhoffenheim_2026-12-20_glszm2525_tbbmint25",
+    "1_unionberlinhoffenheim_2026-12-20_bntetlapszm5555_kevesebbmint55"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -17283,7 +17352,8 @@
     "1_nottinghameverton_2026-12-20_1flidszgletszm3535_tbbmint35",
     "1_arsenalmanchesterutd_2026-12-20_vendgcsapatkaputeltallglszerzsiksrletekszma3535_kevesebbmint35",
     "1_arsenalmanchesterutd_2026-12-20_bntetlapszm4545_kevesebbmint45",
-    "1_freiburgvfbstuttgart_2026-12-20_glszm2525_tbbmint25"
+    "1_freiburgvfbstuttgart_2026-12-20_glszm2525_tbbmint25",
+    "1_unionberlinhoffenheim_2026-12-20_vendgcsapatnyerlegalbbegyflidt_igen"
   ],
   "ticketHistory": [
     {
