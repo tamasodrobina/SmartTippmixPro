@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:06:10.100Z",
+  "updatedAt": "2026-12-20T12:16:24.483Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -17574,6 +17574,140 @@
     "1_freiburgvfbstuttgart_2026-12-20_hazaicsapatglszm1515_tbbmint15"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_1389897108_4",
+      "createdAt": "2026-12-20T12:16:24.482Z",
+      "updatedAt": "2026-12-20T12:16:24.482Z",
+      "totalItemsCount": 4,
+      "betBuilderCount": 0,
+      "combinedOdds": 3.49,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Közepes",
+      "overallRiskScore": 6,
+      "overallVerdictTitle": "Kiegyensúlyozott NFL szelvény, de a hendikep-kockázatok növelik a bizonytalanságot",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5660749",
+          "eventName": "Washington - Atlanta",
+          "eventDate": "2026-12-20T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Washington",
+          "odds": 1.4,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Washington",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 72,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5660748",
+          "eventName": "Pittsburgh - Baltimore",
+          "eventDate": "2026-12-20T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ázsiai hendikep 5,5 - Hosszabbítással",
+          "outcomeName": "Pittsburgh (+5,5)",
+          "odds": 1.32,
+          "subSelections": [
+            {
+              "marketName": "Ázsiai hendikep 5,5 - Hosszabbítással",
+              "outcomeName": "Pittsburgh (+5,5)",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5660752",
+          "eventName": "Tampa Bay - New Orleans",
+          "eventDate": "2026-12-20T19:00:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ázsiai hendikep -2,5 - Hosszabbítással",
+          "outcomeName": "Tampa Bay (-2,5)",
+          "odds": 1.41,
+          "subSelections": [
+            {
+              "marketName": "Ázsiai hendikep -2,5 - Hosszabbítással",
+              "outcomeName": "Tampa Bay (-2,5)",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 58,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 16,
+          "sportName": "Amerikai futball (NFL)",
+          "competitionName": "USA - NFL",
+          "eventId": "5660973",
+          "eventName": "Las Vegas - Denver",
+          "eventDate": "2026-12-20T22:25:00+01:00",
+          "isBetBuilder": false,
+          "marketName": "Ki nyeri? - Hosszabbítással",
+          "outcomeName": "Denver",
+          "odds": 1.34,
+          "subSelections": [
+            {
+              "marketName": "Ki nyeri? - Hosszabbítással",
+              "outcomeName": "Denver",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1836114937_5",
       "createdAt": "2026-12-14T12:24:36.295Z",
