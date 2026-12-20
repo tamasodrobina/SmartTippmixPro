@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:33:27.921Z",
+  "updatedAt": "2026-12-20T21:43:27.323Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,16 +55,16 @@
       }
     },
     "nfl": {
-      "totalChecked": 120,
+      "totalChecked": 121,
       "won": 75,
-      "lost": 45,
-      "winRate": 63,
+      "lost": 46,
+      "winRate": 62,
       "byRisk": {
         "low": {
-          "totalChecked": 49,
+          "totalChecked": 50,
           "won": 29,
-          "lost": 20,
-          "winRate": 59
+          "lost": 21,
+          "winRate": 58
         },
         "medium": {
           "totalChecked": 71,
@@ -82,50 +82,6 @@
     }
   },
   "pendingTips": [
-    {
-      "id": "16_pittsburghbaltimore_2026-12-20_amrkzsgyztese_pittsburgh",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660748",
-      "eventName": "Pittsburgh - Baltimore",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-20T19:00:00+01:00",
-      "marketName": "A mérkőzés győztese",
-      "outcomeName": "Pittsburgh",
-      "odds": 1.61,
-      "riskCategory": "low",
-      "riskScore": 2,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-20T09:13:40.369Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_pittsburghbaltimore_2026-12-20_pontszm375375_tbbmint375",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "5660748",
-      "eventName": "Pittsburgh - Baltimore",
-      "competitionName": "USA - NFL",
-      "eventDate": "2026-12-20T19:00:00+01:00",
-      "marketName": "Pontszám 37,5 (37.5)",
-      "outcomeName": "Több, mint 37,5",
-      "odds": 1.68,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-20T09:13:40.369Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
     {
       "id": "16_pittsburghbaltimore_2026-12-20_meznyglokszma2525_tbbmint25",
       "sportId": 16,
@@ -150,6 +106,52 @@
     }
   ],
   "history": [
+    {
+      "id": "16_pittsburghbaltimore_2026-12-20_pontszm375375_tbbmint375",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Pittsburgh - Baltimore",
+      "eventDate": "2026-12-20T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "Pontszám 37,5 (37.5)",
+      "outcomeName": "Több, mint 37,5",
+      "odds": 1.68,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T21:43:22.677Z",
+      "status": "lost",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_pittsburghbaltimore_2026-12-20_amrkzsgyztese_pittsburgh",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventName": "Pittsburgh - Baltimore",
+      "eventDate": "2026-12-20T19:00:00+01:00",
+      "competitionName": "USA - NFL",
+      "marketName": "A mérkőzés győztese",
+      "outcomeName": "Pittsburgh",
+      "odds": 1.61,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "won": false,
+      "finalScore": null,
+      "verificationMethod": "tippmix_official",
+      "evaluatedAt": "2026-12-20T21:43:21.576Z",
+      "status": "void",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
     {
       "id": "16_greenbaymiami_2026-12-20_leszelkapsareception_jacobsjosh3",
       "sportId": 16,
@@ -17663,11 +17665,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 68,
-          "status": "pending",
-          "won": null,
+          "status": "lost",
+          "won": false,
           "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-20T21:43:27.034Z",
           "replacement": null
         },
         {
