@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:53:21.478Z",
+  "updatedAt": "2026-12-22T15:11:45.552Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -17725,11 +17725,11 @@
           "riskScore": 3,
           "riskLevel": "Alacsony",
           "estimatedProbability": 75,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "30-31",
+          "verificationMethod": "tippmix_official",
+          "evaluatedAt": "2026-12-22T15:11:45.552Z",
           "replacement": null
         }
       ]
@@ -21008,6 +21008,165 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_327998081_4",
+      "createdAt": "2026-12-22T15:11:45.039Z",
+      "updatedAt": "2026-12-22T15:11:45.039Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 9.81,
+      "combinedProbability": 18,
+      "avgRiskScore": 3.8,
+      "overallRiskLevel": "Közepes",
+      "settings": {
+        "timeframe": "9h",
+        "minOdds": 1.4,
+        "maxOdds": 2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - U21 Angol Premier League Cup",
+          "eventId": "323289770774044672",
+          "eventName": "U21West Ham - U21Millwall",
+          "eventDate": "2026-12-22T19:00:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Döntetlennél a tét visszajár - 1. félidő: U21West Ham + U21West Ham gólszám - Rendes játékidő: U21West Ham: 2-5",
+          "odds": 1.96,
+          "subSelections": [
+            {
+              "marketName": "Döntetlennél a tét visszajár - 1. félidő",
+              "outcomeName": "U21West Ham",
+              "odds": 1.39,
+              "status": "pending"
+            },
+            {
+              "marketName": "U21West Ham gólszám - Rendes játékidő",
+              "outcomeName": "U21West Ham: 2-5",
+              "odds": 1.5,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A West Ham U21-es csapata támadásban hatékonyabb, mint a Millwall, a DNB 1. félidő pedig minimalizálja a döntetlen kockázatát.",
+          "riskExplanation": "A Millwall zártabb védekezése megnehezítheti a West Ham dolgát, ami a gólszámot érintheti.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Southern League, Premier Dél",
+          "eventId": "322151015691395072",
+          "eventName": "Taunton Town - Frome Town",
+          "eventDate": "2026-12-22T19:45:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Taunton Town kapott gól nélkül játssza le - Rendes játékidő: Taunton Town: Nem + Hány csapat szerez gólt? - Rendes játékidő: 2",
+          "odds": 1.48,
+          "subSelections": [
+            {
+              "marketName": "Taunton Town kapott gól nélkül játssza le - Rendes játékidő",
+              "outcomeName": "Taunton Town: Nem",
+              "odds": 1.25,
+              "status": "pending"
+            },
+            {
+              "marketName": "Hány csapat szerez gólt? - Rendes játékidő",
+              "outcomeName": "2",
+              "odds": 1.42,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "reasoning": "A két csapat egymás elleni statisztikái és a bajnokság jellege alapján a gólváltás (BTTS) nagy valószínűséggel bekövetkezik.",
+          "riskExplanation": "Ha a Taunton Town dominál és lehozza kapott gól nélkül a meccset, a tipp bukik.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Portugália - U23 Portugál bajnokság",
+          "eventId": "323271322997170176",
+          "eventName": "U23Gil Vicente - U23Benfica",
+          "eventDate": "2026-12-22T15:00:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "U23Benfica kapott gól nélkül játssza le - Rendes játékidő: U23Benfica: Nem + Hány csapat szerez gólt? - Rendes játékidő: 2",
+          "odds": 1.91,
+          "subSelections": [
+            {
+              "marketName": "U23Benfica kapott gól nélkül játssza le - Rendes játékidő",
+              "outcomeName": "U23Benfica: Nem",
+              "odds": 1.34,
+              "status": "pending"
+            },
+            {
+              "marketName": "Hány csapat szerez gólt? - Rendes játékidő",
+              "outcomeName": "2",
+              "odds": 1.52,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A Benfica U23-as csapata erős, de a Gil Vicente otthonában gyakran kap gólt, ami támogatja a gólváltás opciót.",
+          "riskExplanation": "A Benfica dominanciája esetén előfordulhat, hogy csak ők szereznek gólt.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - U21 Angol Premier League Cup",
+          "eventId": "322941001222135808",
+          "eventName": "U21Charlton - U21Stoke",
+          "eventDate": "2026-12-22T19:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "1X2 - Rendes játékidő",
+          "outcomeName": "U21Charlton",
+          "odds": 1.77,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 54,
+          "reasoning": "Hivatalos TippmixPro kínálatból kiválasztott, a megadott 1.40–2.00 sávba eső prioritásos opció.",
+          "riskExplanation": "Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_64163477_4",
       "createdAt": "2026-12-17T11:54:26.942Z",
