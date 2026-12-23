@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:11:45.552Z",
+  "updatedAt": "2026-12-23T14:27:04.706Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -21043,13 +21043,13 @@
               "marketName": "Döntetlennél a tét visszajár - 1. félidő",
               "outcomeName": "U21West Ham",
               "odds": 1.39,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "U21West Ham gólszám - Rendes játékidő",
               "outcomeName": "U21West Ham: 2-5",
               "odds": 1.5,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -21058,11 +21058,11 @@
           "estimatedProbability": 70,
           "reasoning": "A West Ham U21-es csapata támadásban hatékonyabb, mint a Millwall, a DNB 1. félidő pedig minimalizálja a döntetlen kockázatát.",
           "riskExplanation": "A Millwall zártabb védekezése megnehezítheti a West Ham dolgát, ami a gólszámot érintheti.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-23T14:26:52.979Z"
         },
         {
           "itemIndex": 2,
@@ -21081,13 +21081,13 @@
               "marketName": "Taunton Town kapott gól nélkül játssza le - Rendes játékidő",
               "outcomeName": "Taunton Town: Nem",
               "odds": 1.25,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Hány csapat szerez gólt? - Rendes játékidő",
               "outcomeName": "2",
               "odds": 1.42,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "medium",
@@ -21096,11 +21096,11 @@
           "estimatedProbability": 68,
           "reasoning": "A két csapat egymás elleni statisztikái és a bajnokság jellege alapján a gólváltás (BTTS) nagy valószínűséggel bekövetkezik.",
           "riskExplanation": "Ha a Taunton Town dominál és lehozza kapott gól nélkül a meccset, a tipp bukik.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-23T14:26:56.400Z"
         },
         {
           "itemIndex": 3,
@@ -21119,13 +21119,13 @@
               "marketName": "U23Benfica kapott gól nélkül játssza le - Rendes játékidő",
               "outcomeName": "U23Benfica: Nem",
               "odds": 1.34,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Hány csapat szerez gólt? - Rendes játékidő",
               "outcomeName": "2",
               "odds": 1.52,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -21134,11 +21134,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Benfica U23-as csapata erős, de a Gil Vicente otthonában gyakran kap gólt, ami támogatja a gólváltás opciót.",
           "riskExplanation": "A Benfica dominanciája esetén előfordulhat, hogy csak ők szereznek gólt.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-23T14:27:01.574Z"
         },
         {
           "itemIndex": 4,
@@ -21159,11 +21159,11 @@
           "estimatedProbability": 54,
           "reasoning": "Hivatalos TippmixPro kínálatból kiválasztott, a megadott 1.40–2.00 sávba eső prioritásos opció.",
           "riskExplanation": "Kiegészítő piaci választás; javasolt ellenőrizni a kezdőcsapatokat és a friss híreket.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-23T14:27:04.706Z"
         }
       ]
     },
