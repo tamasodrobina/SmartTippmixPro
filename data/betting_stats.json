@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:01:19.180Z",
+  "updatedAt": "2026-12-25T10:01:24.677Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -229,29 +229,7 @@
       "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-25T10:01:19.180Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "303371915639877632",
-      "eventName": "Seattle - LA Rams",
-      "competitionName": "USA - NFL (alapszakasz)",
-      "eventDate": "2026-12-26T01:15:00.000Z",
-      "marketName": "LA Rams pontszám 18.5 - Hosszabbítással",
-      "outcomeName": "LA Rams: Kevesebb, mint 18.5",
-      "odds": 1.65,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-25T10:01:19.180Z",
+      "addedAt": "2026-12-25T10:01:24.677Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -269,11 +247,33 @@
       "marketName": "Konata Mumpfield elkapásainak száma (reception) 3.5 - Hosszabbítással",
       "outcomeName": "Konata Mumpfield: Több, mint 3.5",
       "odds": 1.79,
-      "riskCategory": "medium",
-      "riskScore": 5,
-      "riskLevel": "Közepes",
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-25T10:01:19.180Z",
+      "addedAt": "2026-12-25T10:01:24.677Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_seattlelarams_2026-12-26_pontszm44hosszabbtssal_kevesebbmint44",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "303371915639877632",
+      "eventName": "Seattle - LA Rams",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-26T01:15:00.000Z",
+      "marketName": "Pontszám 44 - Hosszabbítással",
+      "outcomeName": "Kevesebb, mint 44",
+      "odds": 1.46,
+      "riskCategory": "low",
+      "riskScore": 2,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-25T10:01:24.677Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -17518,8 +17518,8 @@
     "16_denverbuffalo_2026-12-25_pontszm485hosszabbtssal_tbbmint485",
     "16_denverbuffalo_2026-12-25_denverpontszm225hosszabbtssal_denvertbbmint225",
     "16_seattlelarams_2026-12-26_1x2rendesjtkid_seattle",
-    "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185",
-    "16_seattlelarams_2026-12-26_konatamumpfieldelkapsainakszmareception35hosszabbtssal_konatamumpfieldtbbmint35"
+    "16_seattlelarams_2026-12-26_konatamumpfieldelkapsainakszmareception35hosszabbtssal_konatamumpfieldtbbmint35",
+    "16_seattlelarams_2026-12-26_pontszm44hosszabbtssal_kevesebbmint44"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -17808,7 +17808,8 @@
     "1_freiburgvfbstuttgart_2026-12-20_hazaicsapatglszm1515_tbbmint15",
     "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35",
     "16_denverbuffalo_2026-12-25_pontszm56hosszabbtssal_kevesebbmint56",
-    "16_denverbuffalo_2026-12-25_courtlandsuttonelkapsainakszmareception15hosszabbtssal_tbbmint15"
+    "16_denverbuffalo_2026-12-25_courtlandsuttonelkapsainakszmareception15hosszabbtssal_tbbmint15",
+    "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185"
   ],
   "ticketHistory": [
     {
