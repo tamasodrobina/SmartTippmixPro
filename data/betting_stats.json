@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T14:27:04.706Z",
+  "updatedAt": "2026-12-25T09:54:23.780Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -81,7 +81,74 @@
       }
     }
   },
-  "pendingTips": [],
+  "pendingTips": [
+    {
+      "id": "16_chicagogreenbay_2026-12-25_1x2rendesjtkid_chicago",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "303371707811065856",
+      "eventName": "Chicago - Green Bay",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-25T18:00:00.000Z",
+      "marketName": "1X2 - Rendes játékidő",
+      "outcomeName": "Chicago",
+      "odds": 1.59,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-25T09:54:23.780Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_chicagogreenbay_2026-12-25_chicagopontszm245hosszabbtssal_chicagotbbmint245",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "303371707811065856",
+      "eventName": "Chicago - Green Bay",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-25T18:00:00.000Z",
+      "marketName": "Chicago pontszám 24.5 - Hosszabbítással",
+      "outcomeName": "Chicago: Több, mint 24.5",
+      "odds": 1.68,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-25T09:54:23.780Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "303371707811065856",
+      "eventName": "Chicago - Green Bay",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-25T18:00:00.000Z",
+      "marketName": "Odunze Rome elkapásainak száma (reception) 3.5 - Hosszabbítással",
+      "outcomeName": "Odunze Rome: Több, mint 3.5",
+      "odds": 1.56,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-25T09:54:23.780Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    }
+  ],
   "history": [
     {
       "id": "16_pittsburghbaltimore_2026-12-20_meznyglokszma2525_tbbmint25",
@@ -17311,7 +17378,10 @@
     "1_arsenalmanchesterutd_2026-12-20_szgletszm8585_tbbmint85",
     "1_freiburgvfbstuttgart_2026-12-20_dntetlennlattvisszajr_freiburg",
     "1_freiburgvfbstuttgart_2026-12-20_glszm2525_tbbmint25",
-    "1_freiburgvfbstuttgart_2026-12-20_mindktcsapatszerezglt_igen"
+    "1_freiburgvfbstuttgart_2026-12-20_mindktcsapatszerezglt_igen",
+    "16_chicagogreenbay_2026-12-25_1x2rendesjtkid_chicago",
+    "16_chicagogreenbay_2026-12-25_chicagopontszm245hosszabbtssal_chicagotbbmint245",
+    "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
