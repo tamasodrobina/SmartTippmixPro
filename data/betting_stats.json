@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:54:23.780Z",
+  "updatedAt": "2026-12-25T09:56:31.387Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -97,7 +97,7 @@
       "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-25T09:54:23.780Z",
+      "addedAt": "2026-12-25T09:56:31.387Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -119,7 +119,7 @@
       "riskScore": 5,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-25T09:54:23.780Z",
+      "addedAt": "2026-12-25T09:56:31.387Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -127,21 +127,21 @@
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35",
+      "id": "16_chicagogreenbay_2026-12-25_pontszm445hosszabbtssal_tbbmint445",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
       "eventId": "303371707811065856",
       "eventName": "Chicago - Green Bay",
       "competitionName": "USA - NFL (alapszakasz)",
       "eventDate": "2026-12-25T18:00:00.000Z",
-      "marketName": "Odunze Rome elkapásainak száma (reception) 3.5 - Hosszabbítással",
-      "outcomeName": "Odunze Rome: Több, mint 3.5",
-      "odds": 1.56,
+      "marketName": "Pontszám 44.5 - Hosszabbítással",
+      "outcomeName": "Több, mint 44.5",
+      "odds": 1.59,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-25T09:54:23.780Z",
+      "addedAt": "2026-12-25T09:56:31.387Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -17381,7 +17381,7 @@
     "1_freiburgvfbstuttgart_2026-12-20_mindktcsapatszerezglt_igen",
     "16_chicagogreenbay_2026-12-25_1x2rendesjtkid_chicago",
     "16_chicagogreenbay_2026-12-25_chicagopontszm245hosszabbtssal_chicagotbbmint245",
-    "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35"
+    "16_chicagogreenbay_2026-12-25_pontszm445hosszabbtssal_tbbmint445"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -17667,7 +17667,8 @@
     "1_arsenalmanchesterutd_2026-12-20_1x2_arsenal",
     "1_arsenalmanchesterutd_2026-12-20_bntetlapszm5555_kevesebbmint55",
     "1_arsenalmanchesterutd_2026-12-20_1flidhazaicsapatglszm055_tbbmint05",
-    "1_freiburgvfbstuttgart_2026-12-20_hazaicsapatglszm1515_tbbmint15"
+    "1_freiburgvfbstuttgart_2026-12-20_hazaicsapatglszm1515_tbbmint15",
+    "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35"
   ],
   "ticketHistory": [
     {
