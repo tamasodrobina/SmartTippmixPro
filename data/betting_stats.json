@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:29:21.877Z",
+  "updatedAt": "2026-12-27T13:55:16.191Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -411,6 +411,72 @@
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "1_alnassralwasl_2026-12-27_glszm25rendesjtkid_tbbmint25",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "321981859890274304",
+      "eventName": "Al-Nassr - Al-Wasl",
+      "competitionName": "Ázsia - Ázsiai BL, csoportkör",
+      "eventDate": "2026-12-27T16:00:00.000Z",
+      "marketName": "Gólszám 2.5 - Rendes játékidő",
+      "outcomeName": "Több, mint 2.5",
+      "odds": 1.32,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T13:55:16.190Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_ázsiai_bl_csoportkör",
+      "categorySubName": "Ázsiai BL, csoportkör"
+    },
+    {
+      "id": "1_alnassralwasl_2026-12-27_kteslyrendesjtkid_alwaslvagydntetlen",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "321981859890274304",
+      "eventName": "Al-Nassr - Al-Wasl",
+      "competitionName": "Ázsia - Ázsiai BL, csoportkör",
+      "eventDate": "2026-12-27T16:00:00.000Z",
+      "marketName": "Kétesély - Rendes játékidő",
+      "outcomeName": "Al-Wasl vagy Döntetlen",
+      "odds": 1.33,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T13:55:16.190Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_ázsiai_bl_csoportkör",
+      "categorySubName": "Ázsiai BL, csoportkör"
+    },
+    {
+      "id": "1_alnassralwasl_2026-12-27_alwaslglszmrendesjtkid_alwasl2",
+      "sportId": 1,
+      "sportName": "Labdarúgás (Foci)",
+      "eventId": "321981859890274304",
+      "eventName": "Al-Nassr - Al-Wasl",
+      "competitionName": "Ázsia - Ázsiai BL, csoportkör",
+      "eventDate": "2026-12-27T16:00:00.000Z",
+      "marketName": "Al-Wasl gólszám - Rendes játékidő",
+      "outcomeName": "Al-Wasl: 2+",
+      "odds": 1.55,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T13:55:16.190Z",
+      "status": "pending",
+      "categoryGroupKey": "other",
+      "categoryGroupName": "Egyéb bajnokságok és kupák",
+      "categorySubKey": "oth_ázsiai_bl_csoportkör",
+      "categorySubName": "Ázsiai BL, csoportkör"
     }
   ],
   "history": [
@@ -17873,7 +17939,10 @@
     "16_kansascitysanfrancisco_2026-12-27_pontszm505hosszabbtssal_kevesebbmint505",
     "16_dallasjacksonville_2026-12-28_1x2rendesjtkid_jacksonville",
     "16_dallasjacksonville_2026-12-28_pontszm515hosszabbtssal_tbbmint515",
-    "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65"
+    "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65",
+    "1_alnassralwasl_2026-12-27_glszm25rendesjtkid_tbbmint25",
+    "1_alnassralwasl_2026-12-27_kteslyrendesjtkid_alwaslvagydntetlen",
+    "1_alnassralwasl_2026-12-27_alwaslglszmrendesjtkid_alwasl2"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
