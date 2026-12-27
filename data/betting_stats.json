@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:01:03.576Z",
+  "updatedAt": "2026-12-27T12:27:45.366Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -279,6 +279,72 @@
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
       "categorySubKey": "eng_1",
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
+    },
+    {
+      "id": "16_kansascitysanfrancisco_2026-12-27_kinyerihosszabbtssal_sanfrancisco",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "322775218168864768",
+      "eventName": "Kansas City - San Francisco",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-27T21:25:00.000Z",
+      "marketName": "Ki nyeri? - Hosszabbítással",
+      "outcomeName": "San Francisco",
+      "odds": 1.65,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T12:27:45.366Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_kansascitysanfrancisco_2026-12-27_pontszm50hosszabbtssal_kevesebbmint50",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "322775218168864768",
+      "eventName": "Kansas City - San Francisco",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-27T21:25:00.000Z",
+      "marketName": "Pontszám 50 - Hosszabbítással",
+      "outcomeName": "Kevesebb, mint 50",
+      "odds": 1.65,
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T12:27:45.366Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_kansascitysanfrancisco_2026-12-27_kansascitypontszm235hosszabbtssal_kansascitykevesebbmint235",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "322775218168864768",
+      "eventName": "Kansas City - San Francisco",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-27T21:25:00.000Z",
+      "marketName": "Kansas City pontszám 23.5 - Hosszabbítással",
+      "outcomeName": "Kansas City: Kevesebb, mint 23.5",
+      "odds": 1.65,
+      "riskCategory": "low",
+      "riskScore": 3,
+      "riskLevel": "Alacsony",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T12:27:45.366Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
     }
   ],
   "history": [
@@ -17735,7 +17801,10 @@
     "1_manchesterutdnottingham_2026-12-27_manchesterutdglszm052flid_manchesterutdtbbmint05",
     "1_coventrychelsea_2026-12-27_1x2rendesjtkid_chelsea",
     "1_coventrychelsea_2026-12-27_glszm25rendesjtkid_tbbmint25",
-    "1_coventrychelsea_2026-12-27_chelseaglszm15rendesjtkid_chelseatbbmint15"
+    "1_coventrychelsea_2026-12-27_chelseaglszm15rendesjtkid_chelseatbbmint15",
+    "16_kansascitysanfrancisco_2026-12-27_kinyerihosszabbtssal_sanfrancisco",
+    "16_kansascitysanfrancisco_2026-12-27_pontszm50hosszabbtssal_kevesebbmint50",
+    "16_kansascitysanfrancisco_2026-12-27_kansascitypontszm235hosszabbtssal_kansascitykevesebbmint235"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
