@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:49:29.388Z",
+  "updatedAt": "2026-12-27T11:49:38.036Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -226,10 +226,10 @@
       "outcomeName": "Nottingham vagy Döntetlen",
       "odds": 1.71,
       "riskCategory": "medium",
-      "riskScore": 4,
+      "riskScore": 5,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:49:29.388Z",
+      "addedAt": "2026-12-27T11:49:38.036Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -248,10 +248,10 @@
       "outcomeName": "Több, mint 2.5",
       "odds": 1.68,
       "riskCategory": "medium",
-      "riskScore": 5,
+      "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:49:29.388Z",
+      "addedAt": "2026-12-27T11:49:38.036Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -259,21 +259,21 @@
       "categorySubName": "🇬🇧 Premier League (Angol 1.)"
     },
     {
-      "id": "1_manchesterutdnottingham_2026-12-27_dntetlennlattvisszajrrendesjtkid_manchesterutd",
+      "id": "1_manchesterutdnottingham_2026-12-27_manchesterutdglszm052flid_manchesterutdtbbmint05",
       "sportId": 1,
       "sportName": "Labdarúgás (Foci)",
       "eventId": "322499314259664896",
       "eventName": "Manchester Utd. - Nottingham",
       "competitionName": "Anglia - Premier Liga",
       "eventDate": "2026-12-27T16:30:00.000Z",
-      "marketName": "Döntetlennél a tét visszajár - Rendes játékidő",
-      "outcomeName": "Manchester Utd.",
-      "odds": 1.52,
+      "marketName": "Manchester Utd. gólszám 0.5 - 2. félidő",
+      "outcomeName": "Manchester Utd.: Több, mint 0.5",
+      "odds": 1.48,
       "riskCategory": "low",
       "riskScore": 3,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:49:29.388Z",
+      "addedAt": "2026-12-27T11:49:38.036Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -17735,7 +17735,7 @@
     "1_crystalpalacearsenal_2026-12-27_arsenalglszm15rendesjtkid_arsenaltbbmint15",
     "1_manchesterutdnottingham_2026-12-27_kteslyrendesjtkid_nottinghamvagydntetlen",
     "1_manchesterutdnottingham_2026-12-27_glszm25rendesjtkid_tbbmint25",
-    "1_manchesterutdnottingham_2026-12-27_dntetlennlattvisszajrrendesjtkid_manchesterutd"
+    "1_manchesterutdnottingham_2026-12-27_manchesterutdglszm052flid_manchesterutdtbbmint05"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -18025,7 +18025,8 @@
     "16_chicagogreenbay_2026-12-25_odunzeromeelkapsainakszmareception35hosszabbtssal_odunzerometbbmint35",
     "16_denverbuffalo_2026-12-25_pontszm56hosszabbtssal_kevesebbmint56",
     "16_denverbuffalo_2026-12-25_courtlandsuttonelkapsainakszmareception15hosszabbtssal_tbbmint15",
-    "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185"
+    "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185",
+    "1_manchesterutdnottingham_2026-12-27_dntetlennlattvisszajrrendesjtkid_manchesterutd"
   ],
   "ticketHistory": [
     {
