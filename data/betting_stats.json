@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:29:14.288Z",
+  "updatedAt": "2026-12-27T12:29:21.877Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -361,7 +361,29 @@
       "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:14.288Z",
+      "addedAt": "2026-12-27T12:29:21.877Z",
+      "status": "pending",
+      "categoryGroupKey": "nfl_main",
+      "categoryGroupName": "NFL",
+      "categorySubKey": "nfl_main",
+      "categorySubName": "USA - NFL"
+    },
+    {
+      "id": "16_dallasjacksonville_2026-12-28_pontszm515hosszabbtssal_tbbmint515",
+      "sportId": 16,
+      "sportName": "Amerikai futball (NFL)",
+      "eventId": "322775039718006784",
+      "eventName": "Dallas - Jacksonville",
+      "competitionName": "USA - NFL (alapszakasz)",
+      "eventDate": "2026-12-28T01:20:00.000Z",
+      "marketName": "Pontszám 51.5 - Hosszabbítással",
+      "outcomeName": "Több, mint 51.5",
+      "odds": 1.62,
+      "riskCategory": "medium",
+      "riskScore": 5,
+      "riskLevel": "Közepes",
+      "source": "homepage_custom",
+      "addedAt": "2026-12-27T12:29:21.877Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -379,33 +401,11 @@
       "marketName": "CeeDee Lamb elkapásainak száma (reception) 6.5 - Hosszabbítással",
       "outcomeName": "CeeDee Lamb: Több, mint 6.5",
       "odds": 1.61,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
+      "riskCategory": "medium",
+      "riskScore": 4,
+      "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:14.288Z",
-      "status": "pending",
-      "categoryGroupKey": "nfl_main",
-      "categoryGroupName": "NFL",
-      "categorySubKey": "nfl_main",
-      "categorySubName": "USA - NFL"
-    },
-    {
-      "id": "16_dallasjacksonville_2026-12-28_pontszm505hosszabbtssal_tbbmint505",
-      "sportId": 16,
-      "sportName": "Amerikai futball (NFL)",
-      "eventId": "322775039718006784",
-      "eventName": "Dallas - Jacksonville",
-      "competitionName": "USA - NFL (alapszakasz)",
-      "eventDate": "2026-12-28T01:20:00.000Z",
-      "marketName": "Pontszám 50.5 - Hosszabbítással",
-      "outcomeName": "Több, mint 50.5",
-      "odds": 1.53,
-      "riskCategory": "low",
-      "riskScore": 3,
-      "riskLevel": "Alacsony",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:14.288Z",
+      "addedAt": "2026-12-27T12:29:21.877Z",
       "status": "pending",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
@@ -17872,8 +17872,8 @@
     "16_kansascitysanfrancisco_2026-12-27_kansascitypontszm235hosszabbtssal_kansascitykevesebbmint235",
     "16_kansascitysanfrancisco_2026-12-27_pontszm505hosszabbtssal_kevesebbmint505",
     "16_dallasjacksonville_2026-12-28_1x2rendesjtkid_jacksonville",
-    "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65",
-    "16_dallasjacksonville_2026-12-28_pontszm505hosszabbtssal_tbbmint505"
+    "16_dallasjacksonville_2026-12-28_pontszm515hosszabbtssal_tbbmint515",
+    "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65"
   ],
   "replacedTipIds": [
     "1_nmetorszghollandia_2026-11-16_mindktcsapatszerezgltglszm2525_igenstbbmint25",
@@ -18166,7 +18166,8 @@
     "16_seattlelarams_2026-12-26_laramspontszm185hosszabbtssal_laramskevesebbmint185",
     "1_manchesterutdnottingham_2026-12-27_dntetlennlattvisszajrrendesjtkid_manchesterutd",
     "16_kansascitysanfrancisco_2026-12-27_kinyerihosszabbtssal_sanfrancisco",
-    "16_kansascitysanfrancisco_2026-12-27_pontszm50hosszabbtssal_kevesebbmint50"
+    "16_kansascitysanfrancisco_2026-12-27_pontszm50hosszabbtssal_kevesebbmint50",
+    "16_dallasjacksonville_2026-12-28_pontszm505hosszabbtssal_tbbmint505"
   ],
   "ticketHistory": [
     {
