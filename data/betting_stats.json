@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:47:54.990Z",
+  "updatedAt": "2026-12-27T11:48:04.685Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -163,7 +163,7 @@
       "riskScore": 3,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:47:54.990Z",
+      "addedAt": "2026-12-27T11:48:04.685Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -185,7 +185,7 @@
       "riskScore": 4,
       "riskLevel": "Közepes",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:47:54.990Z",
+      "addedAt": "2026-12-27T11:48:04.685Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
@@ -204,10 +204,10 @@
       "outcomeName": "Arsenal: Több, mint 1.5",
       "odds": 1.42,
       "riskCategory": "low",
-      "riskScore": 3,
+      "riskScore": 2,
       "riskLevel": "Alacsony",
       "source": "homepage_custom",
-      "addedAt": "2026-12-27T11:47:54.990Z",
+      "addedAt": "2026-12-27T11:48:04.685Z",
       "status": "pending",
       "categoryGroupKey": "top5_1",
       "categoryGroupName": "Top 5 Bajnokság (1. osztály)",
