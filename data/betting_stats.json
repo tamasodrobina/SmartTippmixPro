@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:04:36.300Z",
+  "updatedAt": "2026-12-28T04:54:34.296Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -55,9 +55,9 @@
       }
     },
     "nfl": {
-      "totalChecked": 134,
-      "won": 83,
-      "lost": 51,
+      "totalChecked": 137,
+      "won": 85,
+      "lost": 52,
       "winRate": 62,
       "byRisk": {
         "low": {
@@ -67,9 +67,9 @@
           "winRate": 60
         },
         "medium": {
-          "totalChecked": 77,
-          "won": 49,
-          "lost": 28,
+          "totalChecked": 80,
+          "won": 51,
+          "lost": 29,
           "winRate": 64
         },
         "high": {
@@ -81,24 +81,26 @@
       }
     }
   },
-  "pendingTips": [
+  "pendingTips": [],
+  "history": [
     {
-      "id": "16_dallasjacksonville_2026-12-28_1x2rendesjtkid_jacksonville",
+      "id": "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "322775039718006784",
       "eventName": "Dallas - Jacksonville",
-      "competitionName": "USA - NFL (alapszakasz)",
       "eventDate": "2026-12-28T01:20:00.000Z",
-      "marketName": "1X2 - Rendes játékidő",
-      "outcomeName": "Jacksonville",
-      "odds": 1.55,
+      "competitionName": "USA - NFL (alapszakasz)",
+      "marketName": "CeeDee Lamb elkapásainak száma (reception) 6.5 - Hosszabbítással",
+      "outcomeName": "CeeDee Lamb: Több, mint 6.5",
+      "odds": 1.61,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:21.877Z",
-      "status": "pending",
+      "won": false,
+      "finalScore": "24-30",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-28T04:54:34.296Z",
+      "status": "lost",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
@@ -108,48 +110,48 @@
       "id": "16_dallasjacksonville_2026-12-28_pontszm515hosszabbtssal_tbbmint515",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "322775039718006784",
       "eventName": "Dallas - Jacksonville",
-      "competitionName": "USA - NFL (alapszakasz)",
       "eventDate": "2026-12-28T01:20:00.000Z",
+      "competitionName": "USA - NFL (alapszakasz)",
       "marketName": "Pontszám 51.5 - Hosszabbítással",
       "outcomeName": "Több, mint 51.5",
       "odds": 1.62,
       "riskCategory": "medium",
       "riskScore": 5,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:21.877Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "24-30",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-28T04:54:34.292Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
     },
     {
-      "id": "16_dallasjacksonville_2026-12-28_ceedeelambelkapsainakszmareception65hosszabbtssal_ceedeelambtbbmint65",
+      "id": "16_dallasjacksonville_2026-12-28_1x2rendesjtkid_jacksonville",
       "sportId": 16,
       "sportName": "Amerikai futball (NFL)",
-      "eventId": "322775039718006784",
       "eventName": "Dallas - Jacksonville",
-      "competitionName": "USA - NFL (alapszakasz)",
       "eventDate": "2026-12-28T01:20:00.000Z",
-      "marketName": "CeeDee Lamb elkapásainak száma (reception) 6.5 - Hosszabbítással",
-      "outcomeName": "CeeDee Lamb: Több, mint 6.5",
-      "odds": 1.61,
+      "competitionName": "USA - NFL (alapszakasz)",
+      "marketName": "1X2 - Rendes játékidő",
+      "outcomeName": "Jacksonville",
+      "odds": 1.55,
       "riskCategory": "medium",
       "riskScore": 4,
       "riskLevel": "Közepes",
-      "source": "homepage_custom",
-      "addedAt": "2026-12-27T12:29:21.877Z",
-      "status": "pending",
+      "won": true,
+      "finalScore": "24-30",
+      "verificationMethod": "tippmixpro_official",
+      "evaluatedAt": "2026-12-28T04:54:34.001Z",
+      "status": "won",
       "categoryGroupKey": "nfl_main",
       "categoryGroupName": "NFL",
       "categorySubKey": "nfl_main",
       "categorySubName": "USA - NFL"
-    }
-  ],
-  "history": [
+    },
     {
       "id": "16_kansascitysanfrancisco_2026-12-27_pontszm505hosszabbtssal_kevesebbmint505",
       "sportId": 16,
