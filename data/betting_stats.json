@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:47:29.494Z",
+  "updatedAt": "2026-12-29T10:56:12.105Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18329,6 +18329,320 @@
     "1_hullcityleeds_2026-12-29_glszm151flid_kevesebbmint15"
   ],
   "ticketHistory": [
+    {
+      "ticketId": "tkt_960555941_10",
+      "createdAt": "2026-12-29T10:56:12.105Z",
+      "updatedAt": "2026-12-29T10:56:12.105Z",
+      "totalItemsCount": 10,
+      "betBuilderCount": 0,
+      "combinedOdds": 120.23,
+      "newCombinedOdds": null,
+      "overallRiskLevel": "Extrém magas",
+      "overallRiskScore": 9,
+      "overallVerdictTitle": "Magas kockázatú, agresszív 'Mindkét csapat szerez gólt' (BTTS) alapú szelvény",
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323021760053190656",
+          "eventName": "Everton - Manchester City",
+          "eventDate": "2026-12-29T20:15:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Manchester City gólszám 1,5 - Rendes játékidő",
+          "outcomeName": "Manchester City: Több, mint 1,5",
+          "odds": 1.51,
+          "subSelections": [
+            {
+              "marketName": "Manchester City gólszám 1,5 - Rendes játékidő",
+              "outcomeName": "Manchester City: Több, mint 1,5",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 65,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323018662858530816",
+          "eventName": "Tottenham - Brighton",
+          "eventDate": "2026-12-29T19:30:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.61,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 58,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323021000548622336",
+          "eventName": "Hull City - Leeds",
+          "eventDate": "2026-12-29T19:30:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.91,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 48,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Portugália - Portugál bajnokság",
+          "eventId": "322854940725813248",
+          "eventName": "Benfica - Sporting CP",
+          "eventDate": "2026-12-29T20:45:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.57,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 62,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 5,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323068767660744704",
+          "eventName": "Southampton - West Ham",
+          "eventDate": "2026-12-29T20:15:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.48,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 55,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 6,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323068434369814528",
+          "eventName": "Swansea - QPR",
+          "eventDate": "2026-12-29T19:45:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.54,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 6,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 52,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 7,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323068434889908224",
+          "eventName": "Watford - Wolverhampton",
+          "eventDate": "2026-12-29T19:45:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.66,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 7,
+          "riskLevel": "Magas",
+          "estimatedProbability": 50,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 8,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga 1.",
+          "eventId": "323068435352330240",
+          "eventName": "Plymouth - Milton Keynes Dons",
+          "eventDate": "2026-12-29T19:45:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.53,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 5,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 54,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 9,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga 1.",
+          "eventId": "323068564956323840",
+          "eventName": "Reading - Peterborough",
+          "eventDate": "2026-12-29T20:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "1X2 - Rendes játékidő",
+          "outcomeName": "Reading",
+          "odds": 1.54,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Rendes játékidő",
+              "outcomeName": "Reading",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 60,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        },
+        {
+          "itemIndex": 10,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323068434271248384",
+          "eventName": "Millwall - Portsmouth",
+          "eventDate": "2026-12-29T19:45:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.85,
+          "subSelections": [
+            {
+              "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+              "outcomeName": "Igen",
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "high",
+          "riskScore": 8,
+          "riskLevel": "Magas",
+          "estimatedProbability": 45,
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null,
+          "replacement": null
+        }
+      ]
+    },
     {
       "ticketId": "tkt_1389897108_4",
       "createdAt": "2026-12-20T12:16:24.482Z",
