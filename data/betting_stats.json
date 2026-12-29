@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:35:10.794Z",
+  "updatedAt": "2026-12-29T21:37:09.473Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18396,11 +18396,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 58,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-29T21:35:34.896Z",
           "replacement": null
         },
         {
@@ -18426,11 +18426,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 48,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-5",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-29T21:35:35.588Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -18447,11 +18447,11 @@
             "riskLevel": "Közepes",
             "estimatedProbability": 58,
             "whySafer": "A Leeds megbízhatóbb taktikát képvisel, mint a mindkét oldali gólszerzésre bízott nyitott találkozó.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "won",
+            "won": true,
+            "finalScore": "0-5",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-29T21:35:35.689Z"
           }
         },
         {
@@ -18537,11 +18537,11 @@
           "riskScore": 6,
           "riskLevel": "Közepes",
           "estimatedProbability": 52,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-29T21:36:09.498Z",
           "replacement": null
         },
         {
@@ -18618,11 +18618,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 54,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-29T21:36:44.411Z",
           "replacement": null
         },
         {
@@ -18678,11 +18678,11 @@
           "riskScore": 8,
           "riskLevel": "Magas",
           "estimatedProbability": 45,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "4-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-29T21:37:09.196Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
