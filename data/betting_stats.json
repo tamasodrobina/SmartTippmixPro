@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:17:56.198Z",
+  "updatedAt": "2026-12-30T11:20:08.751Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18366,11 +18366,11 @@
           "riskScore": 3,
           "riskLevel": "Alacsony",
           "estimatedProbability": 65,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-30T11:18:24.100Z",
           "replacement": null
         },
         {
@@ -18477,11 +18477,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 62,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "won",
+          "won": true,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-30T11:18:49.094Z",
           "replacement": null
         },
         {
@@ -18507,11 +18507,11 @@
           "riskScore": 5,
           "riskLevel": "Közepes",
           "estimatedProbability": 55,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-3",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-30T11:19:13.596Z",
           "replacement": null
         },
         {
@@ -18567,11 +18567,11 @@
           "riskScore": 7,
           "riskLevel": "Magas",
           "estimatedProbability": 50,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "0-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-30T11:19:34.689Z",
           "replacement": {
             "sportId": 1,
             "sportName": "Labdarúgás (Foci)",
@@ -18588,11 +18588,11 @@
             "riskLevel": "Alacsony",
             "estimatedProbability": 75,
             "whySafer": "A Watford támadójátéka kiszámíthatatlan, így a Wolverhampton felé eltolódva a DNB (döntetlennél a tét visszajár) opció kiemelten biztonságos.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "void",
+            "won": false,
+            "finalScore": "0-0",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-30T11:19:34.793Z"
           }
         },
         {
@@ -18648,11 +18648,11 @@
           "riskScore": 4,
           "riskLevel": "Közepes",
           "estimatedProbability": 60,
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null,
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-30T11:19:45.584Z",
           "replacement": null
         },
         {
@@ -18699,11 +18699,11 @@
             "riskLevel": "Alacsony",
             "estimatedProbability": 70,
             "whySafer": "A Portsmouth idegenbeli gyengélkedése miatt a BTTS kockázatos volt; ezzel a piaccal biztosítottuk magunkat döntetlen esetére.",
-            "status": "pending",
-            "won": null,
-            "finalScore": null,
-            "verificationMethod": null,
-            "evaluatedAt": null
+            "status": "won",
+            "won": true,
+            "finalScore": "4-2",
+            "verificationMethod": "tippmixpro_official",
+            "evaluatedAt": "2026-12-30T11:20:08.589Z"
           }
         }
       ]
