@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:37:09.473Z",
+  "updatedAt": "2026-12-30T11:17:56.198Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -22116,6 +22116,165 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_1234413916_4",
+      "createdAt": "2026-12-30T11:17:56.198Z",
+      "updatedAt": "2026-12-30T11:17:56.198Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 12.16,
+      "combinedProbability": 25.7,
+      "avgRiskScore": 3.3,
+      "overallRiskLevel": "Alacsony",
+      "settings": {
+        "timeframe": "13h",
+        "minOdds": 1.5,
+        "maxOdds": 2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323086343927308288",
+          "eventName": "Fulham - Arsenal",
+          "eventDate": "2026-12-30T19:30:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Gólszám 2,5 (2.5)",
+          "outcomeName": "Több, mint 2,5",
+          "odds": 1.73,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "reasoning": "Az Arsenal támadójátéka és a Fulham védekezési problémái (legutóbb 4 gólt kaptak) egy nyílt, gólgazdag mérkőzést vetítenek előre.",
+          "riskExplanation": "Egy korai, fegyelmezett védekezés vagy a kapusok kiemelkedő teljesítménye megakaszthatja a gólgyártást.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323020139887927296",
+          "eventName": "Manchester Utd. - Sunderland",
+          "eventDate": "2026-12-30T19:30:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2 - Rendes játékidő: Manchester Utd. + Lesz 11-es? - Rendes játékidő: Nem",
+          "odds": 1.84,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Rendes játékidő",
+              "outcomeName": "Manchester Utd.",
+              "odds": 1.6,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz 11-es? - Rendes játékidő",
+              "outcomeName": "Nem",
+              "odds": 1.23,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A United Pochettino irányításával javuló formát mutat, a Sunderland elleni hazai győzelem kötelező. A büntető elkerülése statisztikailag valószínűbb esemény.",
+          "riskExplanation": "Egy váratlan VAR-döntés vagy egy véletlen kezezés a tizenhatoson belül kockázatot jelenthet a büntető-piacon.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Skócia - Skót bajnokság",
+          "eventId": "323086542570594304",
+          "eventName": "Rangers - FC Dundee",
+          "eventDate": "2026-12-30T19:45:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "Rangers kapott gól nélkül játssza le - Rendes játékidő: Rangers: Igen + Lesz 11-es? - Rendes játékidő: Nem",
+          "odds": 1.99,
+          "subSelections": [
+            {
+              "marketName": "Rangers kapott gól nélkül játssza le - Rendes játékidő",
+              "outcomeName": "Rangers: Igen",
+              "odds": 1.52,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz 11-es? - Rendes játékidő",
+              "outcomeName": "Nem",
+              "odds": 1.39,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 70,
+          "reasoning": "A Rangers hazai pályán domináns, az FC Dundee támadójátéka kevésbé hatékony, így a kapott gól nélküli győzelem reális elvárás.",
+          "riskExplanation": "Egy kontratámadásból szerzett szerencsés gól a vendégek részéről elronthatja a 'clean sheet' tippet.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Skócia - Skót bajnokság",
+          "eventId": "323086542404919296",
+          "eventName": "Dundee Utd. - Celtic",
+          "eventDate": "2026-12-30T19:45:00.000Z",
+          "isBetBuilder": true,
+          "marketName": "Fogadáskészítő (Kombi)",
+          "outcomeName": "1X2 - Rendes játékidő: Celtic + Lesz 11-es? - Rendes játékidő: Nem",
+          "odds": 1.92,
+          "subSelections": [
+            {
+              "marketName": "1X2 - Rendes játékidő",
+              "outcomeName": "Celtic",
+              "odds": 1.49,
+              "status": "pending"
+            },
+            {
+              "marketName": "Lesz 11-es? - Rendes játékidő",
+              "outcomeName": "Nem",
+              "odds": 1.36,
+              "status": "pending"
+            }
+          ],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 72,
+          "reasoning": "A Celtic a bajnokság egyik legerősebb csapata, a Dundee United elleni idegenbeli győzelem a céljuk a tabella élén.",
+          "riskExplanation": "A skót bajnokságban a fizikai játék gyakran vezethet vitatott büntetőkhöz, ami a 'Nem' kimenetelt veszélyezteti.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_327998081_4",
       "createdAt": "2026-12-22T15:11:45.039Z",
