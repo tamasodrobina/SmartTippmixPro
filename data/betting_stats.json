@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:20:08.751Z",
+  "updatedAt": "2026-12-31T13:45:27.695Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -22153,11 +22153,11 @@
           "estimatedProbability": 68,
           "reasoning": "Az Arsenal támadójátéka és a Fulham védekezési problémái (legutóbb 4 gólt kaptak) egy nyílt, gólgazdag mérkőzést vetítenek előre.",
           "riskExplanation": "Egy korai, fegyelmezett védekezés vagy a kapusok kiemelkedő teljesítménye megakaszthatja a gólgyártást.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-31T13:44:00.298Z"
         },
         {
           "itemIndex": 2,
@@ -22176,13 +22176,13 @@
               "marketName": "1X2 - Rendes játékidő",
               "outcomeName": "Manchester Utd.",
               "odds": 1.6,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Lesz 11-es? - Rendes játékidő",
               "outcomeName": "Nem",
               "odds": 1.23,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -22191,11 +22191,11 @@
           "estimatedProbability": 75,
           "reasoning": "A United Pochettino irányításával javuló formát mutat, a Sunderland elleni hazai győzelem kötelező. A büntető elkerülése statisztikailag valószínűbb esemény.",
           "riskExplanation": "Egy váratlan VAR-döntés vagy egy véletlen kezezés a tizenhatoson belül kockázatot jelenthet a büntető-piacon.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "2-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-31T13:44:38.394Z"
         },
         {
           "itemIndex": 3,
@@ -22214,13 +22214,13 @@
               "marketName": "Rangers kapott gól nélkül játssza le - Rendes játékidő",
               "outcomeName": "Rangers: Igen",
               "odds": 1.52,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Lesz 11-es? - Rendes játékidő",
               "outcomeName": "Nem",
               "odds": 1.39,
-              "status": "pending"
+              "status": "won"
             }
           ],
           "riskCategory": "low",
@@ -22229,11 +22229,11 @@
           "estimatedProbability": 70,
           "reasoning": "A Rangers hazai pályán domináns, az FC Dundee támadójátéka kevésbé hatékony, így a kapott gól nélküli győzelem reális elvárás.",
           "riskExplanation": "Egy kontratámadásból szerzett szerencsés gól a vendégek részéről elronthatja a 'clean sheet' tippet.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "3-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-31T13:44:56.990Z"
         },
         {
           "itemIndex": 4,
@@ -22252,13 +22252,13 @@
               "marketName": "1X2 - Rendes játékidő",
               "outcomeName": "Celtic",
               "odds": 1.49,
-              "status": "pending"
+              "status": "won"
             },
             {
               "marketName": "Lesz 11-es? - Rendes játékidő",
               "outcomeName": "Nem",
               "odds": 1.36,
-              "status": "pending"
+              "status": "lost"
             }
           ],
           "riskCategory": "low",
@@ -22267,11 +22267,11 @@
           "estimatedProbability": 72,
           "reasoning": "A Celtic a bajnokság egyik legerősebb csapata, a Dundee United elleni idegenbeli győzelem a céljuk a tabella élén.",
           "riskExplanation": "A skót bajnokságban a fizikai játék gyakran vezethet vitatott büntetőkhöz, ami a 'Nem' kimenetelt veszélyezteti.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-2",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2026-12-31T13:45:27.695Z"
         }
       ]
     },
