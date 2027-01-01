@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:45:27.695Z",
+  "updatedAt": "2027-01-01T14:40:54.008Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18881,7 +18881,7 @@
           "won": false,
           "finalScore": "1-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-27T16:16:05.822Z",
+          "evaluatedAt": "2027-01-01T14:40:51.709Z",
           "replacement": null
         },
         {
@@ -18911,7 +18911,7 @@
           "won": false,
           "finalScore": "3-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-27T16:16:06.294Z",
+          "evaluatedAt": "2027-01-01T14:40:52.416Z",
           "replacement": null
         },
         {
@@ -18941,7 +18941,7 @@
           "won": false,
           "finalScore": "2-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-27T16:16:06.694Z",
+          "evaluatedAt": "2027-01-01T14:40:52.818Z",
           "replacement": null
         },
         {
@@ -18971,7 +18971,7 @@
           "won": true,
           "finalScore": "3-2",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-27T16:16:07.099Z",
+          "evaluatedAt": "2027-01-01T14:40:53.222Z",
           "replacement": null
         },
         {
@@ -19001,7 +19001,7 @@
           "won": true,
           "finalScore": "1-1",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2026-12-27T16:16:07.490Z",
+          "evaluatedAt": "2027-01-01T14:40:54.008Z",
           "replacement": null
         }
       ]
@@ -22116,6 +22116,126 @@
     }
   ],
   "builderTickets": [
+    {
+      "ticketId": "bld_tkt_1096967257_4",
+      "createdAt": "2027-01-01T14:40:51.094Z",
+      "updatedAt": "2027-01-01T14:40:51.094Z",
+      "totalItemsCount": 4,
+      "combinedOdds": 9.38,
+      "combinedProbability": 24.6,
+      "avgRiskScore": 3.8,
+      "overallRiskLevel": "Közepes",
+      "settings": {
+        "timeframe": "9h",
+        "minOdds": 1.5,
+        "maxOdds": 2,
+        "sportIds": [
+          1
+        ]
+      },
+      "items": [
+        {
+          "itemIndex": 1,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Premier Liga",
+          "eventId": "323021759980838912",
+          "eventName": "Leeds - Everton",
+          "eventDate": "2027-01-01T20:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Ao Tanaka elkövetett szabálytalanságok száma 1.5 - Rendes játékidő",
+          "outcomeName": "Ao Tanaka: Több, mint 1.5",
+          "odds": 1.77,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 68,
+          "reasoning": "Ao Tanaka stabil kezdőként nagy munkabírással szűri a középpályát a Leeds színeiben. Az Everton ellen komoly fizikai csaták várhatók a középső zónában, és statisztikái alapján rendszeresen túllépi az 1.5-ös szabálytalansági határt a keményebb összecsapásokon.",
+          "riskExplanation": "Ha a játékvezető a megengedőbb stílust képviseli, vagy korán sárga lapot kap, az edző taktikai okokból lekapcsolhatja.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 2,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323119213143203840",
+          "eventName": "Middlesbrough - Preston",
+          "eventDate": "2027-01-01T15:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Mindkét csapat szerez gólt - Rendes játékidő",
+          "outcomeName": "Igen",
+          "odds": 1.76,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 70,
+          "reasoning": "A gólszám és BTTS piacok hagyományosan erősebb találati mutatóval bírnak a modellünkben. A Middlesbrough otthon rendkívül gólerős (Will Lankshear vezetésével), míg a Preston a legutóbbi idegenbeli meccsein is stabilan talált kapuba.",
+          "riskExplanation": "Ha a hazaiak korán lehozzák a mérkőzést stabil védekezéssel és gól nélkül tartják a Prestont, a tipp elmegy.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 3,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323119213206118400",
+          "eventName": "Birmingham - Portsmouth",
+          "eventDate": "2027-01-01T15:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Büntetőlap-szám 1.5 - 1. félidő",
+          "outcomeName": "Kevesebb, mint 1.5",
+          "odds": 1.72,
+          "subSelections": [],
+          "riskCategory": "low",
+          "riskScore": 3,
+          "riskLevel": "Alacsony",
+          "estimatedProbability": 75,
+          "reasoning": "A statisztikák azt mutatják, hogy mindkét csapat viszonylag fegyelmezetten kezdi a találkozókat, és az első félidőben az összlapszám ritkán éri el a kritikus határt. A játékvezetői statisztika is alátámasztja a higgadt első játékrészt.",
+          "riskExplanation": "Egy váratlan, durva szabálytalanság vagy korai feszültség miatt rögtön eshet két sárga lap.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        },
+        {
+          "itemIndex": 4,
+          "sportId": 1,
+          "sportName": "Labdarúgás (Foci)",
+          "competitionName": "Anglia - Angol Liga bajnokság",
+          "eventId": "323119212806610944",
+          "eventName": "West Bromwich - Stoke",
+          "eventDate": "2027-01-01T15:00:00.000Z",
+          "isBetBuilder": false,
+          "marketName": "Szögletszám 9.5 - Rendes játékidő",
+          "outcomeName": "Több, mint 9.5",
+          "odds": 1.75,
+          "subSelections": [],
+          "riskCategory": "medium",
+          "riskScore": 4,
+          "riskLevel": "Közepes",
+          "estimatedProbability": 69,
+          "reasoning": "Mindkét együttes kifejezetten szögletgazdag stílust képvisel, a szélsőjátékuk és a beadásokra utazó támadóik révén meccsenként magas szögletszámot hoznak össze. A 9.5-ös határ kedvező ebben a párosításban.",
+          "riskExplanation": "Ha a mezőnyjáték lelassul és a kapuk előtti szituációk számottevően lecsökkennek, a szögletek elmaradhatnak.",
+          "status": "pending",
+          "won": null,
+          "finalScore": null,
+          "verificationMethod": null,
+          "evaluatedAt": null
+        }
+      ]
+    },
     {
       "ticketId": "bld_tkt_1234413916_4",
       "createdAt": "2026-12-30T11:17:56.198Z",
