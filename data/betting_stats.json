@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:40:54.008Z",
+  "updatedAt": "2027-01-02T14:51:09.967Z",
   "resetAt": "2026-11-09T15:14:53.293Z",
   "stats": {
     "football": {
@@ -18881,7 +18881,7 @@
           "won": false,
           "finalScore": "1-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2027-01-01T14:40:51.709Z",
+          "evaluatedAt": "2027-01-02T14:49:50.373Z",
           "replacement": null
         },
         {
@@ -18911,7 +18911,7 @@
           "won": false,
           "finalScore": "3-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2027-01-01T14:40:52.416Z",
+          "evaluatedAt": "2027-01-02T14:49:50.872Z",
           "replacement": null
         },
         {
@@ -18941,7 +18941,7 @@
           "won": false,
           "finalScore": "2-0",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2027-01-01T14:40:52.818Z",
+          "evaluatedAt": "2027-01-02T14:49:51.567Z",
           "replacement": null
         },
         {
@@ -18971,7 +18971,7 @@
           "won": true,
           "finalScore": "3-2",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2027-01-01T14:40:53.222Z",
+          "evaluatedAt": "2027-01-02T14:49:52.269Z",
           "replacement": null
         },
         {
@@ -19001,7 +19001,7 @@
           "won": true,
           "finalScore": "1-1",
           "verificationMethod": "tippmix_official",
-          "evaluatedAt": "2027-01-01T14:40:54.008Z",
+          "evaluatedAt": "2027-01-02T14:49:52.674Z",
           "replacement": null
         }
       ]
@@ -22153,11 +22153,11 @@
           "estimatedProbability": 68,
           "reasoning": "Ao Tanaka stabil kezdőként nagy munkabírással szűri a középpályát a Leeds színeiben. Az Everton ellen komoly fizikai csaták várhatók a középső zónában, és statisztikái alapján rendszeresen túllépi az 1.5-ös szabálytalansági határt a keményebb összecsapásokon.",
           "riskExplanation": "Ha a játékvezető a megengedőbb stílust képviseli, vagy korán sárga lapot kap, az edző taktikai okokból lekapcsolhatja.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "3-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2027-01-02T14:50:17.471Z"
         },
         {
           "itemIndex": 2,
@@ -22178,11 +22178,11 @@
           "estimatedProbability": 70,
           "reasoning": "A gólszám és BTTS piacok hagyományosan erősebb találati mutatóval bírnak a modellünkben. A Middlesbrough otthon rendkívül gólerős (Will Lankshear vezetésével), míg a Preston a legutóbbi idegenbeli meccsein is stabilan talált kapuba.",
           "riskExplanation": "Ha a hazaiak korán lehozzák a mérkőzést stabil védekezéssel és gól nélkül tartják a Prestont, a tipp elmegy.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "7-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2027-01-02T14:50:35.869Z"
         },
         {
           "itemIndex": 3,
@@ -22203,11 +22203,11 @@
           "estimatedProbability": 75,
           "reasoning": "A statisztikák azt mutatják, hogy mindkét csapat viszonylag fegyelmezetten kezdi a találkozókat, és az első félidőben az összlapszám ritkán éri el a kritikus határt. A játékvezetői statisztika is alátámasztja a higgadt első játékrészt.",
           "riskExplanation": "Egy váratlan, durva szabálytalanság vagy korai feszültség miatt rögtön eshet két sárga lap.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "won",
+          "won": true,
+          "finalScore": "2-1",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2027-01-02T14:50:54.268Z"
         },
         {
           "itemIndex": 4,
@@ -22228,11 +22228,11 @@
           "estimatedProbability": 69,
           "reasoning": "Mindkét együttes kifejezetten szögletgazdag stílust képvisel, a szélsőjátékuk és a beadásokra utazó támadóik révén meccsenként magas szögletszámot hoznak össze. A 9.5-ös határ kedvező ebben a párosításban.",
           "riskExplanation": "Ha a mezőnyjáték lelassul és a kapuk előtti szituációk számottevően lecsökkennek, a szögletek elmaradhatnak.",
-          "status": "pending",
-          "won": null,
-          "finalScore": null,
-          "verificationMethod": null,
-          "evaluatedAt": null
+          "status": "lost",
+          "won": false,
+          "finalScore": "1-0",
+          "verificationMethod": "tippmixpro_official",
+          "evaluatedAt": "2027-01-02T14:51:09.967Z"
         }
       ]
     },
